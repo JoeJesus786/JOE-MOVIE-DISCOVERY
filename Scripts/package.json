@@ -1,0 +1,13 @@
+{
+  "name": "joe-movie-discovery",
+  "version": "1.0.0",
+  "description": "Automated Tamil movie and OTT discovery",
+  "main": "01_update_tamil_movies.js",
+  "scripts": {
+    "tamil-movies": "node 01_update_tamil_movies.js",
+    "ott-releases": "node 02_track_ott_releases.js",
+    "tamil-dubbed": "node 03_discover_tamil_dubbed.js",
+    "build-database": "node 04_build_database_and_sitemap.js",
+    "health-check": "node 05_check_site_health.js"
+  }
+}
