@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+
+<title>JOE MOVIE DISCOVERY</title>
+
+<meta name="description" content="Discover Tamil movies, Tamil dubbed movies, suspense thrillers and latest OTT releases.">
+
+<style>
+:root {
+  --bg: #080808;
+  --card: #171717;
+  --red: #e50914;
+  --white: #ffffff;
+  --muted: #aaa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8,8,8,.97);
+  padding: 15px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #252525;
+}
+
+.logo {
+  color: var(--red);
+  font-size: 23px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  white-space: nowrap;
+}
+
+.search-box {
+  width: 330px;
+  max-width: 55%;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: 1px solid #444;
+  background: #171717;
+  color: white;
+  font-size: 15px;
+}
+
+/* NAVIGATION */
+
+nav {
+  display: flex;
+  gap: 12px;
+  padding: 14px 5%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+nav button {
+  flex-shrink: 0;
+  padding: 10px 18px;
+  border: 1px solid #444;
+  background: #171717;
+  color: white;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+nav button:hover,
+nav button:focus {
+  background: var(--red);
+  outline: 2px solid white;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 360px;
+  padding: 65px 6%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    linear-gradient(90deg,#080808 5%,rgba(8,8,8,.8),rgba(8,8,8,.25)),
+    linear-gradient(0deg,#080808,transparent 60%);
+}
+
+.hero h1 {
+  font-size: clamp(32px,5vw,55px);
+  margin: 0 0 15px;
+  max-width: 650px;
+}
+
+.hero p {
+  color: #ccc;
+  max-width: 550px;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+.hero button {
+  width: max-content;
+  margin-top: 15px;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 5px;
+  background: var(--red);
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+
+section {
+  padding: 15px 5% 30px;
+  scroll-margin-top: 100px;
+}
+
+.section-title {
+  font-size: 23px;
+  margin: 10px 0 20px;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(160px,1fr));
+  gap: 18px;
+}
+
+.movie-card {
+  min-width: 0;
+  overflow: hidden;
+  background: var(--card);
+  border-radius: 8px;
+  transition: transform .2s;
+}
+
+.movie-card:hover,
+.movie-card:focus-within {
+  transform: scale(1.04);
+}
+
+.poster {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2/3;
+  object-fit: cover;
+  background: #252525;
+}
+
+.movie-info {
+  padding: 11px;
+}
+
+.movie-info h3 {
+  margin: 0 0 7px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.movie-info p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 5px 0;
+}
+
+.movie-link {
+  display: inline-block;
+  margin-top: 9px;
+  padding: 9px 13px;
+  background: var(--red);
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.empty {
+  color: var(--muted);
+  padding: 20px 0;
+  grid-column: 1/-1;
+}
+
+.status {
+  color: var(--muted);
+  padding: 8px 5%;
+  font-size: 12px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  border-top: 1px solid #252525;
+  color: #888;
+  font-size: 13px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+  header {
+    padding: 13px 4%;
+    gap: 10px;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  .search-box {
+    max-width: 52%;
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .hero {
+    min-height: 270px;
+    padding: 35px 5%;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 12px;
+  }
+
+  section {
+    padding-left: 4%;
+    padding-right: 4%;
+  }
+
+  .section-title {
+    font-size: 19px;
+  }
+}
+
+/* ANDROID TV / LARGE SCREEN */
+
+@media(min-width:1000px) {
+  .movie-grid {
+    grid-template-columns: repeat(auto-fill,minmax(180px,1fr));
+    gap: 22px;
+  }
+
+  .movie-info h3 {
+    font-size: 16px;
+  }
+
+  nav button,
+  .hero button {
+    font-size: 16px;
+  }
+
+  button:focus,
+  a:focus,
+  input:focus {
+    outline: 3px solid white;
+    outline-offset: 3px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+  <div class="logo">JOE MOVIE HUB</div>
+
+  <input
+    type="search"
+    id="searchInput"
+    class="search-box"
+    placeholder="Search movies..."
+    aria-label="Search movies"
+  >
+</header>
+
+<!-- HERO -->
+
+<div class="hero">
+  <h1>Discover Your Next Movie</h1>
+
+  <p>
+    Explore Tamil movies, Tamil dubbed Hollywood movies,
+    suspense thrillers and the latest OTT releases.
+  </p>
+
+  <button onclick="scrollToSection('ott')">
+    Explore Movies
+  </button>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+  <button onclick="scrollToSection('ott')">🔥 New OTT</button>
+  <button onclick="scrollToSection('dubbed')">🎬 Tamil Dubbed</button>
+  <button onclick="scrollToSection('tamil')">🎥 Tamil Movies</button>
+  <button onclick="scrollToSection('recent')">⭐ Recently Added</button>
+</nav>
+
+<div class="status" id="status">
+  Loading movie database...
+</div>
+
+<!-- OTT RELEASES -->
+
+<section id="ott">
+  <h2 class="section-title">🔥 New OTT Releases</h2>
+  <div class="movie-grid" id="ottGrid">
+    <div class="empty">Loading OTT releases...</div>
+  </div>
+</section>
+
+<!-- TAMIL DUBBED -->
+
+<section id="dubbed">
+  <h2 class="section-title">🎬 Tamil Dubbed Movies</h2>
+  <div class="movie-grid" id="dubbedGrid">
+    <div class="empty">Loading Tamil dubbed movies...</div>
+  </div>
+</section>
+
+<!-- TAMIL MOVIES -->
+
+<section id="tamil">
+  <h2 class="section-title">🎥 Tamil Movies</h2>
+  <div class="movie-grid" id="tamilGrid">
+    <div class="empty">Loading Tamil movies...</div>
+  </div>
+</section>
+
+<!-- RECENTLY ADDED -->
+
+<section id="recent">
+  <h2 class="section-title">⭐ Recently Added Movies</h2>
+  <div class="movie-grid" id="recentGrid">
+    <div class="empty">Loading movies...</div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <h3>JOE MOVIE HUB</h3>
+  <p>Tamil Movies | Tamil Dubbed | OTT Discovery</p>
+  <p>© <span id="year"></span> JOE MOVIE HUB</p>
+</footer>
+
+<script>
+
+/* JSON DATABASE FILES */
+
+const DATA_FILES = {
+  ott: "data/new_ott_releases.json",
+  dubbed: "data/tamil_dubbed_discoveries.json",
+  tamil: "data/tamil_movies.json",
+  database: "data/movie_database.json"
+};
+
+const PLACEHOLDER =
+  "https://placehold.co/400x600/171717/ffffff?text=No+Poster";
+
+let movies = {
+  ott: [],
+  dubbed: [],
+  tamil: [],
+  recent: []
+};
+
+/* GET MOVIE ARRAY */
+
+function getArray(data) {
+  if (Array.isArray(data)) return data;
+
+  if (data && typeof data === "object") {
+    for (const key of [
+      "movies",
+      "results",
+      "items",
+      "data",
+      "releases"
+    ]) {
+      if (Array.isArray(data[key])) {
+        return data[key];
+      }
+    }
+  }
+
+  return [];
+}
+
+/* MOVIE DETAILS */
+
+function getTitle(movie) {
+  return movie.title ||
+         movie.name ||
+         movie.movie_title ||
+         "Untitled";
+}
+
+function getPoster(movie) {
+  let poster =
+    movie.poster_url ||
+    movie.poster ||
+    movie.image ||
+    movie.poster_path ||
+    "";
+
+  if (poster.startsWith("/")) {
+    poster = "https://image.tmdb.org/t/p/w500" + poster;
+  }
+
+  return poster || PLACEHOLDER;
+}
+
+function getYear(movie) {
+  const date =
+    movie.release_date ||
+    movie.first_air_date ||
+    movie.date ||
+    "";
+
+  return movie.year ||
+    (date ? String(date).substring(0,4) : "");
+}
+
+function getRating(movie) {
+  const rating = movie.vote_average ?? movie.rating;
+
+  return rating !== undefined && rating !== null
+    ? "⭐ " + Number(rating).toFixed(1)
+    : "";
+}
+
+function getDescription(movie) {
+  return movie.overview ||
+         movie.description ||
+         movie.summary ||
+         "";
+}
+
+function getLink(movie) {
+  return movie.url ||
+         movie.link ||
+         movie.page_url ||
+         movie.movie_url ||
+         "";
+}
+
+/* CREATE MOVIE CARD */
+
+function createMovieCard(movie) {
+  const card = document.createElement("article");
+  card.className = "movie-card";
+
+  const poster = document.createElement("img");
+  poster.className = "poster";
+  poster.src = getPoster(movie);
+  poster.alt = getTitle(movie) + " poster";
+  poster.loading = "lazy";
+
+  poster.onerror = function() {
+    poster.onerror = null;
+    poster.src = PLACEHOLDER;
+  };
+
+  const info = document.createElement("div");
+  info.className = "movie-info";
+
+  const title = document.createElement("h3");
+  title.textContent = getTitle(movie);
+
+  const details = document.createElement("p");
+  details.textContent =
+    [getYear(movie), getRating(movie)]
+    .filter(Boolean)
+    .join(" • ");
+
+  const description = document.createElement("p");
+  description.textContent = getDescription(movie);
+
+  info.append(title, details);
+
+  if (description.textContent) {
+    info.append(description);
+  }
+
+  const link = getLink(movie);
+
+  if (link) {
+    const button = document.createElement("a");
+    button.className = "movie-link";
+    button.href = link;
+    button.textContent = "View Details";
+    info.append(button);
+  }
+
+  card.append(poster, info);
+
+  return card;
+}
+
+/* DISPLAY MOVIES */
+
+function renderMovies(elementId, movieList) {
+  const grid = document.getElementById(elementId);
+
+  grid.replaceChildren();
+
+  if (!movieList.length) {
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.textContent = "No movies available yet.";
+    grid.append(empty);
+    return;
+  }
+
+  movieList.forEach(movie => {
+    grid.append(createMovieCard(movie));
+  });
+}
+
+/* LOAD JSON */
+
+async function loadJSON(path) {
+  try {
+    const response = await fetch(path + "?v=" + Date.now());
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    return await response.json();
+
+  } catch(error) {
+    console.error("Error loading:", path, error);
+    return null;
+  }
+}
+
+/* LOAD ALL MOVIE DATABASES */
+
+async function loadMovies() {
+
+  const [ott, dubbed, tamil, database] =
+    await Promise.all([
+      loadJSON(DATA_FILES.ott),
+      loadJSON(DATA_FILES.dubbed),
+      loadJSON(DATA_FILES.tamil),
+      loadJSON(DATA_FILES.database)
+    ]);
+
+  movies.ott = getArray(ott);
+
+  // Show only titles explicitly marked as Tamil-audio verified.
+  movies.dubbed = getArray(dubbed).filter(movie =>
+    movie.verified === true ||
+    movie.tamil_audio_verified === true ||
+    movie.audio_verified === true
+  );
+
+  movies.tamil = getArray(tamil);
+
+  const databaseMovies = getArray(database);
+
+  movies.recent = databaseMovies.length
+    ? databaseMovies
+    : [
+        ...movies.ott,
+        ...movies.dubbed,
+        ...movies.tamil
+      ];
+
+  renderMovies("ottGrid", movies.ott);
+  renderMovies("dubbedGrid", movies.dubbed);
+  renderMovies("tamilGrid", movies.tamil);
+  renderMovies("recentGrid", movies.recent);
+
+  const total =
+    movies.ott.length +
+    movies.dubbed.length +
+    movies.tamil.length;
+
+  document.getElementById("status").textContent =
+    total + " movie entries loaded.";
+
+  applySearch();
+}
+
+/* SEARCH */
+
+function applySearch() {
+
+  const query = document
+    .getElementById("searchInput")
+    .value
+    .trim()
+    .toLowerCase();
+
+  const sections = [
+    ["ottGrid", movies.ott],
+    ["dubbedGrid", movies.dubbed],
+    ["tamilGrid", movies.tamil],
+    ["recentGrid", movies.recent]
+  ];
+
+  sections.forEach(([id, list]) => {
+
+    const filtered = list.filter(movie => {
+
+      const searchable = [
+        getTitle(movie),
+        getDescription(movie),
+        movie.original_language || "",
+        movie.genre || ""
+      ].join(" ").toLowerCase();
+
+      return searchable.includes(query);
+    });
+
+    renderMovies(id, filtered);
+  });
+}
+
+/* NAVIGATION */
+
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+/* START */
+
+document
+  .getElementById("searchInput")
+  .addEventListener("input", applySearch);
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+loadMovies();
+
+</script>
+
+</body>
+</html>
