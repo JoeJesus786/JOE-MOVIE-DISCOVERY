@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
+
 <title>JOE MOVIE DISCOVERY - Player</title>
 
 <style>
@@ -13,125 +14,169 @@
 
 body {
   margin: 0;
-  background: #080808;
-  color: white;
-  font-family: Arial, sans-serif;
-}
-
-header {
-  padding: 18px 5%;
-  background: #111;
-  border-bottom: 1px solid #292929;
-}
-
-header a {
-  color: #e50914;
-  text-decoration: none;
-  font-size: 21px;
-  font-weight: bold;
-}
-
-.container {
-  width: 94%;
-  max-width: 1100px;
-  margin: 25px auto;
-}
-
-.movie-details {
-  display: flex;
-  gap: 18px;
-  align-items: center;
-  margin-bottom: 20px;
-}
-
-.poster {
-  width: 95px;
-  border-radius: 8px;
-}
-
-.movie-info h1 {
-  margin: 0 0 8px;
-  font-size: 22px;
-}
-
-.movie-info p {
-  color: #aaa;
-  margin: 5px 0;
-}
-
-.server-controls {
-  background: #171717;
-  padding: 16px;
-  border-radius: 9px;
-  margin-bottom: 15px;
-}
-
-.server-controls label {
-  display: block;
-  margin-bottom: 10px;
-  font-weight: bold;
-}
-
-select, button {
-  padding: 12px;
-  border: 0;
-  border-radius: 5px;
-  font-size: 15px;
-}
-
-select {
-  width: 100%;
-  background: #292929;
-  color: white;
-  margin-bottom: 12px;
-}
-
-.play-button {
-  width: 100%;
-  background: #e50914;
-  color: white;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.player-box {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
   background: #000;
-  border-radius: 9px;
+  color: #fff;
+  font-family: Arial, sans-serif;
   overflow: hidden;
 }
 
-.player-box iframe {
+.player {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  display: flex;
+  flex-direction: column;
+}
+
+.player-header {
+  background: #111;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  color: #e50914;
+  font-size: 18px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.player-title {
+  font-size: 14px;
+  font-weight: bold;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  flex: 1;
+}
+
+.player-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.player-actions button,
+.server-buttons button {
+  border: 2px solid transparent;
+  background: #292929;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.player-actions button:focus,
+.server-buttons button:focus {
+  outline: none;
+  border-color: #e50914;
+  background: #444;
+  box-shadow: 0 0 0 2px rgba(229,9,20,.3);
+}
+
+.player-actions .close-btn {
+  background: #e50914;
+}
+
+.player-actions .active,
+.server-buttons button.active {
+  background: #e50914;
+}
+
+.video-area {
+  flex: 1;
+  min-height: 0;
+  position: relative;
+  background: #000;
+}
+
+.video-area iframe {
   width: 100%;
   height: 100%;
-  border: 0;
+  border: none;
+  display: block;
 }
 
-.message {
+.video-message {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   color: #aaa;
   text-align: center;
-  padding: 25px;
+  padding: 20px;
+  pointer-events: none;
 }
 
-.back-button {
-  display: inline-block;
-  margin-top: 20px;
-  padding: 12px 18px;
-  background: #292929;
-  color: white;
-  text-decoration: none;
-  border-radius: 5px;
+.server-area {
+  background: #111;
+  padding: 12px;
+  border-top: 1px solid #292929;
 }
 
-@media(max-width: 600px) {
-  .movie-info h1 {
-    font-size: 18px;
+.server-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.server-area.locked .server-buttons {
+  display: none;
+}
+
+.server-status {
+  text-align: center;
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 8px;
+}
+
+.server-area.locked .server-status {
+  margin-top: 0;
+}
+
+@media(max-width: 650px) {
+  .player-header {
+    flex-wrap: wrap;
   }
 
-  .poster {
-    width: 80px;
+  .logo {
+    font-size: 16px;
+  }
+
+  .player-title {
+    flex-basis: 100%;
+    order: 2;
+  }
+
+  .player-actions {
+    margin-left: auto;
+    order: 1;
+  }
+
+  .player-actions button {
+    padding: 9px 10px;
+    font-size: 12px;
+  }
+
+  .server-area {
+    padding: 10px 6px;
+  }
+
+  .server-buttons {
+    gap: 6px;
+  }
+
+  .server-buttons button {
+    padding: 10px 12px;
   }
 }
 </style>
@@ -139,54 +184,68 @@ select {
 
 <body>
 
-<header>
-  <a href="index.html">JOE MOVIE DISCOVERY</a>
-</header>
+<main class="player">
 
-<main class="container">
+  <header class="player-header">
 
-  <section class="movie-details">
-    <img id="moviePoster" class="poster" alt="Movie poster">
+    <div class="logo">JOE MOVIE</div>
 
-    <div class="movie-info">
-      <h1 id="movieTitle">Loading movie...</h1>
-      <p id="movieYear"></p>
-      <p id="movieId"></p>
+    <div class="player-title" id="playerTitle">
+      Loading movie...
     </div>
+
+    <div class="player-actions">
+
+      <button id="lockButton">Lock</button>
+
+      <button id="fullscreenButton">
+        Full Screen
+      </button>
+
+      <button id="closeButton" class="close-btn">
+        Close
+      </button>
+
+    </div>
+
+  </header>
+
+  <section class="video-area" id="videoArea">
+
+    <div class="video-message" id="videoMessage">
+      Loading movie details...
+    </div>
+
+    <iframe
+      id="videoFrame"
+      title="Movie Player"
+      allow="encrypted-media; autoplay; fullscreen; picture-in-picture"
+      allowfullscreen
+      referrerpolicy="origin">
+    </iframe>
+
   </section>
 
-  <section class="server-controls">
+  <section class="server-area" id="serverArea">
 
-    <label for="serverSelect">Choose Streaming Server</label>
+    <div class="server-buttons">
 
-    <select id="serverSelect">
-      <option value="1">Server 1 - VidStuck</option>
-      <option value="2">Server 2 - VidStuck</option>
-      <option value="3">Server 3 - VidBolt</option>
-      <option value="4">Server 4 - BingeAPI</option>
-      <option value="5">Server 5 - Vidora</option>
-      <option value="6">Server 6 - Vidy</option>
-      <option value="7">Server 7 - NXSHA</option>
-      <option value="8">Server 8 - ScreenScape</option>
-    </select>
+      <button data-server="1" id="server1">Server 1</button>
+      <button data-server="2" id="server2">Server 2</button>
+      <button data-server="3" id="server3">Server 3</button>
+      <button data-server="4" id="server4">Server 4</button>
+      <button data-server="5" id="server5">Server 5</button>
+      <button data-server="6" id="server6">Server 6</button>
+      <button data-server="7" id="server7">Server 7</button>
+      <button data-server="8" id="server8">Server 8</button>
 
-    <button class="play-button" id="playButton">
-      ▶ PLAY MOVIE
-    </button>
+    </div>
+
+    <div class="server-status" id="serverStatus">
+      Select a server
+    </div>
 
   </section>
-
-  <section class="player-box" id="playerBox">
-    <p class="message">Select a server and press Play Movie.</p>
-  </section>
-
-  <button id="fullscreenButton" class="play-button" style="margin-top:12px">
-    ⛶ FULLSCREEN
-  </button>
-
-  <a href="index.html" class="back-button">
-    ← Back to Movies
-  </a>
 
 </main>
 
@@ -194,16 +253,18 @@ select {
 const params = new URLSearchParams(location.search);
 const movieId = params.get("id");
 
-const movieTitle = document.getElementById("movieTitle");
-const moviePoster = document.getElementById("moviePoster");
-const movieYear = document.getElementById("movieYear");
-const movieIdElement = document.getElementById("movieId");
-const playerBox = document.getElementById("playerBox");
-const serverSelect = document.getElementById("serverSelect");
+const videoFrame = document.getElementById("videoFrame");
+const playerTitle = document.getElementById("playerTitle");
+const videoMessage = document.getElementById("videoMessage");
+const serverArea = document.getElementById("serverArea");
 
-let selectedMovie = null;
+let currentServer = 1;
+let currentMovie = null;
+let isLocked = false;
+let movieReady = false;
 
-// ALL SERVER AUTOPLAY SETTINGS
+
+/* SERVER URL SETTINGS */
 
 function getServerUrl(server, movieId) {
 
@@ -238,14 +299,14 @@ function getServerUrl(server, movieId) {
   }
 }
 
-// LOAD MOVIE DETAILS
+
+/* LOAD MOVIE DETAILS */
 
 async function loadMovie() {
 
   if (!movieId || !/^\d+$/.test(movieId)) {
-    movieTitle.textContent = "Invalid movie ID";
-    playerBox.innerHTML =
-      '<p class="message">Please select a movie from the homepage.</p>';
+    playerTitle.textContent = "Invalid movie ID";
+    videoMessage.textContent = "Please select a movie from the homepage.";
     return;
   }
 
@@ -267,100 +328,300 @@ async function loadMovie() {
       ...(database.verified_tamil_audio || [])
     ];
 
-    selectedMovie = allMovies.find(
+    currentMovie = allMovies.find(
       movie => String(movie.id) === movieId
     );
 
-    if (!selectedMovie) {
-      movieTitle.textContent = "Movie not found";
-      playerBox.innerHTML =
-        '<p class="message">This movie is not in the database.</p>';
+    if (!currentMovie) {
+      playerTitle.textContent = "Movie not found";
+      videoMessage.textContent = "This movie is not in the database.";
       return;
     }
 
-    movieTitle.textContent =
-      selectedMovie.title ||
-      selectedMovie.original_title ||
+    const title =
+      currentMovie.title ||
+      currentMovie.original_title ||
       "Movie";
 
-    movieIdElement.textContent = "TMDB ID: " + movieId;
+    const year = currentMovie.release_date
+      ? currentMovie.release_date.substring(0, 4)
+      : "";
 
-    if (selectedMovie.release_date) {
-      movieYear.textContent =
-        "Release date: " + selectedMovie.release_date;
-    }
+    playerTitle.textContent =
+      year ? `${title} (${year})` : title;
 
-    if (selectedMovie.poster_path) {
-      moviePoster.src =
-        "https://image.tmdb.org/t/p/w500" +
-        selectedMovie.poster_path;
-    } else {
-      moviePoster.style.display = "none";
-    }
+    movieReady = true;
+
+    videoMessage.textContent =
+      "Loading Server 1...";
+
+    changeServer(1);
+
+    setTimeout(() => {
+      document.getElementById("server1").focus();
+    }, 300);
 
   } catch (error) {
 
     console.error(error);
-    movieTitle.textContent = "Unable to load movie";
-    playerBox.innerHTML =
-      '<p class="message">Unable to load movie details.</p>';
+
+    playerTitle.textContent = "Unable to load movie";
+    videoMessage.textContent = "Please try again later.";
+
   }
 }
 
-// PLAY SELECTED SERVER
 
-function playMovie() {
+/* CHANGE SERVER */
 
-  if (!selectedMovie) {
-    alert("Movie details are not loaded yet.");
-    return;
-  }
+function changeServer(server) {
 
-  const server = serverSelect.value;
-  const serverUrl = getServerUrl(server, movieId);
+  if (!movieReady || isLocked) return;
 
-  if (!serverUrl) {
-    alert("Invalid server selection.");
-    return;
-  }
+  if (server < 1 || server > 8) return;
 
-  const iframe = document.createElement("iframe");
+  currentServer = server;
 
-  iframe.src = serverUrl;
-  iframe.title = "Movie Player";
-  iframe.allow =
-    "autoplay; fullscreen; picture-in-picture";
-  iframe.allowFullscreen = true;
-  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+  const url = getServerUrl(server, movieId);
 
-  playerBox.replaceChildren(iframe);
+  if (!url) return;
+
+  videoFrame.src = url;
+
+  videoMessage.textContent =
+    "Connecting to Server " + server + "...";
+
+  updateServerButtons();
+  updateServerStatus();
 }
 
-// FULLSCREEN
 
-function openFullscreen() {
+/* SERVER BUTTONS */
 
-  const iframe = playerBox.querySelector("iframe");
+function updateServerButtons() {
 
-  if (!iframe) {
-    alert("Please start the movie first.");
-    return;
-  }
+  for (let i = 1; i <= 8; i++) {
 
-  if (playerBox.requestFullscreen) {
-    playerBox.requestFullscreen();
-  } else {
-    alert("Fullscreen is not supported by this browser.");
+    document.getElementById("server" + i)
+      .classList.toggle("active", i === currentServer);
+
   }
 }
 
-document.getElementById("playButton")
-  .addEventListener("click", playMovie);
+
+function updateServerStatus() {
+
+  document.getElementById("serverStatus").textContent =
+    "Watching on Server " + currentServer +
+    " (Autoplay requested)";
+
+}
+
+
+/* LOCK / UNLOCK */
+
+function toggleLock() {
+
+  isLocked = !isLocked;
+
+  serverArea.classList.toggle("locked", isLocked);
+
+  const button = document.getElementById("lockButton");
+
+  button.textContent = isLocked ? "Unlock" : "Lock";
+  button.classList.toggle("active", isLocked);
+
+  if (isLocked) {
+    button.focus();
+  }
+}
+
+
+/* FULLSCREEN */
+
+async function toggleFullscreen() {
+
+  try {
+
+    if (!document.fullscreenElement) {
+
+      await document.documentElement.requestFullscreen();
+
+    } else {
+
+      await document.exitFullscreen();
+
+    }
+
+  } catch (error) {
+
+    console.warn("Fullscreen unavailable:", error);
+
+  }
+}
+
+
+document.addEventListener("fullscreenchange", function() {
+
+  document.getElementById("fullscreenButton").textContent =
+    document.fullscreenElement
+      ? "Exit Full Screen"
+      : "Full Screen";
+
+});
+
+
+/* CLOSE PLAYER */
+
+function closePlayer() {
+
+  videoFrame.src = "";
+
+  window.location.href = "index.html";
+
+}
+
+
+/* BUTTON EVENTS */
+
+document.getElementById("lockButton")
+  .addEventListener("click", toggleLock);
 
 document.getElementById("fullscreenButton")
-  .addEventListener("click", openFullscreen);
+  .addEventListener("click", toggleFullscreen);
+
+document.getElementById("closeButton")
+  .addEventListener("click", closePlayer);
+
+document.querySelectorAll("[data-server]").forEach(button => {
+
+  button.addEventListener("click", function() {
+
+    changeServer(Number(this.dataset.server));
+
+  });
+
+});
+
+
+/* ANDROID TV REMOTE NAVIGATION */
+
+function getFocusableElements() {
+
+  const selector = isLocked
+    ? "#lockButton, #fullscreenButton, #closeButton"
+    : "#lockButton, #fullscreenButton, #closeButton, .server-buttons button";
+
+  return Array.from(document.querySelectorAll(selector))
+    .filter(element => element.offsetParent !== null);
+
+}
+
+
+document.addEventListener("keydown", function(event) {
+
+  const key = event.key;
+
+  if (
+    key === "Escape" ||
+    key === "Backspace" ||
+    key === "BrowserBack" ||
+    event.keyCode === 4
+  ) {
+
+    event.preventDefault();
+
+    if (document.fullscreenElement) {
+      document.exitFullscreen().catch(() => {});
+    } else {
+      closePlayer();
+    }
+
+    return;
+  }
+
+  const directions = {
+    ArrowRight: "right",
+    ArrowLeft: "left",
+    ArrowUp: "up",
+    ArrowDown: "down"
+  };
+
+  const direction = directions[key];
+
+  if (!direction) return;
+
+  const elements = getFocusableElements();
+  const active = document.activeElement;
+
+  if (!elements.includes(active)) return;
+
+  const current = active.getBoundingClientRect();
+
+  const cx = current.left + current.width / 2;
+  const cy = current.top + current.height / 2;
+
+  let best = null;
+  let bestScore = Infinity;
+
+  elements.forEach(element => {
+
+    if (element === active) return;
+
+    const rect = element.getBoundingClientRect();
+
+    const dx = rect.left + rect.width / 2 - cx;
+    const dy = rect.top + rect.height / 2 - cy;
+
+    let primary;
+    let secondary;
+
+    if (direction === "right") {
+      if (dx <= 5) return;
+      primary = dx;
+      secondary = Math.abs(dy);
+    }
+
+    if (direction === "left") {
+      if (dx >= -5) return;
+      primary = -dx;
+      secondary = Math.abs(dy);
+    }
+
+    if (direction === "down") {
+      if (dy <= 5) return;
+      primary = dy;
+      secondary = Math.abs(dx);
+    }
+
+    if (direction === "up") {
+      if (dy >= -5) return;
+      primary = -dy;
+      secondary = Math.abs(dx);
+    }
+
+    const score = primary + secondary * 2.2;
+
+    if (score < bestScore) {
+      bestScore = score;
+      best = element;
+    }
+
+  });
+
+  if (best) {
+    event.preventDefault();
+    best.focus();
+    best.scrollIntoView({ block: "nearest" });
+  }
+
+});
+
+
+/* START */
 
 loadMovie();
+
 </script>
 
 </body>
