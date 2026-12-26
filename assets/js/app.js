@@ -3,126 +3,111 @@ const DATABASE_URL = "data/movie_database.json";
 const sections = [
   {
     id: "ott-releases",
-    title: "New OTT Releases",
-    dataKey: "new_ott_releases"
+    key: "new_ott_releases",
+    countId: "ottCount"
   },
   {
     id: "tamil-dubbed",
-    title: "Tamil Dubbed Movies",
-    dataKey: "tamil_dubbed"
+    key: "tamil_dubbed",
+    countId: "dubbedCount"
   },
   {
     id: "tamil-movies",
-    title: "Tamil Movies",
-    dataKey: "tamil_movies"
+    key: "tamil_movies",
+    countId: "tamilCount"
   }
 ];
 
-// Add movie card styling
-const style = document.createElement("style");
-style.textContent = `
-.movie-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
-  gap: 16px;
-  margin: 20px 0;
-}
-.movie-card {
-  display: block;
-  width: 100%;
-  padding: 0;
-  border: 0;
-  background: #151515;
-  color: white;
-  text-align: left;
-  cursor: pointer;
-  border-radius: 9px;
-  overflow: hidden;
-}
-.movie-card img {
-  display: block;
-  width: 100%;
-  aspect-ratio: 2 / 3;
-  object-fit: cover;
-}
-.movie-card h3 {
-  padding: 9px;
-  margin: 0;
-  font-size: 14px;
-}
-.movie-card:focus-visible {
-  outline: 3px solid #e50914;
-}
-.movie-empty {
-  color: #aaa;
-  padding: 15px 0;
-}
-`;
-document.head.appendChild(style);
+const PLACEHOLDER =
+  "https://placehold.co/500x750/151515/ffffff?text=Poster+Not+Available";
 
-function openMovie(movie) {
-  if (!movie.id) return;
+let allMovies = [];
 
-  const url = "player.html?id=" +
-    encodeURIComponent(movie.id);
-
-  window.location.href = url;
+function getMovieYear(movie) {
+  const date = movie.release_date || "";
+  return date.length >= 4 ? date.substring(0, 4) : "Year unavailable";
 }
 
 function createMovieCard(movie) {
-  const button = document.createElement("button");
-  button.className = "movie-card";
-  button.type = "button";
+  const card = document.createElement("button");
+  card.type = "button";
+  card.className = "movie-card";
 
-  const poster = document.createElement("img");
-  poster.alt = movie.title || movie.original_title || "Movie poster";
-  poster.loading = "lazy";
-
-  if (movie.poster_path) {
-    poster.src =
-      "https://image.tmdb.org/t/p/w500" +
-      movie.poster_path;
-  } else {
-    poster.src =
-      "https://placehold.co/300x450/151515/ffffff?text=No+Poster";
-  }
-
-  const title = document.createElement("h3");
-  title.textContent =
+  const titleText =
     movie.title || movie.original_title || "Unknown Movie";
 
-  button.appendChild(poster);
-  button.appendChild(title);
+  const poster = document.createElement("img");
+  poster.alt = titleText + " poster";
+  poster.loading = "lazy";
+  poster.decoding = "async";
 
-  button.addEventListener("click", () => openMovie(movie));
+  poster.src = movie.poster_path
+    ? "https://image.tmdb.org/t/p/w500" + movie.poster_path
+    : PLACEHOLDER;
 
-  return button;
+  poster.onerror = function () {
+    this.onerror = null;
+    this.src = PLACEHOLDER;
+  };
+
+  const info = document.createElement("div");
+  info.className = "movie-info";
+
+  const title = document.createElement("div");
+  title.className = "movie-title";
+  title.textContent = titleText;
+
+  const year = document.createElement("div");
+  year.className = "movie-year";
+  year.textContent = getMovieYear(movie);
+
+  info.append(title, year);
+  card.append(poster, info);
+
+  card.addEventListener("click", function () {
+    if (!movie.id) return;
+
+    window.location.href =
+      "player.html?id=" + encodeURIComponent(movie.id);
+  });
+
+  if (!movie.id) {
+    card.classList.add("disabled");
+    card.disabled = true;
+  }
+
+  return card;
 }
 
-function displayMovies(container, movies) {
-  let grid = container.querySelector(".movie-grid");
+function displayMovies(section, movies) {
+  const container = document.getElementById(section.id);
 
-  if (!grid) {
-    grid = document.createElement("div");
-    grid.className = "movie-grid";
-    container.appendChild(grid);
-  }
+  if (!container) return;
+
+  const grid = container.querySelector(".movie-grid");
+  const count = document.getElementById(section.countId);
 
   grid.replaceChildren();
 
-  if (!Array.isArray(movies) || movies.length === 0) {
-    const message = document.createElement("p");
+  if (count) {
+    count.textContent = movies.length + " movies";
+  }
+
+  if (!movies.length) {
+    const message = document.createElement("div");
     message.className = "movie-empty";
     message.textContent = "No movies available yet.";
     grid.appendChild(message);
     return;
   }
 
+  const fragment = document.createDocumentFragment();
+
   movies.forEach(movie => {
-    if (movie && movie.id) {
-      grid.appendChild(createMovieCard(movie));
-    }
+    fragment.appendChild(createMovieCard(movie));
   });
+
+  grid.appendChild(fragment);
 }
 
 async function loadMovieDatabase() {
@@ -136,31 +121,51 @@ async function loadMovieDatabase() {
     const database = await response.json();
 
     sections.forEach(section => {
-      const container = document.getElementById(section.id);
+      const movies = Array.isArray(database[section.key])
+        ? database[section.key]
+        : [];
 
-      if (!container) {
-        console.warn("Section not found:", section.id);
-        return;
-      }
+      displayMovies(section, movies);
 
-      displayMovies(
-        container,
-        database[section.dataKey] || []
+      allMovies.push(
+        ...movies.map(movie => ({
+          ...movie,
+          sectionId: section.id
+        }))
       );
     });
 
   } catch (error) {
-    console.error("Movie loading error:", error);
+    console.error("Movie database error:", error);
 
     sections.forEach(section => {
       const container = document.getElementById(section.id);
+      if (!container) return;
 
-      if (container) {
-        container.textContent =
-          "Unable to load movies. Please try again later.";
-      }
+      const grid = container.querySelector(".movie-grid");
+      grid.innerHTML =
+        '<div class="error-message">Unable to load movies. Please try again later.</div>';
     });
   }
 }
 
-document.addEventListener("DOMContentLoaded", loadMovieDatabase);
+// Search across all three sections
+document.getElementById("movieSearch")
+  .addEventListener("input", function () {
+
+    const query = this.value.toLowerCase().trim();
+
+    sections.forEach(section => {
+      const movies = allMovies.filter(movie => {
+        const title =
+          movie.title || movie.original_title || "";
+
+        return movie.sectionId === section.id &&
+          title.toLowerCase().includes(query);
+      });
+
+      displayMovies(section, movies);
+    });
+  });
+
+loadMovieDatabase();
