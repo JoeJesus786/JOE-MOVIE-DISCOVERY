@@ -6,16 +6,11 @@
 <meta name="theme-color" content="#080808">
 
 <title>JOE MOVIE DISCOVERY</title>
-
-<meta name="description" content="Discover Tamil movies, Tamil dubbed movies and the latest OTT releases.">
+<meta name="description" content="Discover Tamil movies, Tamil dubbed movies and new OTT releases.">
 
 <style>
 * {
   box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
 }
 
 body {
@@ -26,30 +21,28 @@ body {
 }
 
 header {
-  position: sticky;
-  top: 0;
-  z-index: 100;
+  background: #111;
+  padding: 18px 20px;
+  border-bottom: 1px solid #222;
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
   gap: 15px;
-  padding: 16px 5%;
-  background: rgba(12,12,12,.97);
-  border-bottom: 1px solid #292929;
 }
 
 .logo {
   color: #e50914;
-  font-size: 22px;
+  font-size: 25px;
   font-weight: bold;
+  letter-spacing: 1px;
   text-decoration: none;
-  white-space: nowrap;
 }
 
 nav {
   display: flex;
-  gap: 18px;
   flex-wrap: wrap;
+  gap: 18px;
 }
 
 nav a {
@@ -63,62 +56,72 @@ nav a:hover {
 }
 
 .hero {
-  padding: 65px 5%;
-  min-height: 240px;
-  background:
-    linear-gradient(90deg,#080808 10%,rgba(8,8,8,.65)),
-    linear-gradient(0deg,#080808,transparent),
-    #242424;
+  padding: 35px 18px;
+  background: linear-gradient(90deg, #171717, #080808);
 }
 
 .hero h1 {
-  font-size: clamp(28px,5vw,46px);
-  margin: 0 0 12px;
+  margin: 0 0 10px;
+  font-size: 30px;
 }
 
 .hero p {
-  max-width: 600px;
-  color: #bbb;
-  line-height: 1.6;
+  margin: 0;
+  color: #aaa;
+  line-height: 1.5;
+}
+
+.container {
+  max-width: 1350px;
+  margin: auto;
+  padding: 22px 18px;
 }
 
 .search-area {
-  padding: 20px 5% 5px;
+  margin-bottom: 25px;
 }
 
 .search-area input {
   width: 100%;
-  max-width: 550px;
-  padding: 14px 16px;
-  border: 1px solid #444;
-  border-radius: 7px;
-  background: #191919;
+  padding: 14px;
+  background: #151515;
   color: white;
-  font-size: 16px;
-  outline: none;
+  border: 1px solid #333;
+  border-radius: 6px;
+  font-size: 15px;
 }
 
 .search-area input:focus {
-  border-color: #e50914;
+  outline: 2px solid #e50914;
 }
 
 .movie-section {
-  padding: 25px 5%;
+  margin-bottom: 35px;
+  scroll-margin-top: 80px;
 }
 
-.section-title {
+.collection-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.collection-heading h2 {
+  margin: 0;
   font-size: 23px;
-  margin: 0 0 18px;
-  border-left: 4px solid #e50914;
-  padding-left: 12px;
+}
+
+.movie-count {
+  color: #aaa;
+  font-size: 13px;
 }
 
 .movie-grid {
   display: grid;
-  grid-template-columns: repeat(
-    auto-fill,
-    minmax(135px, 1fr)
-  );
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -126,94 +129,104 @@ nav a:hover {
   display: block;
   width: 100%;
   padding: 0;
-  border: 0;
   background: #151515;
-  color: white;
-  border-radius: 8px;
+  color: #fff;
+  border: 3px solid transparent;
+  border-radius: 7px;
   overflow: hidden;
-  text-align: left;
   cursor: pointer;
-  transition: transform .2s ease;
+  text-align: left;
+  transition: border-color .12s, transform .12s;
 }
 
-.movie-card:hover {
-  transform: translateY(-5px);
-}
-
+.movie-card:hover,
+.movie-card:focus,
 .movie-card:focus-visible {
-  outline: 3px solid #e50914;
-  outline-offset: 3px;
-  transform: scale(1.03);
+  border-color: #e50914;
+  outline: none;
+  transform: scale(1.025);
+  box-shadow: 0 0 12px rgba(229,9,20,.4);
 }
 
 .movie-card img {
-  display: block;
   width: 100%;
   aspect-ratio: 2 / 3;
   object-fit: cover;
+  display: block;
   background: #222;
 }
 
-.movie-card h3 {
-  margin: 0;
+.movie-info {
   padding: 10px;
-  font-size: 14px;
-  line-height: 1.4;
-  min-height: 58px;
 }
 
-.movie-empty {
+.movie-title {
+  font-size: 14px;
+  font-weight: bold;
+  line-height: 1.4;
+}
+
+.movie-year {
   color: #aaa;
-  padding: 15px 0;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.movie-card.disabled {
+  opacity: .45;
+  cursor: default;
+}
+
+.loading,
+.error-message,
+.movie-empty {
+  text-align: center;
+  color: #bbb;
+  padding: 35px 10px;
 }
 
 footer {
   text-align: center;
-  padding: 30px 15px;
-  margin-top: 30px;
-  border-top: 1px solid #292929;
-  color: #888;
-  font-size: 13px;
+  padding: 25px 10px;
+  color: #777;
+  font-size: 12px;
+  border-top: 1px solid #222;
 }
 
-@media (min-width: 1100px) {
+@media(max-width: 1000px) {
   .movie-grid {
-    grid-template-columns: repeat(7, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 
-@media (max-width: 600px) {
+@media(max-width: 650px) {
   header {
-    align-items: flex-start;
-    flex-direction: column;
+    padding: 15px;
+  }
+
+  .logo {
+    font-size: 21px;
   }
 
   nav {
-    gap: 13px;
+    gap: 12px;
   }
 
-  .hero {
-    padding: 40px 5%;
-  }
-
-  .movie-section {
-    padding-top: 20px;
-  }
-
-  .movie-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 11px;
-  }
-
-  .movie-card h3 {
-    font-size: 12px;
-    padding: 8px;
-  }
-}
-
-@media (max-width: 350px) {
   .movie-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .container {
+    padding: 18px 12px;
+  }
+
+  .collection-heading h2 {
+    font-size: 19px;
+  }
+
+  .hero h1 {
+    font-size: 25px;
   }
 }
 </style>
@@ -233,63 +246,57 @@ footer {
 
 <section class="hero">
   <h1>Discover Your Next Movie</h1>
-  <p>
-    Explore Tamil movies, Tamil dubbed discoveries
-    and new OTT streaming availability.
-  </p>
+  <p>Explore Tamil movies, Tamil dubbed discoveries and new OTT availability.</p>
 </section>
 
-<div class="search-area">
-  <input
-    type="search"
-    id="movieSearch"
-    placeholder="Search movies..."
-    aria-label="Search movies"
-  >
-</div>
+<main class="container">
 
-<section class="movie-section" id="ott-releases">
-  <h2 class="section-title">New OTT Releases</h2>
-</section>
+  <div class="search-area">
+    <input
+      type="search"
+      id="movieSearch"
+      placeholder="Search movies..."
+      aria-label="Search movies">
+  </div>
 
-<section class="movie-section" id="tamil-dubbed">
-  <h2 class="section-title">Tamil Dubbed Movies</h2>
-</section>
+  <section class="movie-section" id="ott-releases">
+    <div class="collection-heading">
+      <h2>New OTT Releases</h2>
+      <span class="movie-count" id="ottCount">Loading...</span>
+    </div>
+    <div class="movie-grid">
+      <div class="loading">Loading movies...</div>
+    </div>
+  </section>
 
-<section class="movie-section" id="tamil-movies">
-  <h2 class="section-title">Tamil Movies</h2>
-</section>
+  <section class="movie-section" id="tamil-dubbed">
+    <div class="collection-heading">
+      <h2>Tamil Dubbed Movies</h2>
+      <span class="movie-count" id="dubbedCount">Loading...</span>
+    </div>
+    <div class="movie-grid">
+      <div class="loading">Loading movies...</div>
+    </div>
+  </section>
+
+  <section class="movie-section" id="tamil-movies">
+    <div class="collection-heading">
+      <h2>Tamil Movies</h2>
+      <span class="movie-count" id="tamilCount">Loading...</span>
+    </div>
+    <div class="movie-grid">
+      <div class="loading">Loading movies...</div>
+    </div>
+  </section>
+
+</main>
 
 <footer>
-  <p>JOE MOVIE DISCOVERY</p>
-  <p>Movie information and posters powered by TMDB.</p>
+  <p>© 2026 JOE MOVIE DISCOVERY</p>
   <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
 </footer>
 
 <script src="assets/js/app.js"></script>
-
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-
-  const search = document.getElementById("movieSearch");
-
-  search.addEventListener("input", function() {
-
-    const query = search.value.toLowerCase().trim();
-
-    document.querySelectorAll(".movie-card").forEach(card => {
-
-      const title = card.textContent.toLowerCase();
-
-      card.style.display =
-        title.includes(query) ? "" : "none";
-
-    });
-
-  });
-
-});
-</script>
 
 </body>
 </html>
