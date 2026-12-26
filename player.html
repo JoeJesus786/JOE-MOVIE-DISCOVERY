@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+
+  <title>JOE MOVIE DISCOVERY - Player</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: #080808;
+      color: #fff;
+      font-family: Arial, sans-serif;
+    }
+
+    header {
+      padding: 18px 5%;
+      background: #111;
+      border-bottom: 1px solid #292929;
+    }
+
+    header a {
+      color: #e50914;
+      text-decoration: none;
+      font-size: 21px;
+      font-weight: bold;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    .movie-details {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      margin-bottom: 25px;
+    }
+
+    .poster {
+      width: 110px;
+      border-radius: 8px;
+    }
+
+    .movie-info h1 {
+      margin: 0 0 10px;
+      font-size: 25px;
+    }
+
+    .movie-info p {
+      color: #aaa;
+      margin: 5px 0;
+    }
+
+    .player-box {
+      background: #000;
+      border-radius: 10px;
+      overflow: hidden;
+      aspect-ratio: 16 / 9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .player-box iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .message {
+      color: #aaa;
+      text-align: center;
+      padding: 25px;
+    }
+
+    .back-button {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 12px 20px;
+      background: #e50914;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    @media (max-width: 600px) {
+      .movie-details {
+        align-items: flex-start;
+      }
+
+      .poster {
+        width: 85px;
+      }
+
+      .movie-info h1 {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a href="index.html">JOE MOVIE DISCOVERY</a>
+</header>
+
+<main class="container">
+
+  <section class="movie-details">
+    <img
+      id="moviePoster"
+      class="poster"
+      src=""
+      alt="Movie poster"
+    >
+
+    <div class="movie-info">
+      <h1 id="movieTitle">Loading movie...</h1>
+      <p id="movieYear"></p>
+      <p id="movieId"></p>
+    </div>
+  </section>
+
+  <section class="player-box" id="playerBox">
+    <p class="message">Preparing player...</p>
+  </section>
+
+  <a href="index.html" class="back-button">
+    ← Back to Movies
+  </a>
+
+</main>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+
+  const movieId = params.get("id");
+
+  const movieTitleElement = document.getElementById("movieTitle");
+  const moviePosterElement = document.getElementById("moviePoster");
+  const movieYearElement = document.getElementById("movieYear");
+  const movieIdElement = document.getElementById("movieId");
+  const playerBox = document.getElementById("playerBox");
+
+  async function loadMovie() {
+    if (!movieId || !/^\d+$/.test(movieId)) {
+      movieTitleElement.textContent = "Invalid movie ID";
+      playerBox.innerHTML =
+        '<p class="message">Please select a movie from the homepage.</p>';
+      return;
+    }
+
+    try {
+      const response = await fetch("data/movie_database.json");
+
+      if (!response.ok) {
+        throw new Error("Movie database could not be loaded.");
+      }
+
+      const database = await response.json();
+
+      const allMovies = [
+        ...(database.tamil_movies || []),
+        ...(database.new_ott_releases || []),
+        ...(database.tamil_dubbed || []),
+        ...(database.verified_tamil_audio || [])
+      ];
+
+      const movie = allMovies.find(
+        item => String(item.id) === movieId
+      );
+
+      if (!movie) {
+        movieTitleElement.textContent = "Movie not found";
+        playerBox.innerHTML =
+          '<p class="message">This movie is not in the database.</p>';
+        return;
+      }
+
+      const title = movie.title || movie.original_title || "Movie";
+
+      movieTitleElement.textContent = title;
+      movieIdElement.textContent = "TMDB ID: " + movieId;
+
+      if (movie.release_date) {
+        movieYearElement.textContent =
+          "Release date: " + movie.release_date;
+      }
+
+      if (movie.poster_path) {
+        moviePosterElement.src =
+          "https://image.tmdb.org/t/p/w500" + movie.poster_path;
+      } else {
+        moviePosterElement.style.display = "none";
+      }
+
+      playerBox.innerHTML =
+        '<p class="message">Movie identified. Connect your authorized video source to play it.</p>';
+
+    } catch (error) {
+      console.error(error);
+      movieTitleElement.textContent = "Unable to load movie";
+      playerBox.innerHTML =
+        '<p class="message">Please try again later.</p>';
+    }
+  }
+
+  loadMovie();
+</script>
+
+</body>
+</html>
