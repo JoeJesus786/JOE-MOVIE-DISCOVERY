@@ -1,7 +1,64 @@
 {
-  "checked_at": null,
-  "total": 0,
-  "passed": 0,
+  "checked_at": "2026-12-26T11:44:47.375Z",
+  "total": 11,
+  "passed": 11,
   "failed": 0,
-  "checks": []
+  "status": "HEALTHY",
+  "checks": [
+    {
+      "file": "index.html",
+      "passed": true,
+      "message": "File exists"
+    },
+    {
+      "file": "assets/css/style.css",
+      "passed": true,
+      "message": "File exists"
+    },
+    {
+      "file": "assets/js/app.js",
+      "passed": true,
+      "message": "File exists"
+    },
+    {
+      "file": "data/tamil_movies.json",
+      "passed": true,
+      "message": "Valid JSON"
+    },
+    {
+      "file": "data/new_ott_releases.json",
+      "passed": true,
+      "message": "Valid JSON"
+    },
+    {
+      "file": "data/ott_release_history.json",
+      "passed": true,
+      "message": "Valid JSON"
+    },
+    {
+      "file": "data/tamil_dubbed_discoveries.json",
+      "passed": true,
+      "message": "Valid JSON"
+    },
+    {
+      "file": "data/verified_tamil_audio.json",
+      "passed": true,
+      "message": "Valid JSON"
+    },
+    {
+      "file": "data/movie_database.json",
+      "passed": true,
+      "message": "Valid JSON"
+    },
+    {
+      "file": "sitemap.xml",
+      "passed": true,
+      "message": "File exists"
+    },
+    {
+      "file": "robots.txt",
+      "passed": true,
+      "message": "File exists"
+    }
+  ]
 }
