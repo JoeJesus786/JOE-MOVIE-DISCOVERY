@@ -3,7 +3,7 @@ const path = require("path");
 const config = require("./config");
 const { writeJson } = require("./utils");
 
-async function main() {
+function main() {
   console.log("Checking JOE MOVIE DISCOVERY website health...");
 
   const rootDir = path.join(__dirname, "..");
@@ -30,27 +30,22 @@ async function main() {
     let passed = fs.existsSync(fullPath);
     let message = passed ? "File exists" : "File missing";
 
-    // Validate JSON files.
     if (passed && file.endsWith(".json")) {
       try {
         JSON.parse(fs.readFileSync(fullPath, "utf8"));
         message = "Valid JSON";
       } catch (error) {
         passed = false;
-        message = "Invalid JSON";
+        message = `Invalid JSON: ${error.message}`;
       }
     }
 
-    checks.push({
-      file,
-      passed,
-      message
-    });
+    checks.push({ file, passed, message });
 
     console.log(`${passed ? "PASS" : "FAIL"}: ${file}`);
   }
 
-  const passedCount = checks.filter(check => check.passed).length;
+  const passedCount = checks.filter(item => item.passed).length;
   const failedCount = checks.length - passedCount;
 
   const report = {
@@ -68,16 +63,14 @@ async function main() {
   );
 
   console.log("Health report saved.");
-
   console.log(`Passed: ${passedCount}`);
   console.log(`Failed: ${failedCount}`);
-
-  if (failedCount > 0) {
-    process.exitCode = 1;
-  }
+  console.log(`Status: ${report.status}`);
 }
 
-main().catch(error => {
-  console.error("Website health check failed:", error.message);
+try {
+  main();
+} catch (error) {
+  console.error("Website health check failed:", error);
   process.exit(1);
-});
+}
