@@ -3,45 +3,133 @@ const { readJson, writeJson } = require("./utils");
 const fs = require("fs");
 const path = require("path");
 
+const TMDB_BASE_URL = "https://api.themoviedb.org/3";
+const MAX_CAST = 15;
+const DELAY_MS = 250;
+
+function sleep(ms) {
+  return new Promise(resolve => setTimeout(resolve, ms));
+}
+
+async function getMovieCredits(movieId) {
+  const token = process.env.TMDB_API_TOKEN;
+
+  if (!token) {
+    throw new Error("TMDB_API_TOKEN is missing.");
+  }
+
+  const url = `${TMDB_BASE_URL}/movie/${movieId}/credits`;
+
+  const response = await fetch(url, {
+    headers: {
+      Authorization: `Bearer ${token}`,
+      accept: "application/json"
+    }
+  });
+
+  if (!response.ok) {
+    console.log(`Credits unavailable for movie ${movieId}: ${response.status}`);
+    return null;
+  }
+
+  return response.json();
+}
+
+function addCreditFields(movie, credits) {
+  if (!credits) {
+    return movie;
+  }
+
+  const cast = (credits.cast || [])
+    .slice(0, MAX_CAST)
+    .map(person => ({
+      id: person.id,
+      name: person.name,
+      character: person.character || ""
+    }));
+
+  const directors = (credits.crew || [])
+    .filter(person => person.job === "Director")
+    .map(person => person.name);
+
+  return {
+    ...movie,
+    cast,
+    actors: cast.map(person => person.name),
+    director: directors[0] || "",
+    directors
+  };
+}
+
+async function enrichMovies(movies, cache) {
+  const enriched = [];
+
+  for (const movie of movies) {
+    const movieId = movie.id || movie.tmdb_id || movie.tmdbId;
+
+    if (!movieId) {
+      enriched.push(movie);
+      continue;
+    }
+
+    if (!cache.has(movieId)) {
+      const credits = await getMovieCredits(movieId);
+      cache.set(movieId, credits);
+      await sleep(DELAY_MS);
+    }
+
+    enriched.push(
+      addCreditFields(movie, cache.get(movieId))
+    );
+  }
+
+  return enriched;
+}
+
+function readCollection(filename) {
+  const filePath = path.join(config.DATA_DIR, filename);
+  const data = readJson(filePath, { results: [] });
+
+  if (Array.isArray(data)) {
+    return data;
+  }
+
+  return Array.isArray(data.results) ? data.results : [];
+}
+
 async function main() {
   console.log("Building JOE MOVIE DISCOVERY database...");
 
-  const tamilMovies = readJson(
-    path.join(config.DATA_DIR, "tamil_movies.json"),
-    { results: [] }
-  );
+  const tamilMovies = readCollection("tamil_movies.json");
+  const ottReleases = readCollection("new_ott_releases.json");
+  const dubbedMovies = readCollection("tamil_dubbed_discoveries.json");
+  const verifiedTamilAudio = readCollection("verified_tamil_audio.json");
 
-  const ottReleases = readJson(
-    path.join(config.DATA_DIR, "new_ott_releases.json"),
-    { results: [] }
-  );
+  const cache = new Map();
 
-  const dubbedMovies = readJson(
-    path.join(config.DATA_DIR, "tamil_dubbed_discoveries.json"),
-    { results: [] }
-  );
-
-  const verifiedTamilAudio = readJson(
-    path.join(config.DATA_DIR, "verified_tamil_audio.json"),
-    { results: [] }
-  );
+  console.log("Fetching TMDB actor and director credits...");
 
   const database = {
     updated_at: new Date().toISOString(),
-    tamil_movies: tamilMovies.results || [],
-    new_ott_releases: ottReleases.results || [],
-    tamil_dubbed: dubbedMovies.results || [],
-    verified_tamil_audio: verifiedTamilAudio.results || []
+
+    tamil_movies: await enrichMovies(tamilMovies, cache),
+
+    new_ott_releases: await enrichMovies(ottReleases, cache),
+
+    tamil_dubbed: await enrichMovies(dubbedMovies, cache),
+
+    verified_tamil_audio: await enrichMovies(verifiedTamilAudio, cache)
   };
 
-  writeJson(
-    path.join(config.DATA_DIR, "movie_database.json"),
-    database
+  const outputPath = path.join(
+    config.DATA_DIR,
+    "movie_database.json"
   );
+
+  writeJson(outputPath, database);
 
   console.log("Master database created.");
 
-  // Generate sitemap.xml.
   const websiteUrl =
     "https://joejesus786.github.io/JOE-MOVIE-DISCOVERY/";
 
@@ -64,6 +152,9 @@ async function main() {
   console.log("Newly detected OTT:", database.new_ott_releases.length);
   console.log("Tamil dubbed candidates:", database.tamil_dubbed.length);
   console.log("Verified Tamil audio:", database.verified_tamil_audio.length);
+  console.log("Unique movies processed:", cache.size);
+
+  console.log("Actor and director enrichment completed.");
 }
 
 main().catch(error => {
