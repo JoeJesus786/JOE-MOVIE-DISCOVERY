@@ -28,29 +28,15 @@ header{
     gap:12px;
 }
 
-.logo{
-    color:#e50914;
-    font-size:24px;
-    font-weight:bold;
-    letter-spacing:1px;
-}
-
+.logo{color:#e50914;font-size:24px;font-weight:bold;letter-spacing:1px}
 .tagline{color:#999;font-size:12px}
 
-.container{
-    max-width:1450px;
-    margin:auto;
-    padding:20px 18px;
-}
-
+.container{max-width:1450px;margin:auto;padding:20px 18px}
 .hero{text-align:center;padding:24px 10px}
 .hero h1{margin:0 0 10px;font-size:29px}
 .hero p{color:#aaa;font-size:14px}
 
-.search-area{
-    max-width:1000px;
-    margin:0 auto 30px;
-}
+.search-area{max-width:1000px;margin:0 auto 30px}
 
 .search-modes{
     display:flex;
@@ -71,11 +57,7 @@ header{
     font-weight:bold;
 }
 
-.mode-btn.active{
-    background:#e50914;
-    border-color:#e50914;
-}
-
+.mode-btn.active{background:#e50914;border-color:#e50914}
 .mode-btn:hover{background:#444}
 .mode-btn.active:hover{background:#b80710}
 
@@ -105,12 +87,7 @@ header{
     cursor:pointer;
 }
 
-.search-help{
-    text-align:center;
-    color:#888;
-    font-size:12px;
-    margin-top:11px;
-}
+.search-help{text-align:center;color:#888;font-size:12px;margin-top:11px}
 
 .collection-heading{
     display:flex;
@@ -140,8 +117,7 @@ header{
     transition:border-color .12s,transform .12s;
 }
 
-.movie-card:focus,
-.movie-card:focus-visible{
+.movie-card:focus,.movie-card:focus-visible{
     border-color:#e50914;
     transform:scale(1.025);
     box-shadow:0 0 12px rgba(229,9,20,.4);
@@ -166,13 +142,44 @@ header{
     margin-top:7px;
 }
 
-.movie-card.disabled{opacity:.5;cursor:default}
-
 .loading,.error-message,.no-results{
     text-align:center;
     color:#bbb;
     padding:50px 10px;
     grid-column:1/-1;
+}
+
+.pagination{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin:30px 0;
+}
+
+.pagination button{
+    background:#e50914;
+    color:#fff;
+    border:0;
+    padding:12px 22px;
+    border-radius:5px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.pagination button:disabled{
+    background:#333;
+    color:#888;
+    cursor:not-allowed;
+}
+
+#pageInfo{color:#aaa;font-size:13px}
+
+.status-message{
+    text-align:center;
+    color:#999;
+    font-size:12px;
+    margin:15px 0;
 }
 
 footer{
@@ -198,6 +205,12 @@ footer{
     .search-box input{padding:13px 10px;font-size:13px}
     .search-box button{padding:0 14px}
     .collection-heading h2{font-size:18px}
+    .pagination{gap:8px}
+    .pagination button{padding:10px 13px}
+}
+
+@media(prefers-reduced-motion:reduce){
+    *{transition:none!important}
 }
 </style>
 </head>
@@ -219,17 +232,11 @@ footer{
 <section class="search-area">
 
     <div class="search-modes">
-
         <button class="mode-btn active" data-mode="all">All Movies</button>
-
         <button class="mode-btn" data-mode="actor">Actor</button>
-
         <button class="mode-btn" data-mode="director">Director</button>
-
         <button class="mode-btn" data-mode="dubbed">Tamil Dubbed</button>
-
         <button class="mode-btn" data-mode="ott">OTT Releases</button>
-
     </div>
 
     <div class="search-box">
@@ -238,7 +245,6 @@ footer{
             id="movieSearch"
             placeholder="Search English and Tamil movie titles..."
             autocomplete="off">
-
         <button id="searchButton">Search</button>
     </div>
 
@@ -255,40 +261,57 @@ footer{
         <div class="movie-count" id="movieCount">Loading...</div>
     </div>
 
+    <div id="statusMessage" class="status-message"></div>
+
     <div id="movieGrid" class="movie-grid">
         <div class="loading">Loading movie database...</div>
+    </div>
+
+    <div class="pagination">
+        <button id="previousButton" disabled>Previous</button>
+        <span id="pageInfo">Page 1</span>
+        <button id="nextButton" disabled>Next</button>
     </div>
 
 </section>
 
 </main>
 
-<footer>
-    © 2026 JOE MOVIE DISCOVERY
-</footer>
+<footer>© 2026 JOE MOVIE DISCOVERY</footer>
 
 <script>
 
 /* CONFIGURATION */
 
-const DATABASE_URL="data/movie_database.json";
+const DATABASE_URL = "data/movie_database.json";
 
-const TMDB_IMAGE="https://image.tmdb.org/t/p/w500";
+const API_BASE_URL =
+"https://joe-movie-api.iris-hughes14-1b8.workers.dev";
 
-const PLACEHOLDER=
+const TMDB_IMAGE = "https://image.tmdb.org/t/p/w500";
+
+const PLACEHOLDER =
 "https://placehold.co/500x750/151515/ffffff?text=Poster+Not+Available";
+
+const RESULTS_PER_PAGE = 20;
 
 
 /* STATE */
 
-let allMovies=[];
-let currentResults=[];
-let searchMode="all";
+let allMovies = [];
+let currentResults = [];
+let searchMode = "all";
+let currentPage = 1;
+let totalPages = 1;
+let currentQuery = "";
+let requestNumber = 0;
+let searchTimer = null;
+let activePersonName = "";
 
 
 /* COLLECTIONS */
 
-const COLLECTIONS=[
+const COLLECTIONS = [
     "tamil_movies",
     "new_ott_releases",
     "tamil_dubbed",
@@ -299,77 +322,87 @@ const COLLECTIONS=[
 
 /* HELPERS */
 
-function cleanText(value){
-    if(value===null||value===undefined)return "";
-    if(typeof value==="string"||typeof value==="number")return String(value);
+function cleanText(value) {
+    if (value === null || value === undefined) return "";
+    if (typeof value === "string" || typeof value === "number") {
+        return String(value);
+    }
     return "";
 }
 
-function getTitle(movie){
+function getTitle(movie) {
     return cleanText(
-        movie.title||
-        movie.name||
-        movie.original_title||
+        movie.title ||
+        movie.name ||
+        movie.original_title ||
         "Unknown Movie"
     );
 }
 
-function getMovieId(movie){
-    return movie.id||movie.tmdb_id||movie.tmdbId||null;
+function getMovieId(movie) {
+    return movie.id || movie.tmdb_id || movie.tmdbId || null;
 }
 
-function getYear(movie){
-    const date=movie.release_date||movie.first_air_date||movie.year||"";
-    const match=String(date).match(/\d{4}/);
-    return match?match[0]:"";
+function getYear(movie) {
+    const date =
+        movie.release_date ||
+        movie.first_air_date ||
+        movie.year ||
+        "";
+
+    const match = String(date).match(/\d{4}/);
+    return match ? match[0] : "";
 }
 
-function getPoster(movie){
-    const poster=movie.poster_path||movie.poster||movie.poster_url||"";
+function getPoster(movie) {
+    const poster =
+        movie.poster_path ||
+        movie.poster ||
+        movie.poster_url ||
+        "";
 
-    if(!poster)return PLACEHOLDER;
+    if (!poster) return PLACEHOLDER;
 
-    if(String(poster).startsWith("http"))return poster;
+    if (String(poster).startsWith("http")) return poster;
 
-    return TMDB_IMAGE+poster;
+    return TMDB_IMAGE + poster;
 }
 
+function extractPeople(value) {
+    if (!value) return [];
 
-/* PEOPLE HELPERS */
+    if (typeof value === "string") return [value];
 
-function extractPeople(value){
+    if (Array.isArray(value)) {
+        return value.flatMap(item => {
+            if (typeof item === "string") return [item];
 
-    if(!value)return [];
+            if (item && typeof item === "object") {
+                const name =
+                    item.name ||
+                    item.original_name ||
+                    item.title;
 
-    if(typeof value==="string")return [value];
-
-    if(Array.isArray(value)){
-
-        return value.flatMap(item=>{
-
-            if(typeof item==="string")return [item];
-
-            if(item&&typeof item==="object"){
-                const name=item.name||item.original_name||item.title;
-                return name?[name]:[];
+                return name ? [name] : [];
             }
 
             return [];
         });
     }
 
-    if(typeof value==="object"){
-        const name=value.name||value.original_name||"";
-        return name?[name]:[];
+    if (typeof value === "object") {
+        const name = value.name || value.original_name || "";
+        return name ? [name] : [];
     }
 
     return [];
 }
 
 
-function getActors(movie){
+/* PEOPLE */
 
-    const fields=[
+function getActors(movie) {
+    const fields = [
         movie.cast,
         movie.actors,
         movie.actor,
@@ -382,10 +415,8 @@ function getActors(movie){
     return [...new Set(fields.flatMap(extractPeople))];
 }
 
-
-function getDirectors(movie){
-
-    const fields=[
+function getDirectors(movie) {
+    const fields = [
         movie.director,
         movie.directors,
         movie.credits?.directors,
@@ -393,22 +424,22 @@ function getDirectors(movie){
         movie.credits_data?.directors
     ];
 
-    let directors=fields.flatMap(extractPeople);
+    let directors = fields.flatMap(extractPeople);
 
-    const crew=
-        movie.credits?.crew||
-        movie.credits_data?.crew||
-        movie.crew||
+    const crew =
+        movie.credits?.crew ||
+        movie.credits_data?.crew ||
+        movie.crew ||
         [];
 
-    if(Array.isArray(crew)){
-        crew.forEach(person=>{
-            if(
-                person&&
-                person.job&&
-                person.job.toLowerCase()==="director"&&
+    if (Array.isArray(crew)) {
+        crew.forEach(person => {
+            if (
+                person &&
+                person.job &&
+                person.job.toLowerCase() === "director" &&
                 person.name
-            ){
+            ) {
                 directors.push(person.name);
             }
         });
@@ -420,286 +451,529 @@ function getDirectors(movie){
 
 /* NORMALIZE */
 
-function normalizeMovie(movie,collection){
-
+function normalizeMovie(movie, collection = "tmdb") {
     return {
         ...movie,
-        id:getMovieId(movie),
-        title:getTitle(movie),
-        year:getYear(movie),
-        poster:getPoster(movie),
-        actors:getActors(movie),
-        directors:getDirectors(movie),
-        sourceCollection:collection
+        id: getMovieId(movie),
+        title: getTitle(movie),
+        year: getYear(movie),
+        poster: getPoster(movie),
+        actors: getActors(movie),
+        directors: getDirectors(movie),
+        sourceCollection: collection
     };
 }
 
 
-/* LOAD DATABASE */
+/* DEDUPLICATE */
 
-async function loadDatabase(){
+function mergeMovies(...groups) {
+    const unique = new Map();
 
-    const grid=document.getElementById("movieGrid");
+    groups.flat().forEach(record => {
+        if (!record) return;
 
-    try{
+        const movie = normalizeMovie(record);
 
-        const response=await fetch(DATABASE_URL+"?t="+Date.now());
+        const key = movie.id
+            ? String(movie.id)
+            : movie.title.toLowerCase() + "_" + movie.year;
 
-        if(!response.ok)throw new Error("Database could not be loaded.");
+        if (!unique.has(key)) {
+            unique.set(key, movie);
+        } else {
+            const existing = unique.get(key);
 
-        const database=await response.json();
+            if (!existing.actors.length && movie.actors.length) {
+                existing.actors = movie.actors;
+            }
 
-        const uniqueMovies=new Map();
+            if (!existing.directors.length && movie.directors.length) {
+                existing.directors = movie.directors;
+            }
 
-        COLLECTIONS.forEach(collection=>{
+            if (
+                existing.poster === PLACEHOLDER &&
+                movie.poster !== PLACEHOLDER
+            ) {
+                existing.poster = movie.poster;
+            }
+        }
+    });
 
-            const records=database[collection];
+    return Array.from(unique.values());
+}
 
-            if(!Array.isArray(records))return;
 
-            records.forEach(record=>{
+/* LOAD LOCAL DATABASE */
 
-                if(!record||typeof record!=="object")return;
+async function loadDatabase() {
+    try {
+        const response = await fetch(DATABASE_URL + "?t=" + Date.now());
 
-                const movie=normalizeMovie(record,collection);
+        if (!response.ok) {
+            throw new Error("Database could not be loaded.");
+        }
 
-                const key=movie.id
-                    ?String(movie.id)
-                    :movie.title.toLowerCase()+"_"+movie.year;
+        const database = await response.json();
 
-                if(!uniqueMovies.has(key)){
+        const collections = COLLECTIONS.map(name =>
+            Array.isArray(database[name]) ? database[name] : []
+        );
 
-                    uniqueMovies.set(key,movie);
+        allMovies = mergeMovies(...collections);
 
-                }else{
-
-                    const existing=uniqueMovies.get(key);
-
-                    if(!existing.actors.length&&movie.actors.length){
-                        existing.actors=movie.actors;
-                    }
-
-                    if(!existing.directors.length&&movie.directors.length){
-                        existing.directors=movie.directors;
-                    }
-
-                    if(existing.poster===PLACEHOLDER&&movie.poster!==PLACEHOLDER){
-                        existing.poster=movie.poster;
-                    }
-
-                    /* Preserve all collection memberships */
-
-                    existing.sourceCollections=[
-                        ...new Set([
-                            ...(existing.sourceCollections||[existing.sourceCollection]),
-                            collection
-                        ])
-                    ];
-                }
-
-            });
-
-        });
-
-        allMovies=Array.from(uniqueMovies.values());
+        document.getElementById("movieCount").textContent =
+            allMovies.length + " local database movies";
 
         searchMovies();
 
-    }catch(error){
+    } catch (error) {
+        console.error("Database error:", error);
 
-        console.error(error);
+        document.getElementById("movieGrid").innerHTML =
+            '<div class="error-message">Unable to load local database. Live TMDB search can still work.</div>';
 
-        grid.innerHTML=
-            '<div class="error-message">Unable to load movie database. Please check your database file.</div>';
-
-        document.getElementById("movieCount").textContent="Database unavailable";
+        document.getElementById("movieCount").textContent =
+            "Local database unavailable";
     }
 }
 
 
-/* FILTER AND SEARCH */
+/* API REQUEST */
 
-function searchMovies(){
+async function apiRequest(path) {
+    const response = await fetch(API_BASE_URL + path);
 
-    const query=document.getElementById("movieSearch").value.trim().toLowerCase();
+    const data = await response.json();
 
-    const titles={
-        all:"All Movies",
-        actor:"Actor Search Results",
-        director:"Director Search Results",
-        dubbed:"Tamil Dubbed Movies",
-        ott:"OTT Releases"
-    };
+    if (!response.ok) {
+        throw new Error(
+            data.details ||
+            data.error ||
+            "API request failed"
+        );
+    }
 
-    const help={
-        all:"Search all English and Tamil movie titles.",
-        actor:"Find movies featuring your favourite actor.",
-        director:"Find movies by director name.",
-        dubbed:"Browse Tamil-dubbed discovery candidates. Audio requires verification.",
-        ott:"Browse movies with newly detected Indian OTT availability."
-    };
+    return data;
+}
 
-    document.getElementById("sectionTitle").textContent=titles[searchMode];
 
-    document.getElementById("searchHelp").textContent=help[searchMode];
+/* LOCAL SEARCH */
 
-    let results=allMovies;
+function getLocalResults(query, mode) {
+    const q = query.toLowerCase();
 
-    if(searchMode==="dubbed"){
+    let results = allMovies;
 
-        results=allMovies.filter(movie=>
-            (movie.sourceCollections||[movie.sourceCollection]).some(collection=>
-                collection==="tamil_dubbed"||
-                collection==="tamil_dubbed_discoveries"||
-                collection==="verified_tamil_audio"
+    if (mode === "dubbed") {
+        results = results.filter(movie =>
+            COLLECTIONS_FOR_MOVIE(movie).some(collection =>
+                collection === "tamil_dubbed" ||
+                collection === "tamil_dubbed_discoveries" ||
+                collection === "verified_tamil_audio"
             )
         );
-
     }
 
-    if(searchMode==="ott"){
+    if (mode === "ott") {
+        results = results.filter(movie =>
+            COLLECTIONS_FOR_MOVIE(movie).includes("new_ott_releases")
+        );
+    }
 
-        results=allMovies.filter(movie=>
-            (movie.sourceCollections||[movie.sourceCollection]).includes("new_ott_releases")
+    if (!q) return results;
+
+    return results.filter(movie => {
+        const title = movie.title.toLowerCase();
+
+        const originalTitle =
+            cleanText(movie.original_title).toLowerCase();
+
+        const actors = movie.actors.join(" ").toLowerCase();
+
+        const directors = movie.directors.join(" ").toLowerCase();
+
+        if (mode === "all" || mode === "dubbed" || mode === "ott") {
+            return title.includes(q) || originalTitle.includes(q);
+        }
+
+        if (mode === "actor") return actors.includes(q);
+
+        if (mode === "director") return directors.includes(q);
+
+        return false;
+    });
+}
+
+function COLLECTIONS_FOR_MOVIE(movie) {
+    return movie.sourceCollections || [movie.sourceCollection];
+}
+
+
+/* DISPLAY STATUS */
+
+function setStatus(message) {
+    document.getElementById("statusMessage").textContent = message;
+}
+
+
+/* MAIN SEARCH */
+
+async function searchMovies() {
+    const input = document.getElementById("movieSearch");
+
+    const query = input.value.trim();
+
+    currentQuery = query;
+    currentPage = 1;
+    activePersonName = "";
+
+    const thisRequest = ++requestNumber;
+
+    if (searchMode === "dubbed" || searchMode === "ott") {
+        currentResults = getLocalResults(query, searchMode);
+        totalPages = Math.max(
+            1,
+            Math.ceil(currentResults.length / RESULTS_PER_PAGE)
         );
 
+        setStatus("Showing automated local database results.");
+        displayCurrentPage();
+        return;
     }
 
-    if(query){
+    if (!query) {
+        currentResults = allMovies;
+        totalPages = Math.max(
+            1,
+            Math.ceil(currentResults.length / RESULTS_PER_PAGE)
+        );
 
-        results=results.filter(movie=>{
-
-            const title=movie.title.toLowerCase();
-
-            const originalTitle=cleanText(movie.original_title).toLowerCase();
-
-            const actors=movie.actors.join(" ").toLowerCase();
-
-            const directors=movie.directors.join(" ").toLowerCase();
-
-            if(searchMode==="all"||searchMode==="dubbed"||searchMode==="ott"){
-                return title.includes(query)||originalTitle.includes(query);
-            }
-
-            if(searchMode==="actor"){
-                return actors.includes(query);
-            }
-
-            if(searchMode==="director"){
-                return directors.includes(query);
-            }
-
-            return false;
-        });
+        setStatus("Showing local database. Enter a search term for live TMDB results.");
+        displayCurrentPage();
+        return;
     }
 
-    currentResults=results;
+    setStatus("Searching TMDB and local database...");
 
-    renderMovies(results);
+    document.getElementById("movieGrid").innerHTML =
+        '<div class="loading">Searching movies...</div>';
+
+    try {
+        if (searchMode === "all") {
+            await searchAllMovies(query, 1, thisRequest);
+        } else {
+            await searchPersonMovies(query, searchMode, thisRequest);
+        }
+    } catch (error) {
+        if (thisRequest !== requestNumber) return;
+
+        console.error(error);
+
+        currentResults = getLocalResults(query, searchMode);
+
+        totalPages = Math.max(
+            1,
+            Math.ceil(currentResults.length / RESULTS_PER_PAGE)
+        );
+
+        setStatus("Live TMDB search failed. Showing matching local database results. " + error.message);
+
+        displayCurrentPage();
+    }
+}
+
+
+/* ALL MOVIES - LIVE TMDB SEARCH */
+
+async function searchAllMovies(query, page, thisRequest) {
+    const data = await apiRequest(
+        "/api/search/movie?query=" +
+        encodeURIComponent(query) +
+        "&page=" + page
+    );
+
+    if (thisRequest !== requestNumber) return;
+
+    const liveMovies = (data.results || []).map(movie =>
+        normalizeMovie(movie, "tmdb")
+    );
+
+    const localMovies = getLocalResults(query, "all");
+
+    currentResults = mergeMovies(liveMovies, localMovies);
+
+    currentPage = page;
+
+    totalPages = Math.max(1, data.total_pages || 1);
+
+    setStatus(
+        "Live TMDB results + local database matches. " +
+        (data.total_results || 0) + " TMDB matches."
+    );
+
+    displayCurrentPage();
+}
+
+
+/* ACTOR / DIRECTOR SEARCH */
+
+async function searchPersonMovies(query, mode, thisRequest) {
+    const people = await apiRequest(
+        "/api/search/person?query=" +
+        encodeURIComponent(query) +
+        "&page=1"
+    );
+
+    if (thisRequest !== requestNumber) return;
+
+    if (!people.results || !people.results.length) {
+        currentResults = getLocalResults(query, mode);
+        totalPages = Math.max(
+            1,
+            Math.ceil(currentResults.length / RESULTS_PER_PAGE)
+        );
+
+        setStatus("No matching person found in TMDB. Showing local matches.");
+        displayCurrentPage();
+        return;
+    }
+
+    /*
+       Use the highest-ranked TMDB person result.
+       This avoids mixing filmographies of different people
+       with the same or similar names.
+    */
+
+    const person = people.results[0];
+
+    activePersonName = person.name || query;
+
+    const credits = await apiRequest(
+        "/api/person/" + person.id + "/movie_credits"
+    );
+
+    if (thisRequest !== requestNumber) return;
+
+    let movies = [];
+
+    if (mode === "actor") {
+        movies = credits.cast || [];
+    }
+
+    if (mode === "director") {
+        movies = (credits.crew || []).filter(personCredit =>
+            personCredit.job &&
+            personCredit.job.toLowerCase() === "director"
+        );
+    }
+
+    const localMovies = getLocalResults(query, mode);
+
+    currentResults = mergeMovies(movies, localMovies);
+
+    totalPages = Math.max(
+        1,
+        Math.ceil(currentResults.length / RESULTS_PER_PAGE)
+    );
+
+    currentPage = 1;
+
+    setStatus(
+        "TMDB person: " + activePersonName +
+        ". Filmography + local database matches."
+    );
+
+    displayCurrentPage();
+}
+
+
+/* PAGINATION */
+
+function displayCurrentPage() {
+    const start = (currentPage - 1) * RESULTS_PER_PAGE;
+
+    const pageMovies = currentResults.slice(
+        start,
+        start + RESULTS_PER_PAGE
+    );
+
+    renderMovies(pageMovies);
+
+    document.getElementById("pageInfo").textContent =
+        "Page " + currentPage + " of " + totalPages;
+
+    document.getElementById("previousButton").disabled =
+        currentPage <= 1;
+
+    document.getElementById("nextButton").disabled =
+        currentPage >= totalPages;
+
+    document.getElementById("movieCount").textContent =
+        currentResults.length + " matching movies";
+}
+
+
+/* NEXT PAGE */
+
+async function nextPage() {
+    if (currentPage >= totalPages) return;
+
+    const query = currentQuery;
+
+    if (searchMode === "all" && query) {
+        const thisRequest = ++requestNumber;
+
+        currentPage++;
+
+        setStatus("Loading next TMDB page...");
+
+        document.getElementById("movieGrid").innerHTML =
+            '<div class="loading">Loading page...</div>';
+
+        try {
+            await searchAllMovies(query, currentPage, thisRequest);
+        } catch (error) {
+            currentPage--;
+            setStatus("Unable to load next page: " + error.message);
+            displayCurrentPage();
+        }
+
+        return;
+    }
+
+    currentPage++;
+    displayCurrentPage();
+}
+
+
+/* PREVIOUS PAGE */
+
+async function previousPage() {
+    if (currentPage <= 1) return;
+
+    const query = currentQuery;
+
+    if (searchMode === "all" && query) {
+        const thisRequest = ++requestNumber;
+
+        currentPage--;
+
+        setStatus("Loading previous TMDB page...");
+
+        document.getElementById("movieGrid").innerHTML =
+            '<div class="loading">Loading page...</div>';
+
+        try {
+            await searchAllMovies(query, currentPage, thisRequest);
+        } catch (error) {
+            currentPage++;
+            setStatus("Unable to load previous page: " + error.message);
+            displayCurrentPage();
+        }
+
+        return;
+    }
+
+    currentPage--;
+    displayCurrentPage();
 }
 
 
 /* RENDER MOVIES */
 
-function renderMovies(movies){
+function renderMovies(movies) {
+    const grid = document.getElementById("movieGrid");
 
-    const grid=document.getElementById("movieGrid");
+    grid.innerHTML = "";
 
-    const count=document.getElementById("movieCount");
-
-    grid.innerHTML="";
-
-    count.textContent=movies.length+" movies";
-
-    if(!movies.length){
-
-        grid.innerHTML=
+    if (!movies.length) {
+        grid.innerHTML =
             '<div class="no-results">No matching movies found.</div>';
-
         return;
     }
 
-    const fragment=document.createDocumentFragment();
+    const fragment = document.createDocumentFragment();
 
-    movies.forEach(movie=>{
+    movies.forEach(movie => {
+        const card = document.createElement("div");
 
-        const card=document.createElement("div");
+        card.className = "movie-card";
 
-        card.className="movie-card";
+        const image = document.createElement("img");
 
-        const image=document.createElement("img");
+        image.src = movie.poster;
+        image.alt = movie.title;
+        image.loading = "lazy";
+        image.decoding = "async";
 
-        image.src=movie.poster;
-        image.alt=movie.title;
-        image.loading="lazy";
-        image.decoding="async";
-
-        image.onerror=function(){
-            this.onerror=null;
-            this.src=PLACEHOLDER;
+        image.onerror = function() {
+            this.onerror = null;
+            this.src = PLACEHOLDER;
         };
 
-        const info=document.createElement("div");
+        const info = document.createElement("div");
 
-        info.className="movie-info";
+        info.className = "movie-info";
 
-        const title=document.createElement("div");
+        const title = document.createElement("div");
 
-        title.className="movie-title";
-        title.textContent=movie.title;
+        title.className = "movie-title";
+        title.textContent = movie.title;
 
-        const year=document.createElement("div");
+        const year = document.createElement("div");
 
-        year.className="movie-year";
-        year.textContent=movie.year||"Year unavailable";
+        year.className = "movie-year";
+        year.textContent = movie.year || "Year unavailable";
 
-        const people=document.createElement("div");
+        const people = document.createElement("div");
 
-        people.className="movie-people";
+        people.className = "movie-people";
 
-        const actorText=movie.actors.length
-            ?"Cast: "+movie.actors.slice(0,3).join(", ")
-            :"";
+        const actorText = movie.actors.length
+            ? "Cast: " + movie.actors.slice(0, 3).join(", ")
+            : "";
 
-        const directorText=movie.directors.length
-            ?"Director: "+movie.directors.slice(0,2).join(", ")
-            :"";
+        const directorText = movie.directors.length
+            ? "Director: " + movie.directors.slice(0, 2).join(", ")
+            : "";
 
-        people.textContent=[actorText,directorText].filter(Boolean).join(" | ");
+        people.textContent =
+            [actorText, directorText].filter(Boolean).join(" | ");
 
-        info.append(title,year);
+        info.append(title, year);
 
-        if(people.textContent)info.appendChild(people);
+        if (people.textContent) {
+            info.appendChild(people);
+        }
 
-        card.append(image,info);
+        card.append(image, info);
 
-        if(movie.id){
+        if (movie.id) {
+            card.tabIndex = 0;
 
-            card.tabIndex=0;
+            card.setAttribute("role", "button");
 
-            card.setAttribute("role","button");
+            card.setAttribute(
+                "aria-label",
+                movie.title + " " + movie.year
+            );
 
-            card.setAttribute("aria-label",movie.title+" "+movie.year);
+            card.addEventListener("click", () => openMovie(movie.id));
 
-            card.addEventListener("click",()=>openMovie(movie.id));
-
-            card.addEventListener("keydown",event=>{
-
-                if(event.key==="Enter"||event.key===" "){
+            card.addEventListener("keydown", event => {
+                if (event.key === "Enter" || event.key === " ") {
                     event.preventDefault();
                     openMovie(movie.id);
                 }
-
             });
-
-        }else{
-
+        } else {
             card.classList.add("disabled");
-            card.tabIndex=-1;
+            card.tabIndex = -1;
         }
 
         fragment.appendChild(card);
-
     });
 
     grid.appendChild(fragment);
@@ -708,59 +982,95 @@ function renderMovies(movies){
 
 /* OPEN PLAYER */
 
-function openMovie(id){
-
-    window.location.href="player.html?id="+encodeURIComponent(id);
-
+function openMovie(id) {
+    window.location.href =
+        "player.html?id=" + encodeURIComponent(id);
 }
 
 
-/* FILTER BUTTONS */
+/* MODE BUTTONS */
 
-document.querySelectorAll(".mode-btn").forEach(button=>{
-
-    button.addEventListener("click",()=>{
-
-        document.querySelectorAll(".mode-btn").forEach(item=>{
+document.querySelectorAll(".mode-btn").forEach(button => {
+    button.addEventListener("click", () => {
+        document.querySelectorAll(".mode-btn").forEach(item => {
             item.classList.remove("active");
         });
 
         button.classList.add("active");
 
-        searchMode=button.dataset.mode;
+        searchMode = button.dataset.mode;
 
-        const input=document.getElementById("movieSearch");
+        const input = document.getElementById("movieSearch");
 
-        const placeholders={
-            all:"Search English and Tamil movie titles...",
-            actor:"Enter actor name...",
-            director:"Enter director name...",
-            dubbed:"Search Tamil-dubbed movie titles...",
-            ott:"Search OTT release movie titles..."
+        const placeholders = {
+            all: "Search English and Tamil movie titles...",
+            actor: "Enter actor name...",
+            director: "Enter director name...",
+            dubbed: "Search Tamil-dubbed movie titles...",
+            ott: "Search OTT release movie titles..."
         };
 
-        input.placeholder=placeholders[searchMode];
+        const help = {
+            all: "Search the full TMDB movie catalogue and local database.",
+            actor: "Search an actor and explore their TMDB filmography.",
+            director: "Search a director and explore their directed movies.",
+            dubbed: "Browse Tamil-dubbed discovery candidates. Audio requires verification.",
+            ott: "Browse movies with newly detected Indian OTT availability."
+        };
+
+        input.placeholder = placeholders[searchMode];
+
+        document.getElementById("searchHelp").textContent =
+            help[searchMode];
+
+        input.value = "";
+
+        currentPage = 1;
+        currentQuery = "";
+        activePersonName = "";
+
+        requestNumber++;
 
         searchMovies();
 
         input.focus();
     });
-
 });
 
 
 /* SEARCH EVENTS */
 
 document.getElementById("searchButton")
-.addEventListener("click",searchMovies);
-
-document.getElementById("movieSearch")
-.addEventListener("input",searchMovies);
-
-document.getElementById("movieSearch")
-.addEventListener("keydown",event=>{
-    if(event.key==="Enter")searchMovies();
+.addEventListener("click", () => {
+    clearTimeout(searchTimer);
+    searchMovies();
 });
+
+document.getElementById("movieSearch")
+.addEventListener("input", () => {
+    clearTimeout(searchTimer);
+
+    searchTimer = setTimeout(() => {
+        searchMovies();
+    }, 500);
+});
+
+document.getElementById("movieSearch")
+.addEventListener("keydown", event => {
+    if (event.key === "Enter") {
+        clearTimeout(searchTimer);
+        searchMovies();
+    }
+});
+
+
+/* PAGINATION EVENTS */
+
+document.getElementById("nextButton")
+.addEventListener("click", nextPage);
+
+document.getElementById("previousButton")
+.addEventListener("click", previousPage);
 
 
 /* START */
