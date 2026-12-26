@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jo jesus786.github.io/JOE-MOVIE-DISCOVERY/sitemap.xml
