@@ -1,34 +1,7 @@
-name: 05 - Website Health Checker
-
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: "10 2 * * *"
-
-permissions:
-  contents: write
-
-jobs:
-  website-health-check:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 20
-
-      - name: Run Website Health Checker
-        run: node Scripts/05_check_site_health.js
-
-      - name: Save health report
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/website_health.json
-          git diff --cached --quiet || git commit -m "Update website health report"
-          git push
-          
+- name: Commit health report
+  run: |
+    git config user.name "github-actions[bot]"
+    git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+    git add data/website_health.json
+    git diff --cached --quiet || git commit -m "Update website health report"
+    git push
