@@ -9,34 +9,38 @@
 
 <style>
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
 body {
+    margin: 0;
     background: #080808;
     color: #fff;
     font-family: Arial, sans-serif;
     overflow: hidden;
 }
 
-.player {
-    width: 100%;
-    height: 100vh;
+/* PLAYER MODAL */
+
+.player-modal {
+    position: fixed;
+    inset: 0;
+    background: #000;
     display: flex;
     flex-direction: column;
-    background: #080808;
+    z-index: 9999;
 }
 
+/* HEADER */
+
 .player-header {
-    min-height: 60px;
     background: #111;
+    min-height: 60px;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 10px 18px;
-    gap: 12px;
+    gap: 10px;
+    padding: 10px 14px;
     border-bottom: 1px solid #292929;
 }
 
@@ -47,154 +51,143 @@ body {
     white-space: nowrap;
 }
 
-.movie-title {
-    flex: 1;
-    text-align: center;
-    font-size: 16px;
+.player-title {
+    font-size: 14px;
     font-weight: bold;
     overflow: hidden;
-    text-overflow: ellipsis;
     white-space: nowrap;
+    text-overflow: ellipsis;
+    flex: 1;
+    min-width: 0;
 }
 
-.header-buttons {
+.player-actions {
     display: flex;
     gap: 8px;
+    flex-wrap: wrap;
 }
 
-button {
-    border: none;
-    cursor: pointer;
-    color: white;
-    font-size: 13px;
-    font-weight: bold;
-    padding: 10px 14px;
-    border-radius: 5px;
+.player-actions button,
+.server-buttons button {
+    border: 2px solid transparent;
     background: #292929;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
 }
 
-button:hover,
-button:focus {
-    outline: 2px solid #e50914;
+.player-actions button:focus,
+.server-buttons button:focus {
+    outline: none;
+    border-color: #e50914;
     background: #444;
+    box-shadow: 0 0 0 2px rgba(229,9,20,.3);
 }
 
-.close-btn {
+.player-actions .close-btn {
     background: #e50914;
 }
 
-.video-container {
+.player-actions .active,
+.server-buttons button.active {
+    background: #e50914;
+    border-color: #e50914;
+}
+
+/* VIDEO AREA */
+
+.video-area {
     flex: 1;
     min-height: 0;
     position: relative;
     background: #000;
 }
 
-/* Only the streaming iframe is displayed */
-.video-container iframe {
+.video-area iframe {
     width: 100%;
     height: 100%;
-    border: 0;
+    border: none;
     display: block;
     background: #000;
 }
 
-/* Hide website-created loading and connecting elements */
-#videoMessage,
-#loadingMessage,
-.connecting-message,
-.loading-overlay,
-.video-overlay,
-.server-loading,
-.connection-message {
-    display: none !important;
-    visibility: hidden !important;
-    opacity: 0 !important;
-    pointer-events: none !important;
-}
+/* SERVER AREA */
 
-.server-panel {
+.server-area {
     background: #111;
-    padding: 12px 15px;
+    padding: 12px;
     border-top: 1px solid #292929;
 }
 
-.server-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    margin-bottom: 10px;
-    gap: 10px;
+.server-buttons {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    gap: 9px;
+    width: 100%;
 }
 
-.server-heading h3 {
-    font-size: 14px;
+.server-buttons button {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 5px;
+    white-space: nowrap;
+    font-weight: bold;
+}
+
+.server-area.locked .server-buttons {
+    display: none;
 }
 
 .server-status {
-    color: #aaa;
+    text-align: center;
     font-size: 12px;
-}
-
-.server-buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-}
-
-.server-btn {
-    background: #292929;
-    min-width: 85px;
-}
-
-.server-btn.active {
-    background: #e50914;
-    outline: 2px solid #e50914;
-}
-
-.server-buttons.hidden {
-    display: none;
-}
-
-.locked-message {
-    display: none;
     color: #aaa;
-    font-size: 13px;
+    margin-top: 9px;
 }
 
-.locked-message.show {
-    display: block;
+/* TABLET */
+
+@media(max-width:1000px) {
+    .server-buttons {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
-@media (max-width: 650px) {
+/* MOBILE */
+
+@media(max-width:650px) {
     .player-header {
-        padding: 8px;
         flex-wrap: wrap;
     }
 
     .logo {
-        font-size: 16px;
+        font-size: 18px;
     }
 
-    .movie-title {
-        order: 3;
+    .player-title {
         flex-basis: 100%;
-        text-align: left;
+        order: 2;
     }
 
-    .header-buttons button {
-        padding: 8px;
-        font-size: 11px;
+    .player-actions {
+        flex: 1;
+        justify-content: flex-end;
     }
 
-    .server-panel {
-        padding: 10px;
+    .player-actions button {
+        padding: 9px 10px;
+        font-size: 12px;
     }
 
-    .server-btn {
-        flex: 1 1 65px;
-        min-width: 0;
-        padding: 10px 5px;
+    .server-buttons {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .server-buttons button {
+        padding: 12px 3px;
         font-size: 12px;
     }
 }
@@ -203,303 +196,530 @@ button:focus {
 
 <body>
 
-<div class="player">
+<div class="player-modal" id="playerModal">
 
-    <header class="player-header">
+    <div class="player-header">
 
         <div class="logo">JOE MOVIE</div>
 
-        <div class="movie-title" id="movieTitle">
+        <div class="player-title" id="playerTitle">
             Loading movie...
         </div>
 
-        <div class="header-buttons">
+        <div class="player-actions">
 
             <button id="lockButton" onclick="toggleLock()">
                 Lock
             </button>
 
-            <button onclick="toggleFullscreen()">
+            <button id="fullscreenButton" onclick="toggleFullscreen()">
                 Full Screen
             </button>
 
-            <button class="close-btn" onclick="closePlayer()">
+            <button id="closeButton" class="close-btn" onclick="closePlayer()">
                 Close
             </button>
 
         </div>
 
-    </header>
+    </div>
 
-    <main class="video-container">
+    <div class="video-area">
 
         <iframe
             id="videoFrame"
-            src="about:blank"
-            allow="encrypted-media; autoplay *; fullscreen *; picture-in-picture"
+            allow="encrypted-media; autoplay *; fullscreen *"
             allowfullscreen
-            referrerpolicy="origin"
-            title="Movie Player">
+            referrerpolicy="origin">
         </iframe>
 
-    </main>
+    </div>
 
-    <section class="server-panel">
+    <div class="server-area" id="serverArea">
 
-        <div class="server-heading">
-            <h3>Select Streaming Server</h3>
+        <div class="server-buttons">
 
-            <span class="server-status" id="serverStatus">
-                Select a server
-            </span>
-        </div>
-
-        <div class="server-buttons" id="serverButtons">
-
-            <button class="server-btn" data-server="1"
-                onclick="changeServer(1)">Server 1</button>
-
-            <button class="server-btn" data-server="2"
-                onclick="changeServer(2)">Server 2</button>
-
-            <button class="server-btn" data-server="3"
-                onclick="changeServer(3)">Server 3</button>
-
-            <button class="server-btn" data-server="4"
-                onclick="changeServer(4)">Server 4</button>
-
-            <button class="server-btn" data-server="5"
-                onclick="changeServer(5)">Server 5</button>
-
-            <button class="server-btn" data-server="6"
-                onclick="changeServer(6)">Server 6</button>
-
-            <button class="server-btn" data-server="7"
-                onclick="changeServer(7)">Server 7</button>
-
-            <button class="server-btn" data-server="8"
-                onclick="changeServer(8)">Server 8</button>
+            <button onclick="changeServer(1)" id="server1">Server 1</button>
+            <button onclick="changeServer(2)" id="server2">Server 2</button>
+            <button onclick="changeServer(3)" id="server3">Server 3</button>
+            <button onclick="changeServer(4)" id="server4">Server 4</button>
+            <button onclick="changeServer(5)" id="server5">Server 5</button>
+            <button onclick="changeServer(6)" id="server6">Server 6</button>
+            <button onclick="changeServer(7)" id="server7">Server 7</button>
+            <button onclick="changeServer(8)" id="server8">Server 8</button>
 
         </div>
 
-        <div class="locked-message" id="lockedMessage">
-            Player controls locked. Press Unlock to show servers.
+        <div class="server-status" id="serverStatus">
+            Select a server
         </div>
 
-    </section>
+    </div>
 
 </div>
 
 <script>
 
-const params = new URLSearchParams(window.location.search);
-const movieId = params.get("id");
-
-const videoFrame = document.getElementById("videoFrame");
-const movieTitle = document.getElementById("movieTitle");
-const serverStatus = document.getElementById("serverStatus");
-const serverButtons = document.getElementById("serverButtons");
-const lockedMessage = document.getElementById("lockedMessage");
-const lockButton = document.getElementById("lockButton");
-
-let isLocked = false;
+/* CONFIGURATION */
 
 const DATABASE_URL = "data/movie_database.json";
 
-/* STREAMING SERVERS */
-function getServerUrl(server, id) {
+let currentMovieId = null;
+let currentServer = 1;
+let currentMovieTitle = "";
+let currentMovieYear = "";
+let isLocked = false;
 
-    switch (server) {
+
+/* GET MOVIE ID FROM URL */
+
+const params = new URLSearchParams(window.location.search);
+
+const movieId = params.get("id");
+
+
+/* SERVER URLS */
+
+function getServerUrl(server, movieId) {
+
+    switch(server) {
 
         case 1:
-            return `https://vidstuck.cc/embed/movie/${id}?autoplay=true`;
+            return `https://vidstuck.cc/embed/movie/${movieId}?branding=StreameX&loading=2&back=true&autoplay=true`;
 
         case 2:
-            return `https://vidstuck.cc/embed/movie/${id}?autoplay=true`;
+            return `https://vidstuck.cc/embed/movie/${movieId}?branding=StreameX&loading=1&back=true&autoplay=true`;
 
         case 3:
-            return `https://vidbolt.pro/movie/${id}?autoplay=true`;
+            return `https://vidbolt.pro/movie/${movieId}?autoplay=true`;
 
         case 4:
-            return `https://bingeapi.st/embed/movie/${id}?autoplay=true&mute=false`;
+            return `https://bingeapi.st/embed/movie/${movieId}?autoplay=true&mute=false`;
 
         case 5:
-            return `https://vidora.ac/movie/${id}?autoplay=true`;
+            return `https://vidora.ac/movie/${movieId}?autoplay=true`;
 
         case 6:
-            return `https://vidy.st/movie/${id}?color=DC2626&autoplay=true`;
+            return `https://vidy.st/movie/${movieId}?color=DC2626&autoplay=true`;
 
         case 7:
-            return `https://nxsha.space/embed/movie/${id}?autoplay=true`;
+            return `https://nxsha.space/embed/movie/${movieId}?autoplay=true`;
 
         case 8:
-            return `https://web.screenscape.fun/embed?tmdb=${id}&type=movie&autoplay=true`;
+            return `https://web.screenscape.fun/embed?tmdb=${movieId}&type=movie&autoplay=true`;
 
         default:
             return "";
     }
 }
 
-/* CHANGE SERVER */
-function changeServer(server) {
 
-    if (!movieId || isLocked) return;
+/* GET ALL MOVIE COLLECTIONS */
 
-    const url = getServerUrl(server, movieId);
+function getAllMovies(database) {
 
-    if (!url) return;
+    const collections = [
+        "tamil_movies",
+        "new_ott_releases",
+        "tamil_dubbed",
+        "tamil_dubbed_discoveries",
+        "verified_tamil_audio",
+        "movie_database"
+    ];
 
-    videoFrame.src = url;
+    const movies = [];
 
-    document.querySelectorAll(".server-btn").forEach(button => {
-        button.classList.remove("active");
+    collections.forEach(collection => {
+
+        const data = database[collection];
+
+        if(Array.isArray(data)) {
+            movies.push(...data);
+        }
+
     });
 
-    const activeButton = document.querySelector(
-        `.server-btn[data-server="${server}"]`
-    );
-
-    if (activeButton) {
-        activeButton.classList.add("active");
-    }
-
-    serverStatus.textContent = "Server " + server + " selected";
+    return movies;
 }
 
-/* LOAD MOVIE */
-async function loadMovieDetails() {
 
-    if (!movieId) {
-        movieTitle.textContent = "Movie ID missing";
-        serverStatus.textContent = "Invalid movie link";
+/* FIND MOVIE */
+
+async function loadMovie() {
+
+    if(!movieId) {
+        showError("Movie ID is missing.");
         return;
     }
 
     try {
 
-        const response = await fetch(DATABASE_URL);
+        const response = await fetch(DATABASE_URL + "?t=" + Date.now());
 
-        if (!response.ok) {
-            throw new Error("Database unavailable");
+        if(!response.ok) {
+            throw new Error("Database could not be loaded.");
         }
 
         const database = await response.json();
 
-        const categories = [
-            "tamil_movies",
-            "new_ott_releases",
-            "tamil_dubbed",
-            "tamil_dubbed_discoveries",
-            "verified_tamil_audio"
-        ];
+        const movies = getAllMovies(database);
 
-        let movie = null;
+        const movie = movies.find(item =>
+            String(item.id || item.tmdb_id || item.tmdbId) === String(movieId)
+        );
 
-        for (const category of categories) {
-
-            const movies = database[category];
-
-            if (!Array.isArray(movies)) continue;
-
-            movie = movies.find(item =>
-                String(item.id) === String(movieId)
-            );
-
-            if (movie) break;
+        if(!movie) {
+            showError("Movie not found in the database.");
+            return;
         }
 
-        movieTitle.textContent = movie
-            ? movie.title || movie.original_title || "JOE MOVIE"
-            : "JOE MOVIE";
+        currentMovieId = movieId;
 
-        changeServer(1);
+        currentMovieTitle =
+            movie.title ||
+            movie.name ||
+            "Unknown Movie";
 
-    } catch (error) {
+        currentMovieYear =
+            movie.release_date ||
+            movie.year ||
+            "";
 
-        console.error("Database error:", error);
+        if(String(currentMovieYear).length >= 4) {
+            currentMovieYear = String(currentMovieYear).substring(0, 4);
+        }
 
-        movieTitle.textContent = "JOE MOVIE";
+        document.getElementById("playerTitle").textContent =
+            currentMovieYear
+            ? `${currentMovieTitle} (${currentMovieYear})`
+            : currentMovieTitle;
 
-        changeServer(1);
+        openPlayer();
+
+    } catch(error) {
+
+        console.error(error);
+
+        showError("Unable to load movie database. Please try again.");
+
     }
+
 }
 
-/* LOCK */
+
+/* ERROR */
+
+function showError(message) {
+
+    document.getElementById("playerTitle").textContent = message;
+
+    document.getElementById("serverStatus").textContent = message;
+
+    document.getElementById("videoFrame").src = "";
+
+}
+
+
+/* OPEN PLAYER */
+
+function openPlayer() {
+
+    currentServer = 1;
+    isLocked = false;
+
+    document.getElementById("serverArea").classList.remove("locked");
+
+    document.getElementById("videoFrame").src =
+        getServerUrl(1, currentMovieId);
+
+    updateLockButton();
+    updateServerButtons();
+    updateServerStatus();
+
+    setTimeout(() => {
+
+        document.getElementById("server1").focus();
+
+    }, 300);
+
+}
+
+
+/* CHANGE SERVER */
+
+function changeServer(server) {
+
+    if(isLocked || !currentMovieId) return;
+
+    if(server < 1 || server > 8) return;
+
+    currentServer = server;
+
+    document.getElementById("videoFrame").src =
+        getServerUrl(server, currentMovieId);
+
+    updateServerButtons();
+    updateServerStatus();
+
+}
+
+
+/* UPDATE SERVER BUTTONS */
+
+function updateServerButtons() {
+
+    for(let i = 1; i <= 8; i++) {
+
+        document.getElementById("server" + i)
+            .classList.toggle("active", i === currentServer);
+
+    }
+
+}
+
+
+/* SERVER STATUS */
+
+function updateServerStatus() {
+
+    document.getElementById("serverStatus").textContent =
+        "Selected Server " + currentServer + " (Autoplay requested)";
+
+}
+
+
+/* LOCK / UNLOCK */
+
 function toggleLock() {
 
     isLocked = !isLocked;
 
-    serverButtons.classList.toggle("hidden", isLocked);
-    lockedMessage.classList.toggle("show", isLocked);
+    document.getElementById("serverArea")
+        .classList.toggle("locked", isLocked);
 
-    lockButton.textContent = isLocked ? "Unlock" : "Lock";
-}
+    updateLockButton();
 
-/* FULL SCREEN */
-function toggleFullscreen() {
-
-    if (!document.fullscreenElement) {
-
-        document.documentElement.requestFullscreen?.();
-
-    } else {
-
-        document.exitFullscreen?.();
+    if(isLocked) {
+        document.getElementById("lockButton").focus();
     }
+
 }
+
+
+function updateLockButton() {
+
+    const button = document.getElementById("lockButton");
+
+    button.textContent = isLocked ? "Unlock" : "Lock";
+
+    button.classList.toggle("active", isLocked);
+
+}
+
+
+/* FULLSCREEN */
+
+async function toggleFullscreen() {
+
+    const modal = document.getElementById("playerModal");
+
+    try {
+
+        if(!document.fullscreenElement) {
+
+            await modal.requestFullscreen();
+
+        } else {
+
+            await document.exitFullscreen();
+
+        }
+
+    } catch(error) {
+
+        console.warn("Fullscreen unavailable:", error);
+
+    }
+
+}
+
+
+document.addEventListener("fullscreenchange", function() {
+
+    document.getElementById("fullscreenButton").textContent =
+        document.fullscreenElement
+        ? "Exit Full Screen"
+        : "Full Screen";
+
+});
+
 
 /* CLOSE PLAYER */
+
 function closePlayer() {
 
-    videoFrame.src = "about:blank";
+    document.getElementById("videoFrame").src = "";
 
     window.location.href = "index.html";
+
 }
 
-/* TV REMOTE */
+
+/* TV REMOTE FOCUS */
+
+function getFocusableElements() {
+
+    const selector =
+        ".player-actions button, .server-buttons button";
+
+    return Array.from(document.querySelectorAll(selector))
+        .filter(element =>
+            element.getClientRects().length > 0 &&
+            !element.disabled &&
+            element.offsetParent !== null
+        );
+
+}
+
+
+function moveFocus(direction) {
+
+    const active = document.activeElement;
+
+    const elements = getFocusableElements();
+
+    if(!elements.includes(active)) return false;
+
+    const current = active.getBoundingClientRect();
+
+    const cx = current.left + current.width / 2;
+    const cy = current.top + current.height / 2;
+
+    let best = null;
+    let bestScore = Infinity;
+
+    elements.forEach(element => {
+
+        if(element === active) return;
+
+        const rect = element.getBoundingClientRect();
+
+        const x = rect.left + rect.width / 2;
+        const y = rect.top + rect.height / 2;
+
+        const dx = x - cx;
+        const dy = y - cy;
+
+        let primary;
+        let secondary;
+
+        if(direction === "right") {
+            if(dx <= 5) return;
+            primary = dx;
+            secondary = Math.abs(dy);
+        }
+
+        if(direction === "left") {
+            if(dx >= -5) return;
+            primary = -dx;
+            secondary = Math.abs(dy);
+        }
+
+        if(direction === "down") {
+            if(dy <= 5) return;
+            primary = dy;
+            secondary = Math.abs(dx);
+        }
+
+        if(direction === "up") {
+            if(dy >= -5) return;
+            primary = -dy;
+            secondary = Math.abs(dx);
+        }
+
+        const score = primary + secondary * 2.2;
+
+        if(score < bestScore) {
+            bestScore = score;
+            best = element;
+        }
+
+    });
+
+    if(best) {
+
+        best.focus({preventScroll: true});
+
+        best.scrollIntoView({
+            behavior: "auto",
+            block: "nearest",
+            inline: "nearest"
+        });
+
+        return true;
+
+    }
+
+    return false;
+
+}
+
+
+/* ANDROID TV REMOTE */
+
 document.addEventListener("keydown", function(event) {
 
-    if (event.key === "Escape" || event.key === "Backspace") {
+    const key = event.key;
+    const code = event.keyCode;
 
-        if (document.fullscreenElement) {
-            document.exitFullscreen?.();
+    const isBack =
+        key === "Escape" ||
+        key === "Backspace" ||
+        key === "BrowserBack" ||
+        code === 4 ||
+        code === 27;
+
+    const directions = {
+        ArrowUp: "up",
+        ArrowDown: "down",
+        ArrowLeft: "left",
+        ArrowRight: "right"
+    };
+
+    if(isBack) {
+
+        event.preventDefault();
+
+        if(document.fullscreenElement) {
+
+            document.exitFullscreen().catch(() => {});
+
         } else {
+
             closePlayer();
+
         }
 
         return;
+
     }
 
-    if (
-        event.key === "ArrowRight" ||
-        event.key === "ArrowLeft"
-    ) {
+    if(directions[key]) {
 
-        const buttons = Array.from(
-            document.querySelectorAll(
-                ".header-buttons button, .server-btn"
-            )
-        ).filter(button => button.offsetParent !== null);
+        const moved = moveFocus(directions[key]);
 
-        const index = buttons.indexOf(document.activeElement);
-
-        if (index !== -1 && buttons.length) {
-
-            const direction =
-                event.key === "ArrowRight" ? 1 : -1;
-
-            const next =
-                (index + direction + buttons.length) %
-                buttons.length;
-
-            buttons[next].focus();
-
+        if(moved) {
             event.preventDefault();
         }
+
     }
+
 });
 
-loadMovieDetails();
+
+/* START */
+
+loadMovie();
 
 </script>
 
