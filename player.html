@@ -1,111 +1,140 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080808">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>JOE MOVIE DISCOVERY - Player</title>
 
-  <title>JOE MOVIE DISCOVERY - Player</title>
+<style>
+* {
+  box-sizing: border-box;
+}
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+body {
+  margin: 0;
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
 
-    body {
-      margin: 0;
-      background: #080808;
-      color: #fff;
-      font-family: Arial, sans-serif;
-    }
+header {
+  padding: 18px 5%;
+  background: #111;
+  border-bottom: 1px solid #292929;
+}
 
-    header {
-      padding: 18px 5%;
-      background: #111;
-      border-bottom: 1px solid #292929;
-    }
+header a {
+  color: #e50914;
+  text-decoration: none;
+  font-size: 21px;
+  font-weight: bold;
+}
 
-    header a {
-      color: #e50914;
-      text-decoration: none;
-      font-size: 21px;
-      font-weight: bold;
-    }
+.container {
+  width: 94%;
+  max-width: 1100px;
+  margin: 25px auto;
+}
 
-    .container {
-      width: 92%;
-      max-width: 1100px;
-      margin: 30px auto;
-    }
+.movie-details {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 20px;
+}
 
-    .movie-details {
-      display: flex;
-      gap: 20px;
-      align-items: center;
-      margin-bottom: 25px;
-    }
+.poster {
+  width: 95px;
+  border-radius: 8px;
+}
 
-    .poster {
-      width: 110px;
-      border-radius: 8px;
-    }
+.movie-info h1 {
+  margin: 0 0 8px;
+  font-size: 22px;
+}
 
-    .movie-info h1 {
-      margin: 0 0 10px;
-      font-size: 25px;
-    }
+.movie-info p {
+  color: #aaa;
+  margin: 5px 0;
+}
 
-    .movie-info p {
-      color: #aaa;
-      margin: 5px 0;
-    }
+.server-controls {
+  background: #171717;
+  padding: 16px;
+  border-radius: 9px;
+  margin-bottom: 15px;
+}
 
-    .player-box {
-      background: #000;
-      border-radius: 10px;
-      overflow: hidden;
-      aspect-ratio: 16 / 9;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
+.server-controls label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
 
-    .player-box iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
+select, button {
+  padding: 12px;
+  border: 0;
+  border-radius: 5px;
+  font-size: 15px;
+}
 
-    .message {
-      color: #aaa;
-      text-align: center;
-      padding: 25px;
-    }
+select {
+  width: 100%;
+  background: #292929;
+  color: white;
+  margin-bottom: 12px;
+}
 
-    .back-button {
-      display: inline-block;
-      margin-top: 22px;
-      padding: 12px 20px;
-      background: #e50914;
-      color: white;
-      text-decoration: none;
-      border-radius: 5px;
-    }
+.play-button {
+  width: 100%;
+  background: #e50914;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
 
-    @media (max-width: 600px) {
-      .movie-details {
-        align-items: flex-start;
-      }
+.player-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #000;
+  border-radius: 9px;
+  overflow: hidden;
+}
 
-      .poster {
-        width: 85px;
-      }
+.player-box iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
 
-      .movie-info h1 {
-        font-size: 19px;
-      }
-    }
-  </style>
+.message {
+  color: #aaa;
+  text-align: center;
+  padding: 25px;
+}
+
+.back-button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 18px;
+  background: #292929;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+@media(max-width: 600px) {
+  .movie-info h1 {
+    font-size: 18px;
+  }
+
+  .poster {
+    width: 80px;
+  }
+}
+</style>
 </head>
 
 <body>
@@ -117,12 +146,7 @@
 <main class="container">
 
   <section class="movie-details">
-    <img
-      id="moviePoster"
-      class="poster"
-      src=""
-      alt="Movie poster"
-    >
+    <img id="moviePoster" class="poster" alt="Movie poster">
 
     <div class="movie-info">
       <h1 id="movieTitle">Loading movie...</h1>
@@ -131,9 +155,34 @@
     </div>
   </section>
 
-  <section class="player-box" id="playerBox">
-    <p class="message">Preparing player...</p>
+  <section class="server-controls">
+
+    <label for="serverSelect">Choose Streaming Server</label>
+
+    <select id="serverSelect">
+      <option value="1">Server 1 - VidStuck</option>
+      <option value="2">Server 2 - VidStuck</option>
+      <option value="3">Server 3 - VidBolt</option>
+      <option value="4">Server 4 - BingeAPI</option>
+      <option value="5">Server 5 - Vidora</option>
+      <option value="6">Server 6 - Vidy</option>
+      <option value="7">Server 7 - NXSHA</option>
+      <option value="8">Server 8 - ScreenScape</option>
+    </select>
+
+    <button class="play-button" id="playButton">
+      ▶ PLAY MOVIE
+    </button>
+
   </section>
+
+  <section class="player-box" id="playerBox">
+    <p class="message">Select a server and press Play Movie.</p>
+  </section>
+
+  <button id="fullscreenButton" class="play-button" style="margin-top:12px">
+    ⛶ FULLSCREEN
+  </button>
 
   <a href="index.html" class="back-button">
     ← Back to Movies
@@ -142,80 +191,176 @@
 </main>
 
 <script>
-  const params = new URLSearchParams(window.location.search);
+const params = new URLSearchParams(location.search);
+const movieId = params.get("id");
 
-  const movieId = params.get("id");
+const movieTitle = document.getElementById("movieTitle");
+const moviePoster = document.getElementById("moviePoster");
+const movieYear = document.getElementById("movieYear");
+const movieIdElement = document.getElementById("movieId");
+const playerBox = document.getElementById("playerBox");
+const serverSelect = document.getElementById("serverSelect");
 
-  const movieTitleElement = document.getElementById("movieTitle");
-  const moviePosterElement = document.getElementById("moviePoster");
-  const movieYearElement = document.getElementById("movieYear");
-  const movieIdElement = document.getElementById("movieId");
-  const playerBox = document.getElementById("playerBox");
+let selectedMovie = null;
 
-  async function loadMovie() {
-    if (!movieId || !/^\d+$/.test(movieId)) {
-      movieTitleElement.textContent = "Invalid movie ID";
+// ALL SERVER AUTOPLAY SETTINGS
+
+function getServerUrl(server, movieId) {
+
+  switch (Number(server)) {
+
+    case 1:
+      return `https://vidstuck.cc/embed/movie/${movieId}?branding=StreameX&loading=2&back=true&autoplay=true`;
+
+    case 2:
+      return `https://vidstuck.cc/embed/movie/${movieId}?branding=StreameX&loading=1&back=true&autoplay=true`;
+
+    case 3:
+      return `https://vidbolt.pro/movie/${movieId}?autoplay=true`;
+
+    case 4:
+      return `https://bingeapi.st/embed/movie/${movieId}?autoplay=true&mute=false`;
+
+    case 5:
+      return `https://vidora.ac/movie/${movieId}?autoplay=true`;
+
+    case 6:
+      return `https://vidy.st/movie/${movieId}?color=DC2626&autoplay=true`;
+
+    case 7:
+      return `https://nxsha.space/embed/movie/${movieId}?autoplay=true`;
+
+    case 8:
+      return `https://web.screenscape.fun/embed?tmdb=${movieId}&type=movie&autoplay=true`;
+
+    default:
+      return "";
+  }
+}
+
+// LOAD MOVIE DETAILS
+
+async function loadMovie() {
+
+  if (!movieId || !/^\d+$/.test(movieId)) {
+    movieTitle.textContent = "Invalid movie ID";
+    playerBox.innerHTML =
+      '<p class="message">Please select a movie from the homepage.</p>';
+    return;
+  }
+
+  try {
+
+    const response = await fetch("data/movie_database.json");
+
+    if (!response.ok) {
+      throw new Error("Database loading failed");
+    }
+
+    const database = await response.json();
+
+    const allMovies = [
+      ...(database.tamil_movies || []),
+      ...(database.new_ott_releases || []),
+      ...(database.tamil_dubbed || []),
+      ...(database.tamil_dubbed_discoveries || []),
+      ...(database.verified_tamil_audio || [])
+    ];
+
+    selectedMovie = allMovies.find(
+      movie => String(movie.id) === movieId
+    );
+
+    if (!selectedMovie) {
+      movieTitle.textContent = "Movie not found";
       playerBox.innerHTML =
-        '<p class="message">Please select a movie from the homepage.</p>';
+        '<p class="message">This movie is not in the database.</p>';
       return;
     }
 
-    try {
-      const response = await fetch("data/movie_database.json");
+    movieTitle.textContent =
+      selectedMovie.title ||
+      selectedMovie.original_title ||
+      "Movie";
 
-      if (!response.ok) {
-        throw new Error("Movie database could not be loaded.");
-      }
+    movieIdElement.textContent = "TMDB ID: " + movieId;
 
-      const database = await response.json();
-
-      const allMovies = [
-        ...(database.tamil_movies || []),
-        ...(database.new_ott_releases || []),
-        ...(database.tamil_dubbed || []),
-        ...(database.verified_tamil_audio || [])
-      ];
-
-      const movie = allMovies.find(
-        item => String(item.id) === movieId
-      );
-
-      if (!movie) {
-        movieTitleElement.textContent = "Movie not found";
-        playerBox.innerHTML =
-          '<p class="message">This movie is not in the database.</p>';
-        return;
-      }
-
-      const title = movie.title || movie.original_title || "Movie";
-
-      movieTitleElement.textContent = title;
-      movieIdElement.textContent = "TMDB ID: " + movieId;
-
-      if (movie.release_date) {
-        movieYearElement.textContent =
-          "Release date: " + movie.release_date;
-      }
-
-      if (movie.poster_path) {
-        moviePosterElement.src =
-          "https://image.tmdb.org/t/p/w500" + movie.poster_path;
-      } else {
-        moviePosterElement.style.display = "none";
-      }
-
-      playerBox.innerHTML =
-        '<p class="message">Movie identified. Connect your authorized video source to play it.</p>';
-
-    } catch (error) {
-      console.error(error);
-      movieTitleElement.textContent = "Unable to load movie";
-      playerBox.innerHTML =
-        '<p class="message">Please try again later.</p>';
+    if (selectedMovie.release_date) {
+      movieYear.textContent =
+        "Release date: " + selectedMovie.release_date;
     }
+
+    if (selectedMovie.poster_path) {
+      moviePoster.src =
+        "https://image.tmdb.org/t/p/w500" +
+        selectedMovie.poster_path;
+    } else {
+      moviePoster.style.display = "none";
+    }
+
+  } catch (error) {
+
+    console.error(error);
+    movieTitle.textContent = "Unable to load movie";
+    playerBox.innerHTML =
+      '<p class="message">Unable to load movie details.</p>';
+  }
+}
+
+// PLAY SELECTED SERVER
+
+function playMovie() {
+
+  if (!selectedMovie) {
+    alert("Movie details are not loaded yet.");
+    return;
   }
 
-  loadMovie();
+  const server = serverSelect.value;
+  const serverUrl = getServerUrl(server, movieId);
+
+  if (!serverUrl) {
+    alert("Invalid server selection.");
+    return;
+  }
+
+  const iframe = document.createElement("iframe");
+
+  iframe.src = serverUrl;
+  iframe.title = "Movie Player";
+  iframe.allow =
+    "autoplay; fullscreen; picture-in-picture";
+  iframe.allowFullscreen = true;
+  iframe.referrerPolicy = "strict-origin-when-cross-origin";
+
+  playerBox.replaceChildren(iframe);
+}
+
+// FULLSCREEN
+
+function openFullscreen() {
+
+  const iframe = playerBox.querySelector("iframe");
+
+  if (!iframe) {
+    alert("Please start the movie first.");
+    return;
+  }
+
+  if (playerBox.requestFullscreen) {
+    playerBox.requestFullscreen();
+  } else {
+    alert("Fullscreen is not supported by this browser.");
+  }
+}
+
+document.getElementById("playButton")
+  .addEventListener("click", playMovie);
+
+document.getElementById("fullscreenButton")
+  .addEventListener("click", openFullscreen);
+
+loadMovie();
 </script>
 
 </body>
