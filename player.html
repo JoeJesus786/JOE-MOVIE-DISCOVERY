@@ -199,28 +199,29 @@ button:focus {
         </div>
 
         <div class="header-buttons">
+
             <button id="lockButton" onclick="toggleLock()">
                 Lock
             </button>
 
-            <button onclick="toggleFullscreen()">
+            <button id="fullscreenButton" onclick="toggleFullscreen()">
                 Full Screen
             </button>
 
             <button class="close-btn" onclick="closePlayer()">
                 Close
             </button>
+
         </div>
 
     </header>
 
     <main class="video-container">
 
-        <!-- Video player only: no connecting overlay -->
         <iframe
             id="videoFrame"
             src="about:blank"
-            allow="autoplay; fullscreen; picture-in-picture"
+            allow="encrypted-media; autoplay *; fullscreen *; picture-in-picture"
             allowfullscreen
             referrerpolicy="origin"
             title="Movie Player">
@@ -231,10 +232,13 @@ button:focus {
     <section class="server-panel">
 
         <div class="server-heading">
+
             <h3>Select Streaming Server</h3>
+
             <span class="server-status" id="serverStatus">
                 Select a server
             </span>
+
         </div>
 
         <div class="server-buttons" id="serverButtons">
@@ -274,6 +278,7 @@ button:focus {
 </div>
 
 <script>
+
 const params = new URLSearchParams(window.location.search);
 const movieId = params.get("id");
 
@@ -286,17 +291,19 @@ const lockButton = document.getElementById("lockButton");
 
 let isLocked = false;
 
+/* DATABASE */
 const DATABASE_URL = "data/movie_database.json";
 
+/* EIGHT STREAMING SERVERS */
 function getServerUrl(server, id) {
 
     switch (server) {
 
         case 1:
-            return `https://vidstuck.cc/embed/movie/${id}?branding=StreameX&loading=2&back=true&autoplay=true`;
+            return `https://vidstuck.cc/embed/movie/${id}?autoplay=true`;
 
         case 2:
-            return `https://vidstuck.cc/embed/movie/${id}?branding=StreameX&loading=1&back=true&autoplay=true`;
+            return `https://vidstuck.cc/embed/movie/${id}?autoplay=true`;
 
         case 3:
             return `https://vidbolt.pro/movie/${id}?autoplay=true`;
@@ -321,9 +328,10 @@ function getServerUrl(server, id) {
     }
 }
 
+/* CHANGE SERVER */
 function changeServer(server) {
 
-    if (!movieId) return;
+    if (!movieId || isLocked) return;
 
     const url = getServerUrl(server, movieId);
 
@@ -346,6 +354,7 @@ function changeServer(server) {
     serverStatus.textContent = "Server " + server + " selected";
 }
 
+/* LOAD MOVIE DETAILS */
 async function loadMovieDetails() {
 
     if (!movieId) {
@@ -399,7 +408,6 @@ async function loadMovieDetails() {
             movieTitle.textContent = "JOE MOVIE";
         }
 
-        // Start the first server automatically.
         changeServer(1);
 
     } catch (error) {
@@ -408,11 +416,11 @@ async function loadMovieDetails() {
 
         movieTitle.textContent = "JOE MOVIE";
 
-        // Still allow playback using the supplied TMDB ID.
         changeServer(1);
     }
 }
 
+/* LOCK / UNLOCK */
 function toggleLock() {
 
     isLocked = !isLocked;
@@ -431,6 +439,7 @@ function toggleLock() {
     }
 }
 
+/* FULL SCREEN */
 function toggleFullscreen() {
 
     if (!document.fullscreenElement) {
@@ -443,6 +452,7 @@ function toggleFullscreen() {
     }
 }
 
+/* CLOSE PLAYER */
 function closePlayer() {
 
     videoFrame.src = "about:blank";
@@ -450,7 +460,7 @@ function closePlayer() {
     window.location.href = "index.html";
 }
 
-// Keyboard navigation for Android TV remote.
+/* TV REMOTE NAVIGATION */
 document.addEventListener("keydown", function(event) {
 
     if (event.key === "Escape" || event.key === "Backspace") {
@@ -464,7 +474,10 @@ document.addEventListener("keydown", function(event) {
         return;
     }
 
-    if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+    if (
+        event.key === "ArrowRight" ||
+        event.key === "ArrowLeft"
+    ) {
 
         const buttons = Array.from(
             document.querySelectorAll(
@@ -476,7 +489,7 @@ document.addEventListener("keydown", function(event) {
 
         const currentIndex = buttons.indexOf(document.activeElement);
 
-        if (currentIndex !== -1) {
+        if (currentIndex !== -1 && buttons.length) {
 
             const direction =
                 event.key === "ArrowRight" ? 1 : -1;
@@ -492,7 +505,9 @@ document.addEventListener("keydown", function(event) {
     }
 });
 
+/* INITIALIZE */
 loadMovieDetails();
+
 </script>
 
 </body>
