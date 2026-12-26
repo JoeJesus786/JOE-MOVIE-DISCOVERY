@@ -90,12 +90,27 @@ button:focus {
     background: #000;
 }
 
+/* Only the streaming iframe is displayed */
 .video-container iframe {
     width: 100%;
     height: 100%;
     border: 0;
     display: block;
     background: #000;
+}
+
+/* Hide website-created loading and connecting elements */
+#videoMessage,
+#loadingMessage,
+.connecting-message,
+.loading-overlay,
+.video-overlay,
+.server-loading,
+.connection-message {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
 }
 
 .server-panel {
@@ -204,7 +219,7 @@ button:focus {
                 Lock
             </button>
 
-            <button id="fullscreenButton" onclick="toggleFullscreen()">
+            <button onclick="toggleFullscreen()">
                 Full Screen
             </button>
 
@@ -232,13 +247,11 @@ button:focus {
     <section class="server-panel">
 
         <div class="server-heading">
-
             <h3>Select Streaming Server</h3>
 
             <span class="server-status" id="serverStatus">
                 Select a server
             </span>
-
         </div>
 
         <div class="server-buttons" id="serverButtons">
@@ -291,10 +304,9 @@ const lockButton = document.getElementById("lockButton");
 
 let isLocked = false;
 
-/* DATABASE */
 const DATABASE_URL = "data/movie_database.json";
 
-/* EIGHT STREAMING SERVERS */
+/* STREAMING SERVERS */
 function getServerUrl(server, id) {
 
     switch (server) {
@@ -354,7 +366,7 @@ function changeServer(server) {
     serverStatus.textContent = "Server " + server + " selected";
 }
 
-/* LOAD MOVIE DETAILS */
+/* LOAD MOVIE */
 async function loadMovieDetails() {
 
     if (!movieId) {
@@ -396,23 +408,15 @@ async function loadMovieDetails() {
             if (movie) break;
         }
 
-        if (movie) {
-
-            movieTitle.textContent =
-                movie.title ||
-                movie.original_title ||
-                "JOE MOVIE";
-
-        } else {
-
-            movieTitle.textContent = "JOE MOVIE";
-        }
+        movieTitle.textContent = movie
+            ? movie.title || movie.original_title || "JOE MOVIE"
+            : "JOE MOVIE";
 
         changeServer(1);
 
     } catch (error) {
 
-        console.error("Movie database error:", error);
+        console.error("Database error:", error);
 
         movieTitle.textContent = "JOE MOVIE";
 
@@ -420,23 +424,15 @@ async function loadMovieDetails() {
     }
 }
 
-/* LOCK / UNLOCK */
+/* LOCK */
 function toggleLock() {
 
     isLocked = !isLocked;
 
-    if (isLocked) {
+    serverButtons.classList.toggle("hidden", isLocked);
+    lockedMessage.classList.toggle("show", isLocked);
 
-        serverButtons.classList.add("hidden");
-        lockedMessage.classList.add("show");
-        lockButton.textContent = "Unlock";
-
-    } else {
-
-        serverButtons.classList.remove("hidden");
-        lockedMessage.classList.remove("show");
-        lockButton.textContent = "Lock";
-    }
+    lockButton.textContent = isLocked ? "Unlock" : "Lock";
 }
 
 /* FULL SCREEN */
@@ -460,7 +456,7 @@ function closePlayer() {
     window.location.href = "index.html";
 }
 
-/* TV REMOTE NAVIGATION */
+/* TV REMOTE */
 document.addEventListener("keydown", function(event) {
 
     if (event.key === "Escape" || event.key === "Backspace") {
@@ -483,29 +479,26 @@ document.addEventListener("keydown", function(event) {
             document.querySelectorAll(
                 ".header-buttons button, .server-btn"
             )
-        ).filter(button =>
-            button.offsetParent !== null
-        );
+        ).filter(button => button.offsetParent !== null);
 
-        const currentIndex = buttons.indexOf(document.activeElement);
+        const index = buttons.indexOf(document.activeElement);
 
-        if (currentIndex !== -1 && buttons.length) {
+        if (index !== -1 && buttons.length) {
 
             const direction =
                 event.key === "ArrowRight" ? 1 : -1;
 
-            const nextIndex =
-                (currentIndex + direction + buttons.length) %
+            const next =
+                (index + direction + buttons.length) %
                 buttons.length;
 
-            buttons[nextIndex].focus();
+            buttons[next].focus();
 
             event.preventDefault();
         }
     }
 });
 
-/* INITIALIZE */
 loadMovieDetails();
 
 </script>
