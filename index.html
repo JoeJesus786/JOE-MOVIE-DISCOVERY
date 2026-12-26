@@ -6,228 +6,298 @@
 <meta name="theme-color" content="#080808">
 
 <title>JOE MOVIE DISCOVERY</title>
-<meta name="description" content="Discover Tamil movies, Tamil dubbed movies and new OTT releases.">
+
+<meta name="description" content="Discover Tamil movies, OTT releases and Tamil dubbed movies.">
 
 <style>
 * {
-  box-sizing: border-box;
+    box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: #080808;
-  color: #fff;
-  font-family: Arial, sans-serif;
+    margin: 0;
+    background: #080808;
+    color: #fff;
+    font-family: Arial, sans-serif;
 }
 
 header {
-  background: #111;
-  padding: 18px 20px;
-  border-bottom: 1px solid #222;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 15px;
+    background: #111;
+    padding: 18px 22px;
+    border-bottom: 1px solid #292929;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
 .logo {
-  color: #e50914;
-  font-size: 25px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  text-decoration: none;
+    color: #e50914;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 1px;
 }
 
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-}
-
-nav a {
-  color: #ddd;
-  text-decoration: none;
-  font-size: 14px;
-}
-
-nav a:hover {
-  color: #e50914;
-}
-
-.hero {
-  padding: 35px 18px;
-  background: linear-gradient(90deg, #171717, #080808);
-}
-
-.hero h1 {
-  margin: 0 0 10px;
-  font-size: 30px;
-}
-
-.hero p {
-  margin: 0;
-  color: #aaa;
-  line-height: 1.5;
+.header-tagline {
+    color: #aaa;
+    font-size: 12px;
 }
 
 .container {
-  max-width: 1350px;
-  margin: auto;
-  padding: 22px 18px;
+    max-width: 1450px;
+    margin: auto;
+    padding: 22px 18px;
 }
+
+/* HERO */
+
+.hero {
+    padding: 25px 10px 28px;
+    text-align: center;
+}
+
+.hero h1 {
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+.hero p {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* SEARCH */
 
 .search-area {
-  margin-bottom: 25px;
+    max-width: 850px;
+    margin: 0 auto 22px;
 }
 
-.search-area input {
-  width: 100%;
-  padding: 14px;
-  background: #151515;
-  color: white;
-  border: 1px solid #333;
-  border-radius: 6px;
-  font-size: 15px;
+.search-box {
+    display: flex;
+    gap: 8px;
 }
 
-.search-area input:focus {
-  outline: 2px solid #e50914;
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    background: #181818;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: #fff;
+    padding: 15px;
+    font-size: 15px;
+    outline: none;
 }
 
-.movie-section {
-  margin-bottom: 35px;
-  scroll-margin-top: 80px;
+.search-box input:focus {
+    border-color: #e50914;
 }
+
+.search-box button {
+    background: #e50914;
+    border: 0;
+    color: #fff;
+    padding: 0 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-help {
+    color: #888;
+    font-size: 12px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+/* FILTERS */
+
+.filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin: 20px 0 30px;
+}
+
+.filter-btn {
+    background: #222;
+    color: #fff;
+    border: 2px solid transparent;
+    padding: 11px 17px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.filter-btn.active {
+    background: #e50914;
+    border-color: #e50914;
+}
+
+button:focus-visible,
+.movie-card:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+/* SECTION */
 
 .collection-heading {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 28px 0 18px;
 }
 
 .collection-heading h2 {
-  margin: 0;
-  font-size: 23px;
+    margin: 0;
+    font-size: 21px;
 }
 
 .movie-count {
-  color: #aaa;
-  font-size: 13px;
+    color: #aaa;
+    font-size: 12px;
 }
 
+/* MOVIE GRID */
+
 .movie-grid {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 18px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
 }
 
 .movie-card {
-  display: block;
-  width: 100%;
-  padding: 0;
-  background: #151515;
-  color: #fff;
-  border: 3px solid transparent;
-  border-radius: 7px;
-  overflow: hidden;
-  cursor: pointer;
-  text-align: left;
-  transition: border-color .12s, transform .12s;
+    background: #151515;
+    border-radius: 7px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 3px solid transparent;
+    outline: none;
+    transition: border-color .12s, transform .12s;
 }
 
-.movie-card:hover,
 .movie-card:focus,
 .movie-card:focus-visible {
-  border-color: #e50914;
-  outline: none;
-  transform: scale(1.025);
-  box-shadow: 0 0 12px rgba(229,9,20,.4);
+    border-color: #e50914;
+    transform: scale(1.025);
+    box-shadow: 0 0 12px rgba(229,9,20,.4);
 }
 
 .movie-card img {
-  width: 100%;
-  aspect-ratio: 2 / 3;
-  object-fit: cover;
-  display: block;
-  background: #222;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    display: block;
+    background: #222;
 }
 
 .movie-info {
-  padding: 10px;
+    padding: 10px;
 }
 
 .movie-title {
-  font-size: 14px;
-  font-weight: bold;
-  line-height: 1.4;
+    font-size: 14px;
+    font-weight: bold;
+    line-height: 1.4;
 }
 
 .movie-year {
-  color: #aaa;
-  font-size: 12px;
-  margin-top: 5px;
+    color: #aaa;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.movie-extra {
+    color: #999;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 6px;
+    overflow: hidden;
 }
 
 .movie-card.disabled {
-  opacity: .45;
-  cursor: default;
+    opacity: .45;
+    cursor: default;
 }
+
+/* MESSAGES */
 
 .loading,
 .error-message,
-.movie-empty {
-  text-align: center;
-  color: #bbb;
-  padding: 35px 10px;
+.no-results {
+    text-align: center;
+    color: #bbb;
+    padding: 45px 10px;
+    grid-column: 1 / -1;
 }
 
 footer {
-  text-align: center;
-  padding: 25px 10px;
-  color: #777;
-  font-size: 12px;
-  border-top: 1px solid #222;
+    text-align: center;
+    padding: 30px 10px;
+    color: #777;
+    font-size: 12px;
+    margin-top: 35px;
 }
 
-@media(max-width: 1000px) {
-  .movie-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
+@media(max-width:1000px) {
+    .movie-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
 }
 
-@media(max-width: 650px) {
-  header {
-    padding: 15px;
-  }
+@media(max-width:650px) {
+    header {
+        padding: 15px;
+    }
 
-  .logo {
-    font-size: 21px;
-  }
+    .logo {
+        font-size: 20px;
+    }
 
-  nav {
-    gap: 12px;
-  }
+    .header-tagline {
+        display: none;
+    }
 
-  .movie-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-  }
+    .container {
+        padding: 15px 12px;
+    }
 
-  .container {
-    padding: 18px 12px;
-  }
+    .hero {
+        padding: 20px 5px;
+    }
 
-  .collection-heading h2 {
-    font-size: 19px;
-  }
+    .hero h1 {
+        font-size: 23px;
+    }
 
-  .hero h1 {
-    font-size: 25px;
-  }
+    .movie-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .collection-heading h2 {
+        font-size: 18px;
+    }
+
+    .search-box input {
+        padding: 13px 10px;
+        font-size: 13px;
+    }
+
+    .search-box button {
+        padding: 0 13px;
+    }
+
+    .filter-btn {
+        padding: 10px 12px;
+        font-size: 12px;
+    }
 }
 </style>
 </head>
@@ -235,68 +305,628 @@ footer {
 <body>
 
 <header>
-  <a href="index.html" class="logo">JOE MOVIE DISCOVERY</a>
-
-  <nav>
-    <a href="#ott-releases">OTT Releases</a>
-    <a href="#tamil-dubbed">Tamil Dubbed</a>
-    <a href="#tamil-movies">Tamil Movies</a>
-  </nav>
+    <div class="logo">JOE MOVIE DISCOVERY</div>
+    <div class="header-tagline">Movies • Tamil Dubbed • OTT Releases</div>
 </header>
-
-<section class="hero">
-  <h1>Discover Your Next Movie</h1>
-  <p>Explore Tamil movies, Tamil dubbed discoveries and new OTT availability.</p>
-</section>
 
 <main class="container">
 
-  <div class="search-area">
-    <input
-      type="search"
-      id="movieSearch"
-      placeholder="Search movies..."
-      aria-label="Search movies">
-  </div>
+    <section class="hero">
+        <h1>Discover Your Next Movie</h1>
+        <p>Search movies by title, actor or director.</p>
+    </section>
 
-  <section class="movie-section" id="ott-releases">
-    <div class="collection-heading">
-      <h2>New OTT Releases</h2>
-      <span class="movie-count" id="ottCount">Loading...</span>
-    </div>
-    <div class="movie-grid">
-      <div class="loading">Loading movies...</div>
-    </div>
-  </section>
+    <section class="search-area">
 
-  <section class="movie-section" id="tamil-dubbed">
-    <div class="collection-heading">
-      <h2>Tamil Dubbed Movies</h2>
-      <span class="movie-count" id="dubbedCount">Loading...</span>
-    </div>
-    <div class="movie-grid">
-      <div class="loading">Loading movies...</div>
-    </div>
-  </section>
+        <div class="search-box">
+            <input
+                type="search"
+                id="movieSearch"
+                placeholder="Search movie, actor or director..."
+                autocomplete="off">
 
-  <section class="movie-section" id="tamil-movies">
-    <div class="collection-heading">
-      <h2>Tamil Movies</h2>
-      <span class="movie-count" id="tamilCount">Loading...</span>
+            <button id="searchButton" type="button">
+                Search
+            </button>
+        </div>
+
+        <div class="search-help">
+            Examples: Inception, Tom Cruise, Christopher Nolan
+        </div>
+
+    </section>
+
+    <div class="filters">
+
+        <button class="filter-btn active" data-filter="all">
+            All Movies
+        </button>
+
+        <button class="filter-btn" data-filter="tamil">
+            Tamil Movies
+        </button>
+
+        <button class="filter-btn" data-filter="ott">
+            OTT Releases
+        </button>
+
+        <button class="filter-btn" data-filter="dubbed">
+            Tamil Dubbed
+        </button>
+
     </div>
-    <div class="movie-grid">
-      <div class="loading">Loading movies...</div>
-    </div>
-  </section>
+
+    <section>
+
+        <div class="collection-heading">
+            <h2 id="sectionTitle">All Movies</h2>
+            <div class="movie-count" id="movieCount">Loading...</div>
+        </div>
+
+        <div id="movieGrid" class="movie-grid">
+            <div class="loading">Loading movie database...</div>
+        </div>
+
+    </section>
 
 </main>
 
 <footer>
-  <p>© 2026 JOE MOVIE DISCOVERY</p>
-  <p>This product uses the TMDB API but is not endorsed or certified by TMDB.</p>
+    © 2026 JOE MOVIE DISCOVERY
 </footer>
 
-<script src="assets/js/app.js"></script>
+<script>
+
+/* CONFIGURATION */
+
+const DATABASE_URL = "data/movie_database.json";
+
+const TMDB_IMAGE = "https://image.tmdb.org/t/p/w500";
+
+const PLACEHOLDER =
+    "https://placehold.co/500x750/151515/ffffff?text=Poster+Not+Available";
+
+
+/* STATE */
+
+let allMovies = [];
+let activeFilter = "all";
+let currentResults = [];
+
+
+/* COLLECTION NAMES */
+
+const COLLECTIONS = {
+    tamil: ["tamil_movies"],
+    ott: ["new_ott_releases"],
+    dubbed: [
+        "tamil_dubbed",
+        "tamil_dubbed_discoveries",
+        "verified_tamil_audio"
+    ]
+};
+
+
+/* SAFE TEXT */
+
+function cleanText(value) {
+
+    if(value === null || value === undefined) return "";
+
+    if(typeof value === "string" || typeof value === "number") {
+        return String(value);
+    }
+
+    return "";
+
+}
+
+
+/* GET MOVIE TITLE */
+
+function getTitle(movie) {
+
+    return cleanText(movie.title || movie.name || "Unknown Movie");
+
+}
+
+
+/* GET MOVIE ID */
+
+function getMovieId(movie) {
+
+    return movie.id || movie.tmdb_id || movie.tmdbId || null;
+
+}
+
+
+/* GET YEAR */
+
+function getYear(movie) {
+
+    const date =
+        movie.release_date ||
+        movie.first_air_date ||
+        movie.year ||
+        "";
+
+    const match = String(date).match(/\d{4}/);
+
+    return match ? match[0] : "";
+
+}
+
+
+/* GET POSTER */
+
+function getPoster(movie) {
+
+    const path =
+        movie.poster_path ||
+        movie.poster ||
+        movie.poster_url ||
+        "";
+
+    if(!path) return PLACEHOLDER;
+
+    if(String(path).startsWith("http")) {
+        return path;
+    }
+
+    return TMDB_IMAGE + path;
+
+}
+
+
+/* GET PEOPLE FIELDS */
+
+function getPeople(movie, fields) {
+
+    const values = [];
+
+    fields.forEach(field => {
+
+        const value = field.split(".").reduce((object, key) => {
+            return object && object[key];
+        }, movie);
+
+        if(Array.isArray(value)) {
+
+            value.forEach(person => {
+
+                if(typeof person === "string") {
+                    values.push(person);
+                } else if(person && typeof person === "object") {
+                    values.push(
+                        person.name ||
+                        person.original_name ||
+                        person.title ||
+                        ""
+                    );
+                }
+
+            });
+
+        } else if(typeof value === "string") {
+
+            values.push(value);
+
+        } else if(value && typeof value === "object") {
+
+            values.push(value.name || "");
+
+        }
+
+    });
+
+    return [...new Set(values.filter(Boolean))];
+
+}
+
+
+/* ACTORS */
+
+function getActors(movie) {
+
+    return getPeople(movie, [
+        "cast",
+        "actors",
+        "actor",
+        "credits.cast",
+        "credits.actors",
+        "credits.cast_members",
+        "credits_data.cast",
+        "credits_data.actors"
+    ]);
+
+}
+
+
+/* DIRECTORS */
+
+function getDirectors(movie) {
+
+    return getPeople(movie, [
+        "director",
+        "directors",
+        "crew.director",
+        "credits.crew",
+        "credits.directors",
+        "credits_data.director",
+        "credits_data.directors"
+    ]).filter((name, index, array) => {
+
+        const crew = movie.credits?.crew || movie.crew || [];
+
+        if(Array.isArray(crew) && crew.length) {
+
+            const director = crew.some(person =>
+                (person.name || person.original_name) === name &&
+                (!person.job || person.job === "Director")
+            );
+
+            return director;
+        }
+
+        return true;
+
+    });
+
+}
+
+
+/* NORMALIZE MOVIE */
+
+function normalizeMovie(movie, category) {
+
+    const id = getMovieId(movie);
+
+    return {
+        ...movie,
+        id: id,
+        title: getTitle(movie),
+        year: getYear(movie),
+        poster: getPoster(movie),
+        actors: getActors(movie),
+        directors: getDirectors(movie),
+        category: category
+    };
+
+}
+
+
+/* LOAD DATABASE */
+
+async function loadDatabase() {
+
+    const grid = document.getElementById("movieGrid");
+
+    try {
+
+        const response = await fetch(
+            DATABASE_URL + "?t=" + Date.now()
+        );
+
+        if(!response.ok) {
+            throw new Error("Database request failed");
+        }
+
+        const database = await response.json();
+
+        const uniqueMovies = new Map();
+
+        Object.keys(COLLECTIONS).forEach(category => {
+
+            COLLECTIONS[category].forEach(collectionName => {
+
+                const collection = database[collectionName];
+
+                if(!Array.isArray(collection)) return;
+
+                collection.forEach(item => {
+
+                    if(!item || typeof item !== "object") return;
+
+                    const movie = normalizeMovie(item, category);
+
+                    const key = movie.id
+                        ? String(movie.id)
+                        : movie.title.toLowerCase() + "_" + movie.year;
+
+                    if(!uniqueMovies.has(key)) {
+
+                        uniqueMovies.set(key, {
+                            ...movie,
+                            categories: [category]
+                        });
+
+                    } else {
+
+                        const existing = uniqueMovies.get(key);
+
+                        if(!existing.categories.includes(category)) {
+                            existing.categories.push(category);
+                        }
+
+                        if(!existing.actors.length && movie.actors.length) {
+                            existing.actors = movie.actors;
+                        }
+
+                        if(!existing.directors.length && movie.directors.length) {
+                            existing.directors = movie.directors;
+                        }
+
+                    }
+
+                });
+
+            });
+
+        });
+
+        allMovies = Array.from(uniqueMovies.values());
+
+        if(!allMovies.length) {
+            grid.innerHTML =
+                '<div class="no-results">No movies found in the database.</div>';
+            return;
+        }
+
+        showMovies();
+
+    } catch(error) {
+
+        console.error("Database loading error:", error);
+
+        grid.innerHTML =
+            '<div class="error-message">Unable to load movie database. Please try again later.</div>';
+
+        document.getElementById("movieCount").textContent =
+            "Database unavailable";
+
+    }
+
+}
+
+
+/* FILTER MOVIES */
+
+function getFilteredMovies() {
+
+    if(activeFilter === "all") {
+        return allMovies;
+    }
+
+    return allMovies.filter(movie =>
+        movie.categories.includes(activeFilter)
+    );
+
+}
+
+
+/* SEARCH */
+
+function searchMovies() {
+
+    const query = document
+        .getElementById("movieSearch")
+        .value
+        .trim()
+        .toLowerCase();
+
+    const movies = getFilteredMovies();
+
+    if(!query) {
+        currentResults = movies;
+        renderMovies(currentResults);
+        return;
+    }
+
+    currentResults = movies.filter(movie => {
+
+        const title = movie.title.toLowerCase();
+
+        const actors = movie.actors.join(" ").toLowerCase();
+
+        const directors = movie.directors.join(" ").toLowerCase();
+
+        const originalTitle =
+            cleanText(movie.original_title).toLowerCase();
+
+        return (
+            title.includes(query) ||
+            originalTitle.includes(query) ||
+            actors.includes(query) ||
+            directors.includes(query)
+        );
+
+    });
+
+    renderMovies(currentResults);
+
+}
+
+
+/* DISPLAY MOVIES */
+
+function showMovies() {
+
+    currentResults = getFilteredMovies();
+
+    renderMovies(currentResults);
+
+}
+
+
+/* RENDER MOVIES */
+
+function renderMovies(movies) {
+
+    const grid = document.getElementById("movieGrid");
+
+    const count = document.getElementById("movieCount");
+
+    grid.innerHTML = "";
+
+    count.textContent = movies.length + " movies";
+
+    if(!movies.length) {
+
+        grid.innerHTML =
+            '<div class="no-results">No matching movies found.</div>';
+
+        return;
+
+    }
+
+    const fragment = document.createDocumentFragment();
+
+    movies.forEach(movie => {
+
+        const card = document.createElement("div");
+
+        card.className = "movie-card";
+
+        const img = document.createElement("img");
+
+        img.src = movie.poster;
+        img.alt = movie.title;
+        img.loading = "lazy";
+        img.decoding = "async";
+
+        img.onerror = function() {
+            this.onerror = null;
+            this.src = PLACEHOLDER;
+        };
+
+        const info = document.createElement("div");
+
+        info.className = "movie-info";
+
+        const title = document.createElement("div");
+
+        title.className = "movie-title";
+        title.textContent = movie.title;
+
+        const year = document.createElement("div");
+
+        year.className = "movie-year";
+        year.textContent = movie.year || "Year unavailable";
+
+        const people = document.createElement("div");
+
+        people.className = "movie-extra";
+
+        const actorText = movie.actors.length
+            ? "Cast: " + movie.actors.slice(0, 3).join(", ")
+            : "";
+
+        const directorText = movie.directors.length
+            ? "Director: " + movie.directors.slice(0, 2).join(", ")
+            : "";
+
+        people.textContent =
+            [actorText, directorText].filter(Boolean).join(" | ");
+
+        info.append(title, year);
+
+        if(people.textContent) {
+            info.appendChild(people);
+        }
+
+        card.append(img, info);
+
+        if(movie.id) {
+
+            card.tabIndex = 0;
+            card.setAttribute("role", "button");
+
+            card.addEventListener("click", () => {
+                openMovie(movie.id);
+            });
+
+            card.addEventListener("keydown", event => {
+
+                if(event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    openMovie(movie.id);
+                }
+
+            });
+
+        } else {
+
+            card.classList.add("disabled");
+            card.tabIndex = -1;
+
+        }
+
+        fragment.appendChild(card);
+
+    });
+
+    grid.appendChild(fragment);
+
+}
+
+
+/* OPEN PLAYER */
+
+function openMovie(id) {
+
+    window.location.href =
+        "player.html?id=" + encodeURIComponent(id);
+
+}
+
+
+/* FILTER BUTTONS */
+
+document.querySelectorAll(".filter-btn").forEach(button => {
+
+    button.addEventListener("click", () => {
+
+        document.querySelectorAll(".filter-btn").forEach(item => {
+            item.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        activeFilter = button.dataset.filter;
+
+        document.getElementById("sectionTitle").textContent =
+            button.textContent;
+
+        searchMovies();
+
+    });
+
+});
+
+
+/* SEARCH EVENTS */
+
+document.getElementById("searchButton")
+    .addEventListener("click", searchMovies);
+
+document.getElementById("movieSearch")
+    .addEventListener("input", searchMovies);
+
+document.getElementById("movieSearch")
+    .addEventListener("keydown", event => {
+
+        if(event.key === "Enter") {
+            searchMovies();
+        }
+
+    });
+
+
+/* START */
+
+loadDatabase();
+
+</script>
 
 </body>
 </html>
