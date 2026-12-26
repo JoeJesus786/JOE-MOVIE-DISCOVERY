@@ -4,294 +4,200 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
-
 <title>JOE MOVIE DISCOVERY</title>
-
-<meta name="description" content="Discover movies by title, actor and director.">
+<meta name="description" content="Discover Tamil and English movies, actors, directors and OTT releases.">
 
 <style>
-* {
-    box-sizing: border-box;
+*{box-sizing:border-box}
+
+body{
+    margin:0;
+    background:#080808;
+    color:#fff;
+    font-family:Arial,sans-serif;
 }
 
-body {
-    margin: 0;
-    background: #080808;
-    color: #fff;
-    font-family: Arial, sans-serif;
+header{
+    background:#111;
+    padding:18px 22px;
+    border-bottom:1px solid #292929;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:12px;
 }
 
-header {
-    background: #111;
-    padding: 18px 22px;
-    border-bottom: 1px solid #292929;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 12px;
+.logo{
+    color:#e50914;
+    font-size:24px;
+    font-weight:bold;
+    letter-spacing:1px;
 }
 
-.logo {
-    color: #e50914;
-    font-size: 24px;
-    font-weight: bold;
-    letter-spacing: 1px;
+.tagline{color:#999;font-size:12px}
+
+.container{
+    max-width:1450px;
+    margin:auto;
+    padding:20px 18px;
 }
 
-.tagline {
-    color: #999;
-    font-size: 12px;
+.hero{text-align:center;padding:24px 10px}
+.hero h1{margin:0 0 10px;font-size:29px}
+.hero p{color:#aaa;font-size:14px}
+
+.search-area{
+    max-width:1000px;
+    margin:0 auto 30px;
 }
 
-.container {
-    max-width: 1450px;
-    margin: auto;
-    padding: 20px 18px;
+.search-modes{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:13px;
 }
 
-/* HERO */
-
-.hero {
-    text-align: center;
-    padding: 24px 10px;
+.mode-btn{
+    background:#222;
+    color:#fff;
+    border:2px solid transparent;
+    padding:12px 22px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:13px;
+    font-weight:bold;
 }
 
-.hero h1 {
-    margin: 0 0 10px;
-    font-size: 29px;
+.mode-btn.active{
+    background:#e50914;
+    border-color:#e50914;
 }
 
-.hero p {
-    color: #aaa;
-    font-size: 14px;
+.mode-btn:hover{background:#444}
+.mode-btn.active:hover{background:#b80710}
+
+.search-box{display:flex;gap:8px}
+
+.search-box input{
+    flex:1;
+    min-width:0;
+    background:#181818;
+    border:1px solid #444;
+    border-radius:6px;
+    color:#fff;
+    padding:15px;
+    font-size:15px;
+    outline:none;
 }
 
-/* SEARCH */
+.search-box input:focus{border-color:#e50914}
 
-.search-area {
-    max-width: 900px;
-    margin: 0 auto 30px;
+.search-box button{
+    background:#e50914;
+    color:#fff;
+    border:none;
+    border-radius:6px;
+    padding:0 22px;
+    font-weight:bold;
+    cursor:pointer;
 }
 
-.search-modes {
-    display: flex;
-    justify-content: center;
-    gap: 10px;
-    flex-wrap: wrap;
-    margin-bottom: 13px;
+.search-help{
+    text-align:center;
+    color:#888;
+    font-size:12px;
+    margin-top:11px;
 }
 
-.mode-btn {
-    background: #222;
-    color: #fff;
-    border: 2px solid transparent;
-    padding: 12px 22px;
-    border-radius: 5px;
-    cursor: pointer;
-    font-size: 13px;
-    font-weight: bold;
+.collection-heading{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:20px 0;
 }
 
-.mode-btn.active {
-    background: #e50914;
-    border-color: #e50914;
+.collection-heading h2{margin:0;font-size:22px}
+.movie-count{color:#aaa;font-size:13px}
+
+.movie-grid{
+    display:grid;
+    grid-template-columns:repeat(5,minmax(0,1fr));
+    gap:18px;
 }
 
-.search-box {
-    display: flex;
-    gap: 8px;
-}
-
-.search-box input {
-    flex: 1;
-    min-width: 0;
-    background: #181818;
-    border: 1px solid #444;
-    border-radius: 6px;
-    color: #fff;
-    padding: 15px;
-    font-size: 15px;
-    outline: none;
-}
-
-.search-box input:focus {
-    border-color: #e50914;
-}
-
-.search-box button {
-    background: #e50914;
-    color: #fff;
-    border: none;
-    border-radius: 6px;
-    padding: 0 22px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.search-help {
-    text-align: center;
-    color: #888;
-    font-size: 12px;
-    margin-top: 11px;
-}
-
-/* COLLECTION HEADING */
-
-.collection-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 10px;
-    margin: 20px 0;
-}
-
-.collection-heading h2 {
-    margin: 0;
-    font-size: 22px;
-}
-
-.movie-count {
-    color: #aaa;
-    font-size: 13px;
-}
-
-/* MOVIE GRID */
-
-.movie-grid {
-    display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
-    gap: 18px;
-}
-
-.movie-card {
-    background: #151515;
-    border-radius: 7px;
-    overflow: hidden;
-    cursor: pointer;
-    border: 3px solid transparent;
-    outline: none;
-    transition: border-color .12s, transform .12s;
+.movie-card{
+    background:#151515;
+    border-radius:7px;
+    overflow:hidden;
+    cursor:pointer;
+    border:3px solid transparent;
+    outline:none;
+    transition:border-color .12s,transform .12s;
 }
 
 .movie-card:focus,
-.movie-card:focus-visible {
-    border-color: #e50914;
-    transform: scale(1.025);
-    box-shadow: 0 0 12px rgba(229,9,20,.4);
+.movie-card:focus-visible{
+    border-color:#e50914;
+    transform:scale(1.025);
+    box-shadow:0 0 12px rgba(229,9,20,.4);
 }
 
-.movie-card img {
-    width: 100%;
-    aspect-ratio: 2 / 3;
-    object-fit: cover;
-    display: block;
-    background: #222;
+.movie-card img{
+    width:100%;
+    aspect-ratio:2/3;
+    object-fit:cover;
+    display:block;
+    background:#222;
 }
 
-.movie-info {
-    padding: 10px;
+.movie-info{padding:10px}
+.movie-title{font-size:14px;font-weight:bold;line-height:1.4}
+.movie-year{color:#aaa;font-size:12px;margin-top:5px}
+
+.movie-people{
+    color:#999;
+    font-size:11px;
+    line-height:1.5;
+    margin-top:7px;
 }
 
-.movie-title {
-    font-size: 14px;
-    font-weight: bold;
-    line-height: 1.4;
+.movie-card.disabled{opacity:.5;cursor:default}
+
+.loading,.error-message,.no-results{
+    text-align:center;
+    color:#bbb;
+    padding:50px 10px;
+    grid-column:1/-1;
 }
 
-.movie-year {
-    color: #aaa;
-    font-size: 12px;
-    margin-top: 5px;
+footer{
+    text-align:center;
+    padding:30px 10px;
+    color:#777;
+    font-size:12px;
+    margin-top:30px;
 }
 
-.movie-people {
-    color: #999;
-    font-size: 11px;
-    line-height: 1.5;
-    margin-top: 7px;
+@media(max-width:1000px){
+    .movie-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 }
 
-.movie-card.disabled {
-    opacity: .5;
-    cursor: default;
-}
-
-/* MESSAGES */
-
-.loading,
-.error-message,
-.no-results {
-    text-align: center;
-    color: #bbb;
-    padding: 50px 10px;
-    grid-column: 1 / -1;
-}
-
-/* FOOTER */
-
-footer {
-    text-align: center;
-    padding: 30px 10px;
-    color: #777;
-    font-size: 12px;
-    margin-top: 30px;
-}
-
-/* TABLET */
-
-@media(max-width:1000px) {
-    .movie-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-    }
-}
-
-/* MOBILE */
-
-@media(max-width:650px) {
-    header {
-        padding: 15px;
-    }
-
-    .logo {
-        font-size: 20px;
-    }
-
-    .tagline {
-        display: none;
-    }
-
-    .container {
-        padding: 15px 12px;
-    }
-
-    .hero h1 {
-        font-size: 23px;
-    }
-
-    .movie-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 12px;
-    }
-
-    .mode-btn {
-        padding: 10px 15px;
-        font-size: 12px;
-    }
-
-    .search-box input {
-        padding: 13px 10px;
-        font-size: 13px;
-    }
-
-    .search-box button {
-        padding: 0 14px;
-    }
-
-    .collection-heading h2 {
-        font-size: 18px;
-    }
+@media(max-width:650px){
+    header{padding:15px}
+    .logo{font-size:20px}
+    .tagline{display:none}
+    .container{padding:15px 12px}
+    .hero h1{font-size:23px}
+    .movie-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+    .mode-btn{padding:10px 15px;font-size:12px}
+    .search-box input{padding:13px 10px;font-size:13px}
+    .search-box button{padding:0 14px}
+    .collection-heading h2{font-size:18px}
 }
 </style>
 </head>
@@ -305,74 +211,55 @@ footer {
 
 <main class="container">
 
-    <section class="hero">
-        <h1>Discover Your Next Movie</h1>
-        <p>Search movies by title, actor or director.</p>
-    </section>
+<section class="hero">
+    <h1>Discover Your Next Movie</h1>
+    <p>Search movies by title, actor or director. Explore Tamil dubbed and OTT releases.</p>
+</section>
 
-    <!-- SEARCH MODES -->
+<section class="search-area">
 
-    <section class="search-area">
+    <div class="search-modes">
 
-        <div class="search-modes">
+        <button class="mode-btn active" data-mode="all">All Movies</button>
 
-            <button class="mode-btn active" data-mode="all">
-                All Movies
-            </button>
+        <button class="mode-btn" data-mode="actor">Actor</button>
 
-            <button class="mode-btn" data-mode="actor">
-                Actor
-            </button>
+        <button class="mode-btn" data-mode="director">Director</button>
 
-            <button class="mode-btn" data-mode="director">
-                Director
-            </button>
+        <button class="mode-btn" data-mode="dubbed">Tamil Dubbed</button>
 
-        </div>
+        <button class="mode-btn" data-mode="ott">OTT Releases</button>
 
-        <div class="search-box">
+    </div>
 
-            <input
-                type="search"
-                id="movieSearch"
-                placeholder="Search English and Tamil movies..."
-                autocomplete="off">
+    <div class="search-box">
+        <input
+            type="search"
+            id="movieSearch"
+            placeholder="Search English and Tamil movie titles..."
+            autocomplete="off">
 
-            <button id="searchButton">
-                Search
-            </button>
+        <button id="searchButton">Search</button>
+    </div>
 
-        </div>
+    <div class="search-help" id="searchHelp">
+        Search all English and Tamil movie titles.
+    </div>
 
-        <div class="search-help" id="searchHelp">
-            Search all English and Tamil movie titles.
-        </div>
+</section>
 
-    </section>
+<section>
 
-    <!-- MOVIE COLLECTION -->
+    <div class="collection-heading">
+        <h2 id="sectionTitle">All Movies</h2>
+        <div class="movie-count" id="movieCount">Loading...</div>
+    </div>
 
-    <section>
+    <div id="movieGrid" class="movie-grid">
+        <div class="loading">Loading movie database...</div>
+    </div>
 
-        <div class="collection-heading">
-
-            <h2 id="sectionTitle">All Movies</h2>
-
-            <div class="movie-count" id="movieCount">
-                Loading...
-            </div>
-
-        </div>
-
-        <div id="movieGrid" class="movie-grid">
-
-            <div class="loading">
-                Loading movie database...
-            </div>
-
-        </div>
-
-    </section>
+</section>
 
 </main>
 
@@ -380,37 +267,28 @@ footer {
     © 2026 JOE MOVIE DISCOVERY
 </footer>
 
-
 <script>
 
-/* =====================================
-   CONFIGURATION
-===================================== */
+/* CONFIGURATION */
 
-const DATABASE_URL = "data/movie_database.json";
+const DATABASE_URL="data/movie_database.json";
 
-const TMDB_IMAGE = "https://image.tmdb.org/t/p/w500";
+const TMDB_IMAGE="https://image.tmdb.org/t/p/w500";
 
-const PLACEHOLDER =
+const PLACEHOLDER=
 "https://placehold.co/500x750/151515/ffffff?text=Poster+Not+Available";
 
 
-/* =====================================
-   STATE
-===================================== */
+/* STATE */
 
-let allMovies = [];
-
-let currentResults = [];
-
-let searchMode = "all";
+let allMovies=[];
+let currentResults=[];
+let searchMode="all";
 
 
-/* =====================================
-   DATABASE COLLECTIONS
-===================================== */
+/* COLLECTIONS */
 
-const COLLECTIONS = [
+const COLLECTIONS=[
     "tamil_movies",
     "new_ott_releases",
     "tamil_dubbed",
@@ -419,145 +297,79 @@ const COLLECTIONS = [
 ];
 
 
-/* =====================================
-   TEXT HELPERS
-===================================== */
+/* HELPERS */
 
-function cleanText(value) {
-
-    if(value === null || value === undefined) {
-        return "";
-    }
-
-    if(typeof value === "string" || typeof value === "number") {
-        return String(value);
-    }
-
+function cleanText(value){
+    if(value===null||value===undefined)return "";
+    if(typeof value==="string"||typeof value==="number")return String(value);
     return "";
-
 }
 
-
-function getTitle(movie) {
-
+function getTitle(movie){
     return cleanText(
-        movie.title ||
-        movie.name ||
-        movie.original_title ||
+        movie.title||
+        movie.name||
+        movie.original_title||
         "Unknown Movie"
     );
+}
 
+function getMovieId(movie){
+    return movie.id||movie.tmdb_id||movie.tmdbId||null;
+}
+
+function getYear(movie){
+    const date=movie.release_date||movie.first_air_date||movie.year||"";
+    const match=String(date).match(/\d{4}/);
+    return match?match[0]:"";
+}
+
+function getPoster(movie){
+    const poster=movie.poster_path||movie.poster||movie.poster_url||"";
+
+    if(!poster)return PLACEHOLDER;
+
+    if(String(poster).startsWith("http"))return poster;
+
+    return TMDB_IMAGE+poster;
 }
 
 
-function getMovieId(movie) {
+/* PEOPLE HELPERS */
 
-    return (
-        movie.id ||
-        movie.tmdb_id ||
-        movie.tmdbId ||
-        null
-    );
+function extractPeople(value){
 
-}
+    if(!value)return [];
 
+    if(typeof value==="string")return [value];
 
-function getYear(movie) {
+    if(Array.isArray(value)){
 
-    const date =
-        movie.release_date ||
-        movie.first_air_date ||
-        movie.year ||
-        "";
+        return value.flatMap(item=>{
 
-    const match = String(date).match(/\d{4}/);
+            if(typeof item==="string")return [item];
 
-    return match ? match[0] : "";
-
-}
-
-
-function getPoster(movie) {
-
-    const poster =
-        movie.poster_path ||
-        movie.poster ||
-        movie.poster_url ||
-        "";
-
-    if(!poster) {
-        return PLACEHOLDER;
-    }
-
-    if(String(poster).startsWith("http")) {
-        return poster;
-    }
-
-    return TMDB_IMAGE + poster;
-
-}
-
-
-/* =====================================
-   PEOPLE DATA HELPERS
-===================================== */
-
-function extractPeople(value) {
-
-    if(!value) {
-        return [];
-    }
-
-    if(typeof value === "string") {
-        return [value];
-    }
-
-    if(Array.isArray(value)) {
-
-        return value.flatMap(item => {
-
-            if(typeof item === "string") {
-                return [item];
-            }
-
-            if(item && typeof item === "object") {
-
-                const name =
-                    item.name ||
-                    item.original_name ||
-                    item.title;
-
-                return name ? [name] : [];
-
+            if(item&&typeof item==="object"){
+                const name=item.name||item.original_name||item.title;
+                return name?[name]:[];
             }
 
             return [];
-
         });
-
     }
 
-    if(typeof value === "object") {
-
-        const name =
-            value.name ||
-            value.original_name ||
-            "";
-
-        return name ? [name] : [];
-
+    if(typeof value==="object"){
+        const name=value.name||value.original_name||"";
+        return name?[name]:[];
     }
 
     return [];
-
 }
 
 
-/* ACTOR DATA */
+function getActors(movie){
 
-function getActors(movie) {
-
-    const fields = [
+    const fields=[
         movie.cast,
         movie.actors,
         movie.actor,
@@ -567,18 +379,13 @@ function getActors(movie) {
         movie.credits_data?.actors
     ];
 
-    const people = fields.flatMap(extractPeople);
-
-    return [...new Set(people)];
-
+    return [...new Set(fields.flatMap(extractPeople))];
 }
 
 
-/* DIRECTOR DATA */
+function getDirectors(movie){
 
-function getDirectors(movie) {
-
-    const fields = [
+    const fields=[
         movie.director,
         movie.directors,
         movie.credits?.directors,
@@ -586,369 +393,309 @@ function getDirectors(movie) {
         movie.credits_data?.directors
     ];
 
-    let directors = fields.flatMap(extractPeople);
+    let directors=fields.flatMap(extractPeople);
 
-    /* Also read TMDB crew entries */
-
-    const crew =
-        movie.credits?.crew ||
-        movie.credits_data?.crew ||
-        movie.crew ||
+    const crew=
+        movie.credits?.crew||
+        movie.credits_data?.crew||
+        movie.crew||
         [];
 
-    if(Array.isArray(crew)) {
-
-        crew.forEach(person => {
-
+    if(Array.isArray(crew)){
+        crew.forEach(person=>{
             if(
-                person &&
-                person.job &&
-                person.job.toLowerCase() === "director" &&
+                person&&
+                person.job&&
+                person.job.toLowerCase()==="director"&&
                 person.name
-            ) {
+            ){
                 directors.push(person.name);
             }
-
         });
-
     }
 
     return [...new Set(directors)];
-
 }
 
 
-/* =====================================
-   NORMALIZE MOVIE
-===================================== */
+/* NORMALIZE */
 
-function normalizeMovie(movie, collection) {
+function normalizeMovie(movie,collection){
 
     return {
-
         ...movie,
-
-        id: getMovieId(movie),
-
-        title: getTitle(movie),
-
-        year: getYear(movie),
-
-        poster: getPoster(movie),
-
-        actors: getActors(movie),
-
-        directors: getDirectors(movie),
-
-        sourceCollection: collection
-
+        id:getMovieId(movie),
+        title:getTitle(movie),
+        year:getYear(movie),
+        poster:getPoster(movie),
+        actors:getActors(movie),
+        directors:getDirectors(movie),
+        sourceCollection:collection
     };
-
 }
 
 
-/* =====================================
-   LOAD DATABASE
-===================================== */
+/* LOAD DATABASE */
 
-async function loadDatabase() {
+async function loadDatabase(){
 
-    const grid = document.getElementById("movieGrid");
+    const grid=document.getElementById("movieGrid");
 
-    try {
+    try{
 
-        const response = await fetch(
-            DATABASE_URL + "?t=" + Date.now()
-        );
+        const response=await fetch(DATABASE_URL+"?t="+Date.now());
 
-        if(!response.ok) {
-            throw new Error("Database could not be loaded.");
-        }
+        if(!response.ok)throw new Error("Database could not be loaded.");
 
-        const database = await response.json();
+        const database=await response.json();
 
-        const uniqueMovies = new Map();
+        const uniqueMovies=new Map();
 
-        COLLECTIONS.forEach(collection => {
+        COLLECTIONS.forEach(collection=>{
 
-            const records = database[collection];
+            const records=database[collection];
 
-            if(!Array.isArray(records)) {
-                return;
-            }
+            if(!Array.isArray(records))return;
 
-            records.forEach(record => {
+            records.forEach(record=>{
 
-                if(!record || typeof record !== "object") {
-                    return;
-                }
+                if(!record||typeof record!=="object")return;
 
-                const movie = normalizeMovie(record, collection);
+                const movie=normalizeMovie(record,collection);
 
-                const key = movie.id
-                    ? String(movie.id)
-                    : movie.title.toLowerCase() + "_" + movie.year;
+                const key=movie.id
+                    ?String(movie.id)
+                    :movie.title.toLowerCase()+"_"+movie.year;
 
-                if(!uniqueMovies.has(key)) {
+                if(!uniqueMovies.has(key)){
 
-                    uniqueMovies.set(key, movie);
+                    uniqueMovies.set(key,movie);
 
-                } else {
+                }else{
 
-                    const existing = uniqueMovies.get(key);
+                    const existing=uniqueMovies.get(key);
 
-                    /* Fill missing actor information */
-
-                    if(!existing.actors.length && movie.actors.length) {
-                        existing.actors = movie.actors;
+                    if(!existing.actors.length&&movie.actors.length){
+                        existing.actors=movie.actors;
                     }
 
-                    /* Fill missing director information */
-
-                    if(!existing.directors.length && movie.directors.length) {
-                        existing.directors = movie.directors;
+                    if(!existing.directors.length&&movie.directors.length){
+                        existing.directors=movie.directors;
                     }
 
-                    /* Fill missing poster */
-
-                    if(existing.poster === PLACEHOLDER &&
-                       movie.poster !== PLACEHOLDER) {
-                        existing.poster = movie.poster;
+                    if(existing.poster===PLACEHOLDER&&movie.poster!==PLACEHOLDER){
+                        existing.poster=movie.poster;
                     }
 
+                    /* Preserve all collection memberships */
+
+                    existing.sourceCollections=[
+                        ...new Set([
+                            ...(existing.sourceCollections||[existing.sourceCollection]),
+                            collection
+                        ])
+                    ];
                 }
 
             });
 
         });
 
-        allMovies = Array.from(uniqueMovies.values());
+        allMovies=Array.from(uniqueMovies.values());
 
-        currentResults = allMovies;
+        searchMovies();
 
-        renderMovies(allMovies);
+    }catch(error){
 
-        document.getElementById("sectionTitle").textContent =
-            "All Movies";
+        console.error(error);
 
-    } catch(error) {
-
-        console.error("Database error:", error);
-
-        grid.innerHTML =
+        grid.innerHTML=
             '<div class="error-message">Unable to load movie database. Please check your database file.</div>';
 
-        document.getElementById("movieCount").textContent =
-            "Database unavailable";
-
+        document.getElementById("movieCount").textContent="Database unavailable";
     }
-
 }
 
 
-/* =====================================
-   SEARCH FUNCTION
-===================================== */
+/* FILTER AND SEARCH */
 
-function searchMovies() {
+function searchMovies(){
 
-    const input = document.getElementById("movieSearch");
+    const query=document.getElementById("movieSearch").value.trim().toLowerCase();
 
-    const query = input.value.trim().toLowerCase();
+    const titles={
+        all:"All Movies",
+        actor:"Actor Search Results",
+        director:"Director Search Results",
+        dubbed:"Tamil Dubbed Movies",
+        ott:"OTT Releases"
+    };
 
-    document.getElementById("sectionTitle").textContent =
-        searchMode === "all"
-        ? "All Movies"
-        : searchMode === "actor"
-        ? "Actor Search Results"
-        : "Director Search Results";
+    const help={
+        all:"Search all English and Tamil movie titles.",
+        actor:"Find movies featuring your favourite actor.",
+        director:"Find movies by director name.",
+        dubbed:"Browse Tamil-dubbed discovery candidates. Audio requires verification.",
+        ott:"Browse movies with newly detected Indian OTT availability."
+    };
 
-    if(!query) {
+    document.getElementById("sectionTitle").textContent=titles[searchMode];
 
-        currentResults = allMovies;
+    document.getElementById("searchHelp").textContent=help[searchMode];
 
-        renderMovies(currentResults);
+    let results=allMovies;
 
-        return;
+    if(searchMode==="dubbed"){
+
+        results=allMovies.filter(movie=>
+            (movie.sourceCollections||[movie.sourceCollection]).some(collection=>
+                collection==="tamil_dubbed"||
+                collection==="tamil_dubbed_discoveries"||
+                collection==="verified_tamil_audio"
+            )
+        );
 
     }
 
-    currentResults = allMovies.filter(movie => {
+    if(searchMode==="ott"){
 
-        const title = movie.title.toLowerCase();
+        results=allMovies.filter(movie=>
+            (movie.sourceCollections||[movie.sourceCollection]).includes("new_ott_releases")
+        );
 
-        const originalTitle =
-            cleanText(movie.original_title).toLowerCase();
+    }
 
-        const actors = movie.actors.join(" ").toLowerCase();
+    if(query){
 
-        const directors = movie.directors.join(" ").toLowerCase();
+        results=results.filter(movie=>{
 
-        /* ALL MOVIES */
+            const title=movie.title.toLowerCase();
 
-        if(searchMode === "all") {
+            const originalTitle=cleanText(movie.original_title).toLowerCase();
 
-            return (
-                title.includes(query) ||
-                originalTitle.includes(query)
-            );
+            const actors=movie.actors.join(" ").toLowerCase();
 
-        }
+            const directors=movie.directors.join(" ").toLowerCase();
 
-        /* ACTOR */
+            if(searchMode==="all"||searchMode==="dubbed"||searchMode==="ott"){
+                return title.includes(query)||originalTitle.includes(query);
+            }
 
-        if(searchMode === "actor") {
+            if(searchMode==="actor"){
+                return actors.includes(query);
+            }
 
-            return actors.includes(query);
+            if(searchMode==="director"){
+                return directors.includes(query);
+            }
 
-        }
+            return false;
+        });
+    }
 
-        /* DIRECTOR */
+    currentResults=results;
 
-        if(searchMode === "director") {
-
-            return directors.includes(query);
-
-        }
-
-        return false;
-
-    });
-
-    renderMovies(currentResults);
-
+    renderMovies(results);
 }
 
 
-/* =====================================
-   RENDER MOVIES
-===================================== */
+/* RENDER MOVIES */
 
-function renderMovies(movies) {
+function renderMovies(movies){
 
-    const grid = document.getElementById("movieGrid");
+    const grid=document.getElementById("movieGrid");
 
-    const count = document.getElementById("movieCount");
+    const count=document.getElementById("movieCount");
 
-    grid.innerHTML = "";
+    grid.innerHTML="";
 
-    count.textContent = movies.length + " movies";
+    count.textContent=movies.length+" movies";
 
-    if(!movies.length) {
+    if(!movies.length){
 
-        grid.innerHTML =
+        grid.innerHTML=
             '<div class="no-results">No matching movies found.</div>';
 
         return;
-
     }
 
-    const fragment = document.createDocumentFragment();
+    const fragment=document.createDocumentFragment();
 
-    movies.forEach(movie => {
+    movies.forEach(movie=>{
 
-        const card = document.createElement("div");
+        const card=document.createElement("div");
 
-        card.className = "movie-card";
+        card.className="movie-card";
 
-        const image = document.createElement("img");
+        const image=document.createElement("img");
 
-        image.src = movie.poster;
+        image.src=movie.poster;
+        image.alt=movie.title;
+        image.loading="lazy";
+        image.decoding="async";
 
-        image.alt = movie.title;
-
-        image.loading = "lazy";
-
-        image.decoding = "async";
-
-        image.onerror = function() {
-
-            this.onerror = null;
-
-            this.src = PLACEHOLDER;
-
+        image.onerror=function(){
+            this.onerror=null;
+            this.src=PLACEHOLDER;
         };
 
+        const info=document.createElement("div");
 
-        const info = document.createElement("div");
+        info.className="movie-info";
 
-        info.className = "movie-info";
+        const title=document.createElement("div");
 
+        title.className="movie-title";
+        title.textContent=movie.title;
 
-        const title = document.createElement("div");
+        const year=document.createElement("div");
 
-        title.className = "movie-title";
+        year.className="movie-year";
+        year.textContent=movie.year||"Year unavailable";
 
-        title.textContent = movie.title;
+        const people=document.createElement("div");
 
+        people.className="movie-people";
 
-        const year = document.createElement("div");
+        const actorText=movie.actors.length
+            ?"Cast: "+movie.actors.slice(0,3).join(", ")
+            :"";
 
-        year.className = "movie-year";
+        const directorText=movie.directors.length
+            ?"Director: "+movie.directors.slice(0,2).join(", ")
+            :"";
 
-        year.textContent = movie.year || "Year unavailable";
+        people.textContent=[actorText,directorText].filter(Boolean).join(" | ");
 
+        info.append(title,year);
 
-        const people = document.createElement("div");
+        if(people.textContent)info.appendChild(people);
 
-        people.className = "movie-people";
+        card.append(image,info);
 
-        const actorText = movie.actors.length
-            ? "Cast: " + movie.actors.slice(0, 3).join(", ")
-            : "";
+        if(movie.id){
 
-        const directorText = movie.directors.length
-            ? "Director: " + movie.directors.slice(0, 2).join(", ")
-            : "";
+            card.tabIndex=0;
 
-        people.textContent =
-            [actorText, directorText].filter(Boolean).join(" | ");
+            card.setAttribute("role","button");
 
+            card.setAttribute("aria-label",movie.title+" "+movie.year);
 
-        info.append(title, year);
+            card.addEventListener("click",()=>openMovie(movie.id));
 
-        if(people.textContent) {
-            info.appendChild(people);
-        }
+            card.addEventListener("keydown",event=>{
 
-        card.append(image, info);
-
-
-        if(movie.id) {
-
-            card.tabIndex = 0;
-
-            card.setAttribute("role", "button");
-
-            card.setAttribute(
-                "aria-label",
-                movie.title + " " + movie.year
-            );
-
-            card.addEventListener("click", () => {
-
-                openMovie(movie.id);
-
-            });
-
-            card.addEventListener("keydown", event => {
-
-                if(event.key === "Enter" || event.key === " ") {
-
+                if(event.key==="Enter"||event.key===" "){
                     event.preventDefault();
-
                     openMovie(movie.id);
-
                 }
 
             });
 
-        } else {
+        }else{
 
             card.classList.add("disabled");
-
-            card.tabIndex = -1;
-
+            card.tabIndex=-1;
         }
 
         fragment.appendChild(card);
@@ -956,103 +703,67 @@ function renderMovies(movies) {
     });
 
     grid.appendChild(fragment);
+}
+
+
+/* OPEN PLAYER */
+
+function openMovie(id){
+
+    window.location.href="player.html?id="+encodeURIComponent(id);
 
 }
 
 
-/* =====================================
-   OPEN PLAYER
-===================================== */
+/* FILTER BUTTONS */
 
-function openMovie(id) {
+document.querySelectorAll(".mode-btn").forEach(button=>{
 
-    window.location.href =
-        "player.html?id=" + encodeURIComponent(id);
+    button.addEventListener("click",()=>{
 
-}
-
-
-/* =====================================
-   SEARCH MODE BUTTONS
-===================================== */
-
-document.querySelectorAll(".mode-btn").forEach(button => {
-
-    button.addEventListener("click", () => {
-
-        document.querySelectorAll(".mode-btn").forEach(item => {
-
+        document.querySelectorAll(".mode-btn").forEach(item=>{
             item.classList.remove("active");
-
         });
 
         button.classList.add("active");
 
-        searchMode = button.dataset.mode;
+        searchMode=button.dataset.mode;
 
-        const input = document.getElementById("movieSearch");
+        const input=document.getElementById("movieSearch");
 
-        const placeholders = {
-
-            all: "Search English and Tamil movie titles...",
-
-            actor: "Enter actor name...",
-
-            director: "Enter director name..."
-
+        const placeholders={
+            all:"Search English and Tamil movie titles...",
+            actor:"Enter actor name...",
+            director:"Enter director name...",
+            dubbed:"Search Tamil-dubbed movie titles...",
+            ott:"Search OTT release movie titles..."
         };
 
-        const helpMessages = {
-
-            all: "Search all English and Tamil movie titles.",
-
-            actor: "Find movies featuring your favourite actor.",
-
-            director: "Find movies by director name."
-
-        };
-
-        input.placeholder = placeholders[searchMode];
-
-        document.getElementById("searchHelp").textContent =
-            helpMessages[searchMode];
+        input.placeholder=placeholders[searchMode];
 
         searchMovies();
 
         input.focus();
-
     });
 
 });
 
 
-/* =====================================
-   SEARCH EVENTS
-===================================== */
+/* SEARCH EVENTS */
 
 document.getElementById("searchButton")
-.addEventListener("click", searchMovies);
-
-
-document.getElementById("movieSearch")
-.addEventListener("input", searchMovies);
-
+.addEventListener("click",searchMovies);
 
 document.getElementById("movieSearch")
-.addEventListener("keydown", event => {
+.addEventListener("input",searchMovies);
 
-    if(event.key === "Enter") {
-
-        searchMovies();
-
-    }
-
+document.getElementById("movieSearch")
+.addEventListener("keydown",event=>{
+    if(event.key==="Enter")searchMovies();
 });
 
 
-/* =====================================
-   START WEBSITE
-===================================== */
+/* START */
 
 loadDatabase();
 
