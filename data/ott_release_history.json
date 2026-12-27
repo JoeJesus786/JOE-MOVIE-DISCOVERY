@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T07:48:14.835Z",
-  "total": 59,
+  "updated_at": "2026-12-27T07:45:06.842Z",
+  "total": 60,
   "results": [
     {
       "id": 1620334,
@@ -31,6 +31,20 @@
       "tmdb_url": "https://www.themoviedb.org/movie/969681"
     },
     {
+      "id": 1457866,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+      "release_date": "2026-11-24",
+      "original_language": "en",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1457866"
+    },
+    {
       "id": 771,
       "title": "Home Alone",
       "original_title": "Home Alone",
@@ -58,20 +72,6 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/940009"
-    },
-    {
-      "id": 1457866,
-      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "original_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "poster_path": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-      "release_date": "2026-11-24",
-      "original_language": "en",
-      "providers": [
-        "Netflix"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1457866"
     },
     {
       "id": 1623160,
@@ -162,6 +162,20 @@
       "tmdb_url": "https://www.themoviedb.org/movie/656908"
     },
     {
+      "id": 772,
+      "title": "Home Alone 2: Lost in New York",
+      "original_title": "Home Alone 2: Lost in New York",
+      "overview": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+      "poster_path": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+      "release_date": "1992-11-15",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/772"
+    },
+    {
       "id": 687163,
       "title": "Project Hail Mary",
       "original_title": "Project Hail Mary",
@@ -175,6 +189,34 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/687163"
+    },
+    {
+      "id": 671,
+      "title": "Harry Potter and the Philosopher's Stone",
+      "original_title": "Harry Potter and the Philosopher's Stone",
+      "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+      "poster_path": "/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
+      "release_date": "2001-11-16",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/671"
+    },
+    {
+      "id": 1860352,
+      "title": "Jagun Jagun 2 (War of Warriors)",
+      "original_title": "Jagun Jagun 2 (War of Warriors)",
+      "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
+      "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
+      "release_date": "2026-12-04",
+      "original_language": "yo",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-27T07:45:06.842Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1860352"
     },
     {
       "id": 157336,
@@ -240,20 +282,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/24428"
     },
     {
-      "id": 772,
-      "title": "Home Alone 2: Lost in New York",
-      "original_title": "Home Alone 2: Lost in New York",
-      "overview": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
-      "poster_path": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-      "release_date": "1992-11-15",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/772"
-    },
-    {
       "id": 1339713,
       "title": "Obsession",
       "original_title": "Obsession",
@@ -283,18 +311,78 @@
       "tmdb_url": "https://www.themoviedb.org/movie/299534"
     },
     {
-      "id": 671,
-      "title": "Harry Potter and the Philosopher's Stone",
-      "original_title": "Harry Potter and the Philosopher's Stone",
-      "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
-      "poster_path": "/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg",
-      "release_date": "2001-11-16",
+      "id": 1137888,
+      "title": "The Man with the Bag",
+      "original_title": "The Man with the Bag",
+      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
+      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
+      "release_date": "2026-12-02",
       "original_language": "en",
       "providers": [
-        "JioHotstar"
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/671"
+      "tmdb_url": "https://www.themoviedb.org/movie/1137888"
+    },
+    {
+      "id": 550,
+      "title": "Fight Club",
+      "original_title": "Fight Club",
+      "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+      "poster_path": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+      "release_date": "1999-10-15",
+      "original_language": "en",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/550"
+    },
+    {
+      "id": 8871,
+      "title": "How the Grinch Stole Christmas",
+      "original_title": "How the Grinch Stole Christmas",
+      "overview": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
+      "poster_path": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
+      "release_date": "2000-11-17",
+      "original_language": "en",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/8871"
+    },
+    {
+      "id": 1579433,
+      "title": "Mission: Cross 2",
+      "original_title": "크로스 2",
+      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "release_date": "2026-12-25",
+      "original_language": "ko",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-27T07:45:06.842Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1579433"
+    },
+    {
+      "id": 238,
+      "title": "The Godfather",
+      "original_title": "The Godfather",
+      "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+      "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
+      "release_date": "1972-03-14",
+      "original_language": "en",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video",
+        "JioHotstar",
+        "Amazon Prime Video with Ads"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/238"
     },
     {
       "id": 1515392,
@@ -327,50 +415,21 @@
       "tmdb_url": "https://www.themoviedb.org/movie/155"
     },
     {
-      "id": 238,
-      "title": "The Godfather",
-      "original_title": "The Godfather",
-      "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
-      "poster_path": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg",
-      "release_date": "1972-03-14",
+      "id": 634649,
+      "title": "Spider-Man: No Way Home",
+      "original_title": "Spider-Man: No Way Home",
+      "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
+      "poster_path": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
+      "release_date": "2021-12-15",
       "original_language": "en",
       "providers": [
-        "Netflix",
-        "Amazon Prime Video",
         "JioHotstar",
-        "Amazon Prime Video with Ads"
+        "Sony Liv",
+        "Sony Pictures Amazon Channel",
+        "Sonyliv Amazon Channel"
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/238"
-    },
-    {
-      "id": 617126,
-      "title": "The Fantastic 4: First Steps",
-      "original_title": "The Fantastic 4: First Steps",
-      "overview": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
-      "poster_path": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
-      "release_date": "2025-07-23",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/617126"
-    },
-    {
-      "id": 1137888,
-      "title": "The Man with the Bag",
-      "original_title": "The Man with the Bag",
-      "overview": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
-      "poster_path": "/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
-      "release_date": "2026-12-02",
-      "original_language": "en",
-      "providers": [
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1137888"
+      "tmdb_url": "https://www.themoviedb.org/movie/634649"
     },
     {
       "id": 120,
@@ -391,49 +450,32 @@
       "tmdb_url": "https://www.themoviedb.org/movie/120"
     },
     {
-      "id": 634649,
-      "title": "Spider-Man: No Way Home",
-      "original_title": "Spider-Man: No Way Home",
-      "overview": "Peter Parker is unmasked and no longer able to separate his normal life from the high-stakes of being a super-hero. When he asks for help from Doctor Strange the stakes become even more dangerous, forcing him to discover what it truly means to be Spider-Man.",
-      "poster_path": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
-      "release_date": "2021-12-15",
+      "id": 617126,
+      "title": "The Fantastic 4: First Steps",
+      "original_title": "The Fantastic 4: First Steps",
+      "overview": "Against the vibrant backdrop of a 1960s-inspired, retro-futuristic world, Marvel's First Family is forced to balance their roles as heroes with the strength of their family bond, while defending Earth from a ravenous space god called Galactus and his enigmatic Herald, Silver Surfer.",
+      "poster_path": "/nf5qaSEvyYSNeFH0YhSs5EsBLX9.jpg",
+      "release_date": "2025-07-23",
       "original_language": "en",
       "providers": [
-        "JioHotstar",
-        "Sony Liv",
-        "Sony Pictures Amazon Channel",
-        "Sonyliv Amazon Channel"
+        "JioHotstar"
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/634649"
+      "tmdb_url": "https://www.themoviedb.org/movie/617126"
     },
     {
-      "id": 8871,
-      "title": "How the Grinch Stole Christmas",
-      "original_title": "How the Grinch Stole Christmas",
-      "overview": "The Grinch decides to rob Whoville of Christmas - but a dash of kindness from little Cindy Lou Who and her family may be enough to melt his heart...",
-      "poster_path": "/1WZbbPApEivA421gCOluuzMMKCk.jpg",
-      "release_date": "2000-11-17",
+      "id": 562,
+      "title": "Die Hard",
+      "original_title": "Die Hard",
+      "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got.",
+      "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+      "release_date": "1988-07-15",
       "original_language": "en",
       "providers": [
-        "Netflix"
+        "JioHotstar"
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/8871"
-    },
-    {
-      "id": 129,
-      "title": "Spirited Away",
-      "original_title": "千と千尋の神隠し",
-      "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
-      "poster_path": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
-      "release_date": "2001-07-20",
-      "original_language": "ja",
-      "providers": [
-        "Netflix"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/129"
+      "tmdb_url": "https://www.themoviedb.org/movie/562"
     },
     {
       "id": 1726,
@@ -448,6 +490,20 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/1726"
+    },
+    {
+      "id": 129,
+      "title": "Spirited Away",
+      "original_title": "千と千尋の神隠し",
+      "overview": "A young girl, Chihiro, becomes trapped in a strange new world of spirits. When her parents undergo a mysterious transformation, she must call upon the courage she never knew she had to free her family.",
+      "poster_path": "/jUo8cNmU400WtZiJss45HNXlQ2e.jpg",
+      "release_date": "2001-07-20",
+      "original_language": "ja",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/129"
     },
     {
       "id": 603,
@@ -466,20 +522,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/603"
     },
     {
-      "id": 550,
-      "title": "Fight Club",
-      "original_title": "Fight Club",
-      "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
-      "poster_path": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
-      "release_date": "1999-10-15",
-      "original_language": "en",
-      "providers": [
-        "Netflix"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/550"
-    },
-    {
       "id": 566525,
       "title": "Shang-Chi and the Legend of the Ten Rings",
       "original_title": "Shang-Chi and the Legend of the Ten Rings",
@@ -492,6 +534,22 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/566525"
+    },
+    {
+      "id": 1581,
+      "title": "The Holiday",
+      "original_title": "The Holiday",
+      "overview": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
+      "poster_path": "/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
+      "release_date": "2006-12-05",
+      "original_language": "en",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1581"
     },
     {
       "id": 496243,
@@ -507,48 +565,6 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/496243"
-    },
-    {
-      "id": 429,
-      "title": "The Good, the Bad and the Ugly",
-      "original_title": "Il buono, il brutto, il cattivo",
-      "overview": "While the Civil War rages on between the Union and the Confederacy, three men – a quiet loner, a ruthless hitman, and a Mexican bandit – comb the American Southwest in search of a strongbox containing $200,000 in stolen gold.",
-      "poster_path": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
-      "release_date": "1966-12-23",
-      "original_language": "it",
-      "providers": [
-        "MGM Plus Amazon Channel"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/429"
-    },
-    {
-      "id": 562,
-      "title": "Die Hard",
-      "original_title": "Die Hard",
-      "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got.",
-      "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-      "release_date": "1988-07-15",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/562"
-    },
-    {
-      "id": 533535,
-      "title": "Deadpool & Wolverine",
-      "original_title": "Deadpool & Wolverine",
-      "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
-      "poster_path": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-      "release_date": "2024-07-24",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/533535"
     },
     {
       "id": 360920,
@@ -568,6 +584,48 @@
       "tmdb_url": "https://www.themoviedb.org/movie/360920"
     },
     {
+      "id": 1084244,
+      "title": "Toy Story 5",
+      "original_title": "Toy Story 5",
+      "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "release_date": "2026-06-17",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1084244"
+    },
+    {
+      "id": 1559982,
+      "title": "Give Me Some Sugah",
+      "original_title": "Give Me Some Sugah",
+      "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+      "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "release_date": "2026-12-16",
+      "original_language": "en",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-27T07:45:06.842Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1559982"
+    },
+    {
+      "id": 429,
+      "title": "The Good, the Bad and the Ugly",
+      "original_title": "Il buono, il brutto, il cattivo",
+      "overview": "While the Civil War rages on between the Union and the Confederacy, three men – a quiet loner, a ruthless hitman, and a Mexican bandit – comb the American Southwest in search of a strongbox containing $200,000 in stolen gold.",
+      "poster_path": "/bX2xnavhMYjWDoZp1VM6VnU1xwe.jpg",
+      "release_date": "1966-12-23",
+      "original_language": "it",
+      "providers": [
+        "MGM Plus Amazon Channel"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/429"
+    },
+    {
       "id": 99861,
       "title": "Avengers: Age of Ultron",
       "original_title": "Avengers: Age of Ultron",
@@ -583,20 +641,20 @@
       "tmdb_url": "https://www.themoviedb.org/movie/99861"
     },
     {
-      "id": 1581,
-      "title": "The Holiday",
-      "original_title": "The Holiday",
-      "overview": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
-      "poster_path": "/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
-      "release_date": "2006-12-05",
+      "id": 5255,
+      "title": "The Polar Express",
+      "original_title": "The Polar Express",
+      "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+      "poster_path": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+      "release_date": "2004-11-10",
       "original_language": "en",
       "providers": [
         "Netflix",
-        "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
+        "JioHotstar",
+        "VI movies and tv"
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1581"
+      "tmdb_url": "https://www.themoviedb.org/movie/5255"
     },
     {
       "id": 986056,
@@ -611,6 +669,34 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/986056"
+    },
+    {
+      "id": 1275779,
+      "title": "Disclosure Day",
+      "original_title": "Disclosure Day",
+      "overview": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
+      "poster_path": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "release_date": "2026-06-10",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1275779"
+    },
+    {
+      "id": 597,
+      "title": "Titanic",
+      "original_title": "Titanic",
+      "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+      "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
+      "release_date": "1997-12-18",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/597"
     },
     {
       "id": 335984,
@@ -632,78 +718,18 @@
       "tmdb_url": "https://www.themoviedb.org/movie/335984"
     },
     {
-      "id": 597,
-      "title": "Titanic",
-      "original_title": "Titanic",
-      "overview": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
-      "poster_path": "/9xjZS2rlVxm8SFx8kPC3aIGCOYQ.jpg",
-      "release_date": "1997-12-18",
+      "id": 533535,
+      "title": "Deadpool & Wolverine",
+      "original_title": "Deadpool & Wolverine",
+      "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+      "poster_path": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "release_date": "2024-07-24",
       "original_language": "en",
       "providers": [
         "JioHotstar"
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/597"
-    },
-    {
-      "id": 1084244,
-      "title": "Toy Story 5",
-      "original_title": "Toy Story 5",
-      "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "release_date": "2026-06-17",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1084244"
-    },
-    {
-      "id": 569094,
-      "title": "Spider-Man: Across the Spider-Verse",
-      "original_title": "Spider-Man: Across the Spider-Verse",
-      "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
-      "poster_path": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
-      "release_date": "2023-05-31",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar",
-        "Sony Liv",
-        "Sony Pictures Amazon Channel"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/569094"
-    },
-    {
-      "id": 1417487,
-      "title": "Chor Nikal Ke Bhaga 2",
-      "original_title": "चोर निकल के भागा २",
-      "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-      "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
-      "release_date": "2026-12-16",
-      "original_language": "hi",
-      "providers": [
-        "Netflix"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1417487"
-    },
-    {
-      "id": 5255,
-      "title": "The Polar Express",
-      "original_title": "The Polar Express",
-      "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
-      "poster_path": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-      "release_date": "2004-11-10",
-      "original_language": "en",
-      "providers": [
-        "Netflix",
-        "JioHotstar",
-        "VI movies and tv"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/5255"
+      "tmdb_url": "https://www.themoviedb.org/movie/533535"
     },
     {
       "id": 122,
@@ -724,18 +750,48 @@
       "tmdb_url": "https://www.themoviedb.org/movie/122"
     },
     {
-      "id": 1275779,
-      "title": "Disclosure Day",
-      "original_title": "Disclosure Day",
-      "overview": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
-      "poster_path": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
-      "release_date": "2026-06-10",
+      "id": 569094,
+      "title": "Spider-Man: Across the Spider-Verse",
+      "original_title": "Spider-Man: Across the Spider-Verse",
+      "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+      "poster_path": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
+      "release_date": "2023-05-31",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar",
+        "Sony Liv",
+        "Sony Pictures Amazon Channel"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/569094"
+    },
+    {
+      "id": 936075,
+      "title": "Michael",
+      "original_title": "Michael",
+      "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+      "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "release_date": "2026-04-22",
       "original_language": "en",
       "providers": [
         "JioHotstar"
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1275779"
+      "tmdb_url": "https://www.themoviedb.org/movie/936075"
+    },
+    {
+      "id": 508965,
+      "title": "Klaus",
+      "original_title": "Klaus",
+      "overview": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
+      "poster_path": "/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+      "release_date": "2019-11-08",
+      "original_language": "en",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-27T07:45:06.842Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/508965"
     },
     {
       "id": 453395,
@@ -751,6 +807,21 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/453395"
+    },
+    {
+      "id": 1288445,
+      "title": "Mutiny",
+      "original_title": "Mutiny",
+      "overview": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
+      "poster_path": "/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+      "release_date": "2026-08-19",
+      "original_language": "en",
+      "providers": [
+        "Lionsgate Play Apple TV Channel",
+        "Lionsgate Play Amazon Channel"
+      ],
+      "first_detected_at": "2026-12-27T07:45:06.842Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1288445"
     },
     {
       "id": 680,
@@ -769,54 +840,6 @@
       "tmdb_url": "https://www.themoviedb.org/movie/680"
     },
     {
-      "id": 13,
-      "title": "Forrest Gump",
-      "original_title": "Forrest Gump",
-      "overview": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
-      "poster_path": "/Cw4hIUIAmSYfK9QfaUW5igp9La.jpg",
-      "release_date": "1994-06-23",
-      "original_language": "en",
-      "providers": [
-        "Amazon Prime Video",
-        "JioHotstar",
-        "Amazon Prime Video with Ads"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/13"
-    },
-    {
-      "id": 414906,
-      "title": "The Batman",
-      "original_title": "The Batman",
-      "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
-      "poster_path": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
-      "release_date": "2022-03-01",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/414906"
-    },
-    {
-      "id": 76341,
-      "title": "Mad Max: Fury Road",
-      "original_title": "Mad Max: Fury Road",
-      "overview": "An apocalyptic story set in the furthest reaches of our planet, in a stark desert landscape where humanity is broken, and most everyone is crazed fighting for the necessities of life. Within this world exist two rebels on the run who just might be able to restore order.",
-      "poster_path": "/ulcAi4dKpAjHwYGS08vNyx9H6I9.jpg",
-      "release_date": "2015-05-13",
-      "original_language": "en",
-      "providers": [
-        "Netflix",
-        "Amazon Prime Video",
-        "JioHotstar",
-        "VI movies and tv",
-        "Amazon Prime Video with Ads"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/76341"
-    },
-    {
       "id": 1560520,
       "title": "Batman: Knightfall Part 1: Knightfall",
       "original_title": "Batman: Knightfall Part 1: Knightfall",
@@ -829,6 +852,35 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/1560520"
+    },
+    {
+      "id": 980431,
+      "title": "Avatar Aang: The Last Airbender",
+      "original_title": "Avatar Aang: The Last Airbender",
+      "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+      "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+      "release_date": "2026-07-24",
+      "original_language": "en",
+      "providers": [
+        "Amazon Prime Video",
+        "Amazon Prime Video with Ads"
+      ],
+      "first_detected_at": "2026-12-27T07:45:06.842Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/980431"
+    },
+    {
+      "id": 1417487,
+      "title": "Chor Nikal Ke Bhaga 2",
+      "original_title": "चोर निकल के भागा २",
+      "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+      "poster_path": "/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg",
+      "release_date": "2026-12-16",
+      "original_language": "hi",
+      "providers": [
+        "Netflix"
+      ],
+      "first_detected_at": "2026-12-26T07:48:14.835Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1417487"
     },
     {
       "id": 324857,
@@ -849,54 +901,6 @@
       ],
       "first_detected_at": "2026-12-26T07:48:14.835Z",
       "tmdb_url": "https://www.themoviedb.org/movie/324857"
-    },
-    {
-      "id": 936075,
-      "title": "Michael",
-      "original_title": "Michael",
-      "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
-      "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
-      "release_date": "2026-04-22",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/936075"
-    },
-    {
-      "id": 557,
-      "title": "Spider-Man",
-      "original_title": "Spider-Man",
-      "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
-      "poster_path": "/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "release_date": "2002-05-01",
-      "original_language": "en",
-      "providers": [
-        "Amazon Prime Video",
-        "JioHotstar",
-        "Sony Liv",
-        "Sony Pictures Amazon Channel",
-        "Amazon Prime Video with Ads",
-        "Sonyliv Amazon Channel"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/557"
-    },
-    {
-      "id": 1481600,
-      "title": "Operation Kabul",
-      "original_title": "Sárkányok Kabul felett",
-      "overview": "A Hungarian doctor's story intertwines with soldiers' sacrificial fight and desperate refugees' escape from a war-torn city.",
-      "poster_path": "/p7OeCkNKNjaTvQud5YV1jdIqiwK.jpg",
-      "release_date": "2025-11-20",
-      "original_language": "hu",
-      "providers": [
-        "Lionsgate Play Apple TV Channel",
-        "Lionsgate Play Amazon Channel"
-      ],
-      "first_detected_at": "2026-12-26T07:48:14.835Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1481600"
     }
   ]
 }
