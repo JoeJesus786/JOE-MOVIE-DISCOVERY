@@ -1,93 +1,74 @@
 {
-  "updated_at": "2026-12-27T07:45:06.842Z",
-  "total": 6,
+  "updated_at": "2026-12-28T08:49:30.696Z",
+  "total": 4,
   "note": "Newly detected streaming availability, not confirmed OTT premiere dates.",
   "results": [
     {
-      "id": 1860352,
-      "title": "Jagun Jagun 2 (War of Warriors)",
-      "original_title": "Jagun Jagun 2 (War of Warriors)",
-      "overview": "In the aftermath of Ogundiji's death, the fragile balance of power begins to collapse. Long-standing rivalries resurface, rival factions seize the opportunity to advance their ambitions, and alliances once thought unbreakable are pushed to their limits. While some seek to resurrect the fallen warrior, believing his return could restore order, others are determined to ensure he remains gone, fearing the destruction his return could unleash. As revenge, loyalty, and ambition collide, warriors are forced to choose where they stand in a conflict that threatens to reshape their world. With old enemies emerging and new battles taking shape, the struggle for power becomes a fight for survival, and the war is far from over.",
-      "poster_path": "/6UFLqNmlHZMYeYWq3dyGEBbJIUf.jpg",
-      "release_date": "2026-12-04",
-      "original_language": "yo",
-      "providers": [
-        "Netflix"
-      ],
-      "first_detected_at": "2026-12-27T07:45:06.842Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1860352"
-    },
-    {
-      "id": 1579433,
-      "title": "Mission: Cross 2",
-      "original_title": "크로스 2",
-      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-      "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-      "release_date": "2026-12-25",
-      "original_language": "ko",
-      "providers": [
-        "Netflix"
-      ],
-      "first_detected_at": "2026-12-27T07:45:06.842Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1579433"
-    },
-    {
-      "id": 1559982,
-      "title": "Give Me Some Sugah",
-      "original_title": "Give Me Some Sugah",
-      "overview": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-      "poster_path": "/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "release_date": "2026-12-16",
-      "original_language": "en",
-      "providers": [
-        "Netflix"
-      ],
-      "first_detected_at": "2026-12-27T07:45:06.842Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1559982"
-    },
-    {
-      "id": 508965,
-      "title": "Klaus",
-      "original_title": "Klaus",
-      "overview": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
-      "poster_path": "/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
-      "release_date": "2019-11-08",
-      "original_language": "en",
-      "providers": [
-        "Netflix"
-      ],
-      "first_detected_at": "2026-12-27T07:45:06.842Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/508965"
-    },
-    {
-      "id": 1288445,
-      "title": "Mutiny",
-      "original_title": "Mutiny",
-      "overview": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
-      "poster_path": "/pu2VxGlpGwffOx292w18b1tv96j.jpg",
-      "release_date": "2026-08-19",
-      "original_language": "en",
-      "providers": [
-        "Lionsgate Play Apple TV Channel",
-        "Lionsgate Play Amazon Channel"
-      ],
-      "first_detected_at": "2026-12-27T07:45:06.842Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1288445"
-    },
-    {
-      "id": 980431,
-      "title": "Avatar Aang: The Last Airbender",
-      "original_title": "Avatar Aang: The Last Airbender",
-      "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
-      "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-      "release_date": "2026-07-24",
+      "id": 466272,
+      "title": "Once Upon a Time in... Hollywood",
+      "original_title": "Once Upon a Time in... Hollywood",
+      "overview": "Los Angeles, 1969. TV star Rick Dalton, a struggling actor specializing in westerns, and stuntman Cliff Booth, his best friend, try to survive in a constantly changing movie industry. Dalton is the neighbor of the young and promising actress and model Sharon Tate, who has just married the prestigious Polish director Roman Polanski…",
+      "poster_path": "/8j58iEBw9pOXFD2L0nt0ZXeHviB.jpg",
+      "release_date": "2019-07-24",
       "original_language": "en",
       "providers": [
         "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
+        "Sony Liv",
+        "VI movies and tv",
+        "Sony Pictures Amazon Channel",
+        "Amazon Prime Video with Ads",
+        "Sonyliv Amazon Channel"
       ],
-      "first_detected_at": "2026-12-27T07:45:06.842Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/980431"
+      "first_detected_at": "2026-12-28T08:49:30.696Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/466272"
+    },
+    {
+      "id": 672,
+      "title": "Harry Potter and the Chamber of Secrets",
+      "original_title": "Harry Potter and the Chamber of Secrets",
+      "overview": "Cars fly, trees fight back, and a mysterious house-elf comes to warn Harry Potter at the start of his second year at Hogwarts. Adventure and danger await when bloody writing on a wall announces: The Chamber Of Secrets Has Been Opened. To save Hogwarts will require all of Harry, Ron and Hermione's magical abilities and courage.",
+      "poster_path": "/sdEOH0992YZ0QSxgXNIGLq1ToUi.jpg",
+      "release_date": "2002-11-13",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar"
+      ],
+      "first_detected_at": "2026-12-28T08:49:30.696Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/672"
+    },
+    {
+      "id": 1083381,
+      "title": "Backrooms",
+      "original_title": "Backrooms",
+      "overview": "A strange doorway appears in the basement of a furniture showroom.",
+      "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "release_date": "2026-05-27",
+      "original_language": "en",
+      "providers": [
+        "Sony Liv",
+        "Sonyliv Amazon Channel"
+      ],
+      "first_detected_at": "2026-12-28T08:49:30.696Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1083381"
+    },
+    {
+      "id": 557,
+      "title": "Spider-Man",
+      "original_title": "Spider-Man",
+      "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+      "poster_path": "/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "release_date": "2002-05-01",
+      "original_language": "en",
+      "providers": [
+        "Amazon Prime Video",
+        "JioHotstar",
+        "Sony Liv",
+        "Sony Pictures Amazon Channel",
+        "Amazon Prime Video with Ads",
+        "Sonyliv Amazon Channel"
+      ],
+      "first_detected_at": "2026-12-28T08:49:30.696Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/557"
     }
   ]
 }
