@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:52:52.098Z",
+  "updated_at": "2026-12-29T08:51:05.420Z",
   "total": 100,
   "note": "Discovery candidates only. Tamil audio has not been confirmed.",
   "results": [
@@ -9,7 +9,7 @@
       "original_title": "Avengers: Doomsday",
       "original_language": "en",
       "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster_path": "/3DSrNTHvf7Kiaz6yCqx1665pm9T.jpg",
+      "poster_path": "/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
       "release_date": "2026-12-16",
       "tmdb_url": "https://www.themoviedb.org/movie/1003596",
       "tamil_audio_status": "Unverified - needs manual confirmation"
@@ -48,58 +48,14 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1145110,
-      "title": "King",
-      "original_title": "किंग",
-      "original_language": "hi",
-      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
-      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
-      "release_date": "2026-12-23",
-      "tmdb_url": "https://www.themoviedb.org/movie/1145110",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 771,
-      "title": "Home Alone",
-      "original_title": "Home Alone",
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
       "original_language": "en",
-      "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
-      "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
-      "release_date": "1990-11-16",
-      "tmdb_url": "https://www.themoviedb.org/movie/771",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 940009,
-      "title": "Ray Gunn",
-      "original_title": "Ray Gunn",
-      "original_language": "en",
-      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
-      "release_date": "2026-12-02",
-      "tmdb_url": "https://www.themoviedb.org/movie/940009",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1368337,
-      "title": "The Odyssey",
-      "original_title": "The Odyssey",
-      "original_language": "en",
-      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
-      "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
-      "release_date": "2026-07-15",
-      "tmdb_url": "https://www.themoviedb.org/movie/1368337",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1260649,
-      "title": "Jumanji: Open World",
-      "original_title": "Jumanji: Open World",
-      "original_language": "en",
-      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
-      "release_date": "2026-12-23",
-      "tmdb_url": "https://www.themoviedb.org/movie/1260649",
+      "overview": "24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.",
+      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+      "release_date": "2026-11-18",
+      "tmdb_url": "https://www.themoviedb.org/movie/1300968",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -114,36 +70,36 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1623160,
-      "title": "Proxies",
-      "original_title": "En nombre de otro",
-      "original_language": "es",
-      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
-      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
-      "release_date": "2026-12-11",
-      "tmdb_url": "https://www.themoviedb.org/movie/1623160",
+      "id": 1145110,
+      "title": "King",
+      "original_title": "किंग",
+      "original_language": "hi",
+      "overview": "A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.",
+      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "release_date": "2026-12-23",
+      "tmdb_url": "https://www.themoviedb.org/movie/1145110",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 693134,
-      "title": "Dune: Part Two",
-      "original_title": "Dune: Part Two",
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "original_title": "Jumanji: Open World",
       "original_language": "en",
-      "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
-      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
-      "release_date": "2024-02-27",
-      "tmdb_url": "https://www.themoviedb.org/movie/693134",
+      "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+      "poster_path": "/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg",
+      "release_date": "2026-12-23",
+      "tmdb_url": "https://www.themoviedb.org/movie/1260649",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "id": 771,
+      "title": "Home Alone",
+      "original_title": "Home Alone",
       "original_language": "en",
-      "overview": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "poster_path": "/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-      "release_date": "2026-11-18",
-      "tmdb_url": "https://www.themoviedb.org/movie/1300968",
+      "overview": "Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.",
+      "poster_path": "/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg",
+      "release_date": "1990-11-16",
+      "tmdb_url": "https://www.themoviedb.org/movie/771",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -158,25 +114,36 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 438631,
-      "title": "Dune",
-      "original_title": "Dune",
+      "id": 1368337,
+      "title": "The Odyssey",
+      "original_title": "The Odyssey",
       "original_language": "en",
-      "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
-      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
-      "release_date": "2021-09-15",
-      "tmdb_url": "https://www.themoviedb.org/movie/438631",
+      "overview": "Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.",
+      "poster_path": "/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+      "release_date": "2026-07-15",
+      "tmdb_url": "https://www.themoviedb.org/movie/1368337",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 755898,
-      "title": "War of the Worlds",
-      "original_title": "War of the Worlds",
+      "id": 940009,
+      "title": "Ray Gunn",
+      "original_title": "Ray Gunn",
       "original_language": "en",
-      "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
-      "poster_path": "/yvirUYrva23IudARHn3mMGVxWqM.jpg",
-      "release_date": "2025-07-29",
-      "tmdb_url": "https://www.themoviedb.org/movie/755898",
+      "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "poster_path": "/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
+      "release_date": "2026-12-02",
+      "tmdb_url": "https://www.themoviedb.org/movie/940009",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 693134,
+      "title": "Dune: Part Two",
+      "original_title": "Dune: Part Two",
+      "original_language": "en",
+      "overview": "Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.",
+      "poster_path": "/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg",
+      "release_date": "2024-02-27",
+      "tmdb_url": "https://www.themoviedb.org/movie/693134",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -191,6 +158,50 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
+      "id": 1623160,
+      "title": "Proxies",
+      "original_title": "En nombre de otro",
+      "original_language": "es",
+      "overview": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "poster_path": "/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
+      "release_date": "2026-12-11",
+      "tmdb_url": "https://www.themoviedb.org/movie/1623160",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 438631,
+      "title": "Dune",
+      "original_title": "Dune",
+      "original_language": "en",
+      "overview": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.",
+      "poster_path": "/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg",
+      "release_date": "2021-09-15",
+      "tmdb_url": "https://www.themoviedb.org/movie/438631",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1248832,
+      "title": "Digger",
+      "original_title": "Digger",
+      "original_language": "en",
+      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "poster_path": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+      "release_date": "2026-09-28",
+      "tmdb_url": "https://www.themoviedb.org/movie/1248832",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 755898,
+      "title": "War of the Worlds",
+      "original_title": "War of the Worlds",
+      "original_language": "en",
+      "overview": "Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.",
+      "poster_path": "/yvirUYrva23IudARHn3mMGVxWqM.jpg",
+      "release_date": "2025-07-29",
+      "tmdb_url": "https://www.themoviedb.org/movie/755898",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
       "id": 1421903,
       "title": "Werwulf",
       "original_title": "Werwulf",
@@ -199,17 +210,6 @@
       "poster_path": "/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
       "release_date": "2026-12-24",
       "tmdb_url": "https://www.themoviedb.org/movie/1421903",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1003598,
-      "title": "Avengers: Secret Wars",
-      "original_title": "Avengers: Secret Wars",
-      "original_language": "en",
-      "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. Plot TBA.",
-      "poster_path": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
-      "release_date": "2027-12-15",
-      "tmdb_url": "https://www.themoviedb.org/movie/1003598",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -246,14 +246,14 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 772,
-      "title": "Home Alone 2: Lost in New York",
-      "original_title": "Home Alone 2: Lost in New York",
+      "id": 1003598,
+      "title": "Avengers: Secret Wars",
+      "original_title": "Avengers: Secret Wars",
       "original_language": "en",
-      "overview": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
-      "poster_path": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
-      "release_date": "1992-11-15",
-      "tmdb_url": "https://www.themoviedb.org/movie/772",
+      "overview": "An upcoming film in Phase Six of the Marvel Cinematic Universe (MCU) and the finale of The Multiverse Saga. Plot TBA.",
+      "poster_path": "/f0YBuh4hyiAheXhh4JnJWoKi9g5.jpg",
+      "release_date": "2027-12-15",
+      "tmdb_url": "https://www.themoviedb.org/movie/1003598",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -268,6 +268,17 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
+      "id": 772,
+      "title": "Home Alone 2: Lost in New York",
+      "original_title": "Home Alone 2: Lost in New York",
+      "original_language": "en",
+      "overview": "Instead of flying to Florida with his folks, Kevin ends up alone in New York, where he gets a hotel room with his dad's credit card—despite problems from a clerk and meddling bellboy. But when Kevin runs into his old nemeses, the Wet Bandits, he's determined to foil their plans to rob a toy store on Christmas Eve.",
+      "poster_path": "/uuitWHpJwxD1wruFl2nZHIb4UGN.jpg",
+      "release_date": "1992-11-15",
+      "tmdb_url": "https://www.themoviedb.org/movie/772",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
       "id": 27205,
       "title": "Inception",
       "original_title": "Inception",
@@ -276,6 +287,17 @@
       "poster_path": "/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg",
       "release_date": "2010-07-15",
       "tmdb_url": "https://www.themoviedb.org/movie/27205",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1322273,
+      "title": "Aakasamlo Oka Tara",
+      "original_title": "ఆకాశం లో ఒక తార",
+      "original_language": "te",
+      "overview": "A girl from a remote village dreams of becoming an astronaut and wishes to defy the odds and doubts from those around her.",
+      "poster_path": "/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg",
+      "release_date": "2026-11-20",
+      "tmdb_url": "https://www.themoviedb.org/movie/1322273",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -290,28 +312,6 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1117898,
-      "title": "The Cat in the Hat",
-      "original_title": "The Cat in the Hat",
-      "original_language": "en",
-      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
-      "release_date": "2026-10-31",
-      "tmdb_url": "https://www.themoviedb.org/movie/1117898",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1400940,
-      "title": "Clayface",
-      "original_title": "Clayface",
-      "original_language": "en",
-      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
-      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "release_date": "2026-10-19",
-      "tmdb_url": "https://www.themoviedb.org/movie/1400940",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
       "id": 1423191,
       "title": "Resident Evil",
       "original_title": "Resident Evil",
@@ -320,17 +320,6 @@
       "poster_path": "/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
       "release_date": "2026-09-16",
       "tmdb_url": "https://www.themoviedb.org/movie/1423191",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 24428,
-      "title": "The Avengers",
-      "original_title": "The Avengers",
-      "original_language": "en",
-      "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
-      "poster_path": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "release_date": "2012-04-25",
-      "tmdb_url": "https://www.themoviedb.org/movie/24428",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -345,14 +334,36 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "original_title": "I Play Rocky",
+      "id": 1400940,
+      "title": "Clayface",
+      "original_title": "Clayface",
       "original_language": "en",
-      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
-      "poster_path": "/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
-      "release_date": "2026-11-06",
-      "tmdb_url": "https://www.themoviedb.org/movie/1286656",
+      "overview": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
+      "poster_path": "/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "release_date": "2026-10-19",
+      "tmdb_url": "https://www.themoviedb.org/movie/1400940",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 24428,
+      "title": "The Avengers",
+      "original_title": "The Avengers",
+      "original_language": "en",
+      "overview": "When an unexpected enemy emerges and threatens global safety and security, Nick Fury, director of the international peacekeeping agency known as S.H.I.E.L.D., finds himself in need of a team to pull the world back from the brink of disaster. Spanning the globe, a daring recruitment effort begins!",
+      "poster_path": "/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "release_date": "2012-04-25",
+      "tmdb_url": "https://www.themoviedb.org/movie/24428",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1117898,
+      "title": "The Cat in the Hat",
+      "original_title": "The Cat in the Hat",
+      "original_language": "en",
+      "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "poster_path": "/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+      "release_date": "2026-10-31",
+      "tmdb_url": "https://www.themoviedb.org/movie/1117898",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -367,25 +378,14 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 550,
-      "title": "Fight Club",
-      "original_title": "Fight Club",
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "original_title": "I Play Rocky",
       "original_language": "en",
-      "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
-      "poster_path": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
-      "release_date": "1999-10-15",
-      "tmdb_url": "https://www.themoviedb.org/movie/550",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1765072,
-      "title": "You Can See Everything",
-      "original_title": "You Can See Everything",
-      "original_language": "en",
-      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
-      "release_date": "2026-10-16",
-      "tmdb_url": "https://www.themoviedb.org/movie/1765072",
+      "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+      "poster_path": "/dvIH9e3WyiyRwFaZF6D8k3FBJgp.jpg",
+      "release_date": "2026-11-06",
+      "tmdb_url": "https://www.themoviedb.org/movie/1286656",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -400,14 +400,25 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1579433,
-      "title": "Mission: Cross 2",
-      "original_title": "크로스 2",
-      "original_language": "ko",
-      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
-      "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
-      "release_date": "2026-12-25",
-      "tmdb_url": "https://www.themoviedb.org/movie/1579433",
+      "id": 1765072,
+      "title": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "original_language": "en",
+      "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
+      "poster_path": "/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
+      "release_date": "2026-10-16",
+      "tmdb_url": "https://www.themoviedb.org/movie/1765072",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 155,
+      "title": "The Dark Knight",
+      "original_title": "The Dark Knight",
+      "original_language": "en",
+      "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
+      "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
+      "release_date": "2008-07-16",
+      "tmdb_url": "https://www.themoviedb.org/movie/155",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -444,14 +455,14 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 155,
-      "title": "The Dark Knight",
-      "original_title": "The Dark Knight",
-      "original_language": "en",
-      "overview": "Batman raises the stakes in his war on crime. With the help of Lt. Jim Gordon and District Attorney Harvey Dent, Batman sets out to dismantle the remaining criminal organizations that plague the streets. The partnership proves to be effective, but they soon find themselves prey to a reign of chaos unleashed by a rising criminal mastermind known to the terrified citizens of Gotham as the Joker.",
-      "poster_path": "/qJ2tW6WMUDux911r6m7haRef0WH.jpg",
-      "release_date": "2008-07-16",
-      "tmdb_url": "https://www.themoviedb.org/movie/155",
+      "id": 1579433,
+      "title": "Mission: Cross 2",
+      "original_title": "크로스 2",
+      "original_language": "ko",
+      "overview": "Just as life returns to normal, a secret mission hits a former agent-turned-househusband and his detective wife: recover a lost Joseon royal treasure.",
+      "poster_path": "/hENLQClvW3STH0OFD4ZnnDnHaiy.jpg",
+      "release_date": "2026-12-25",
+      "tmdb_url": "https://www.themoviedb.org/movie/1579433",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -463,6 +474,28 @@
       "poster_path": "/1g0dhYtq4irTY1GPXvft6k4YLjm.jpg",
       "release_date": "2021-12-15",
       "tmdb_url": "https://www.themoviedb.org/movie/634649",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 120,
+      "title": "The Lord of the Rings: The Fellowship of the Ring",
+      "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+      "original_language": "en",
+      "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
+      "poster_path": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+      "release_date": "2001-12-18",
+      "tmdb_url": "https://www.themoviedb.org/movie/120",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 550,
+      "title": "Fight Club",
+      "original_title": "Fight Club",
+      "original_language": "en",
+      "overview": "A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \"fight clubs\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.",
+      "poster_path": "/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg",
+      "release_date": "1999-10-15",
+      "tmdb_url": "https://www.themoviedb.org/movie/550",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -488,14 +521,14 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 562,
-      "title": "Die Hard",
-      "original_title": "Die Hard",
-      "original_language": "en",
-      "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got.",
-      "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-      "release_date": "1988-07-15",
-      "tmdb_url": "https://www.themoviedb.org/movie/562",
+      "id": 1058424,
+      "title": "Hope",
+      "original_title": "호프",
+      "original_language": "ko",
+      "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
+      "poster_path": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
+      "release_date": "2026-07-15",
+      "tmdb_url": "https://www.themoviedb.org/movie/1058424",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -510,47 +543,14 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 120,
-      "title": "The Lord of the Rings: The Fellowship of the Ring",
-      "original_title": "The Lord of the Rings: The Fellowship of the Ring",
+      "id": 603,
+      "title": "The Matrix",
+      "original_title": "The Matrix",
       "original_language": "en",
-      "overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed.",
-      "poster_path": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
-      "release_date": "2001-12-18",
-      "tmdb_url": "https://www.themoviedb.org/movie/120",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1422041,
-      "title": "LA BOLA NEGRA",
-      "original_title": "La bola negra",
-      "original_language": "es",
-      "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
-      "poster_path": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
-      "release_date": "2026-09-25",
-      "tmdb_url": "https://www.themoviedb.org/movie/1422041",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1058424,
-      "title": "Hope",
-      "original_title": "호프",
-      "original_language": "ko",
-      "overview": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
-      "poster_path": "/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
-      "release_date": "2026-07-15",
-      "tmdb_url": "https://www.themoviedb.org/movie/1058424",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1726,
-      "title": "Iron Man",
-      "original_title": "Iron Man",
-      "original_language": "en",
-      "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
-      "poster_path": "/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "release_date": "2008-04-30",
-      "tmdb_url": "https://www.themoviedb.org/movie/1726",
+      "overview": "The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
+      "poster_path": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
+      "release_date": "1999-03-31",
+      "tmdb_url": "https://www.themoviedb.org/movie/603",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -565,14 +565,14 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 603,
-      "title": "The Matrix",
-      "original_title": "The Matrix",
+      "id": 1726,
+      "title": "Iron Man",
+      "original_title": "Iron Man",
       "original_language": "en",
-      "overview": "The Matrix tells the story of a computer hacker who joins a group of underground insurgents fighting the vast and powerful computers who now rule the earth.",
-      "poster_path": "/dXNAPwY7VrqMAo51EKhhCJfaGb5.jpg",
-      "release_date": "1999-03-31",
-      "tmdb_url": "https://www.themoviedb.org/movie/603",
+      "overview": "After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.",
+      "poster_path": "/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "release_date": "2008-04-30",
+      "tmdb_url": "https://www.themoviedb.org/movie/1726",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -587,36 +587,25 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1515392,
-      "title": "Bad Day",
-      "original_title": "Bad Day",
+      "id": 1084244,
+      "title": "Toy Story 5",
+      "original_title": "Toy Story 5",
       "original_language": "en",
-      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "release_date": "2026-12-11",
-      "tmdb_url": "https://www.themoviedb.org/movie/1515392",
+      "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
+      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+      "release_date": "2026-06-17",
+      "tmdb_url": "https://www.themoviedb.org/movie/1084244",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 508,
-      "title": "Love Actually",
-      "original_title": "Love Actually",
+      "id": 562,
+      "title": "Die Hard",
+      "original_title": "Die Hard",
       "original_language": "en",
-      "overview": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas.",
-      "poster_path": "/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
-      "release_date": "2003-09-07",
-      "tmdb_url": "https://www.themoviedb.org/movie/508",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1275779,
-      "title": "Disclosure Day",
-      "original_title": "Disclosure Day",
-      "original_language": "en",
-      "overview": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
-      "poster_path": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
-      "release_date": "2026-06-10",
-      "tmdb_url": "https://www.themoviedb.org/movie/1275779",
+      "overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has managed to escape - an off-duty cop hiding somewhere inside. He's alone, tired - and the only chance anyone has got.",
+      "poster_path": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+      "release_date": "1988-07-15",
+      "tmdb_url": "https://www.themoviedb.org/movie/562",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -631,6 +620,28 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
+      "id": 496243,
+      "title": "Parasite",
+      "original_title": "기생충",
+      "original_language": "ko",
+      "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
+      "poster_path": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
+      "release_date": "2019-05-30",
+      "tmdb_url": "https://www.themoviedb.org/movie/496243",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1422041,
+      "title": "LA BOLA NEGRA",
+      "original_title": "La bola negra",
+      "original_language": "es",
+      "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+      "poster_path": "/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
+      "release_date": "2026-09-25",
+      "tmdb_url": "https://www.themoviedb.org/movie/1422041",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
       "id": 566525,
       "title": "Shang-Chi and the Legend of the Ten Rings",
       "original_title": "Shang-Chi and the Legend of the Ten Rings",
@@ -639,6 +650,17 @@
       "poster_path": "/9f2Q0U3IOsLgrI2HkvldwSABZy5.jpg",
       "release_date": "2021-09-01",
       "tmdb_url": "https://www.themoviedb.org/movie/566525",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1275779,
+      "title": "Disclosure Day",
+      "original_title": "Disclosure Day",
+      "original_language": "en",
+      "overview": "A cybersecurity expert becomes a whistleblower after uncovering secrets about aliens, putting him on the run from a corporation. Meanwhile, a meteorologist experiencing strange phenomena joins forces with him to prove there's life beyond our understanding.",
+      "poster_path": "/AnJ8IQJI23hNpYXVNaythu061Ru.jpg",
+      "release_date": "2026-06-10",
+      "tmdb_url": "https://www.themoviedb.org/movie/1275779",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -653,61 +675,6 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 496243,
-      "title": "Parasite",
-      "original_title": "기생충",
-      "original_language": "ko",
-      "overview": "All unemployed, Ki-taek's family takes peculiar interest in the wealthy and glamorous Parks for their livelihood until they get entangled in an unexpected incident.",
-      "poster_path": "/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
-      "release_date": "2019-05-30",
-      "tmdb_url": "https://www.themoviedb.org/movie/496243",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1581,
-      "title": "The Holiday",
-      "original_title": "The Holiday",
-      "original_language": "en",
-      "overview": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
-      "poster_path": "/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
-      "release_date": "2006-12-05",
-      "tmdb_url": "https://www.themoviedb.org/movie/1581",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1248832,
-      "title": "Digger",
-      "original_title": "Digger",
-      "original_language": "en",
-      "overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
-      "poster_path": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-      "release_date": "2026-09-28",
-      "tmdb_url": "https://www.themoviedb.org/movie/1248832",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 360920,
-      "title": "The Grinch",
-      "original_title": "The Grinch",
-      "original_language": "en",
-      "overview": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
-      "poster_path": "/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
-      "release_date": "2018-11-08",
-      "tmdb_url": "https://www.themoviedb.org/movie/360920",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1084244,
-      "title": "Toy Story 5",
-      "original_title": "Toy Story 5",
-      "original_language": "en",
-      "overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime.",
-      "poster_path": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-      "release_date": "2026-06-17",
-      "tmdb_url": "https://www.themoviedb.org/movie/1084244",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
       "id": 26817,
       "title": "Sex and the Single Girl",
       "original_title": "Sex and the Single Girl",
@@ -716,28 +683,6 @@
       "poster_path": "/eGGj9foBY4jonHskGq7ysgf2ESR.jpg",
       "release_date": "1964-12-25",
       "tmdb_url": "https://www.themoviedb.org/movie/26817",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1585,
-      "title": "It's a Wonderful Life",
-      "original_title": "It's a Wonderful Life",
-      "original_language": "en",
-      "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
-      "poster_path": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-      "release_date": "1946-12-20",
-      "tmdb_url": "https://www.themoviedb.org/movie/1585",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 335984,
-      "title": "Blade Runner 2049",
-      "original_title": "Blade Runner 2049",
-      "original_language": "en",
-      "overview": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.",
-      "poster_path": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
-      "release_date": "2017-10-04",
-      "tmdb_url": "https://www.themoviedb.org/movie/335984",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -752,146 +697,25 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1204680,
-      "title": "Coyote vs. Acme",
-      "original_title": "Coyote vs. Acme",
+      "id": 508,
+      "title": "Love Actually",
+      "original_title": "Love Actually",
       "original_language": "en",
-      "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
-      "poster_path": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
-      "release_date": "2026-08-20",
-      "tmdb_url": "https://www.themoviedb.org/movie/1204680",
+      "overview": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas.",
+      "poster_path": "/7QPeVsr9rcFU9Gl90yg0gTOTpVv.jpg",
+      "release_date": "2003-09-07",
+      "tmdb_url": "https://www.themoviedb.org/movie/508",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 936075,
-      "title": "Michael",
-      "original_title": "Michael",
+      "id": 1515392,
+      "title": "Bad Day",
+      "original_title": "Bad Day",
       "original_language": "en",
-      "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
-      "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
-      "release_date": "2026-04-22",
-      "tmdb_url": "https://www.themoviedb.org/movie/936075",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 533535,
-      "title": "Deadpool & Wolverine",
-      "original_title": "Deadpool & Wolverine",
-      "original_language": "en",
-      "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
-      "poster_path": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
-      "release_date": "2024-07-24",
-      "tmdb_url": "https://www.themoviedb.org/movie/533535",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 986056,
-      "title": "Thunderbolts*",
-      "original_title": "Thunderbolts*",
-      "original_language": "en",
-      "overview": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
-      "poster_path": "/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
-      "release_date": "2025-04-30",
-      "tmdb_url": "https://www.themoviedb.org/movie/986056",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 99861,
-      "title": "Avengers: Age of Ultron",
-      "original_title": "Avengers: Age of Ultron",
-      "original_language": "en",
-      "overview": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
-      "poster_path": "/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
-      "release_date": "2015-04-22",
-      "tmdb_url": "https://www.themoviedb.org/movie/99861",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1538497,
-      "title": "Hexed",
-      "original_title": "Hexed",
-      "original_language": "en",
-      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
-      "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
-      "release_date": "2026-11-25",
-      "tmdb_url": "https://www.themoviedb.org/movie/1538497",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 10719,
-      "title": "Elf",
-      "original_title": "Elf",
-      "original_language": "en",
-      "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
-      "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
-      "release_date": "2003-11-07",
-      "tmdb_url": "https://www.themoviedb.org/movie/10719",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1381273,
-      "title": "Paper Tiger",
-      "original_title": "Paper Tiger",
-      "original_language": "en",
-      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-      "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
-      "release_date": "2026-11-13",
-      "tmdb_url": "https://www.themoviedb.org/movie/1381273",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 244786,
-      "title": "Whiplash",
-      "original_title": "Whiplash",
-      "original_language": "en",
-      "overview": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
-      "poster_path": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
-      "release_date": "2014-10-10",
-      "tmdb_url": "https://www.themoviedb.org/movie/244786",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 122,
-      "title": "The Lord of the Rings: The Return of the King",
-      "original_title": "The Lord of the Rings: The Return of the King",
-      "original_language": "en",
-      "overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
-      "poster_path": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
-      "release_date": "2003-12-17",
-      "tmdb_url": "https://www.themoviedb.org/movie/122",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 324857,
-      "title": "Spider-Man: Into the Spider-Verse",
-      "original_title": "Spider-Man: Into the Spider-Verse",
-      "original_language": "en",
-      "overview": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
-      "poster_path": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
-      "release_date": "2018-12-06",
-      "tmdb_url": "https://www.themoviedb.org/movie/324857",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 569094,
-      "title": "Spider-Man: Across the Spider-Verse",
-      "original_title": "Spider-Man: Across the Spider-Verse",
-      "original_language": "en",
-      "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
-      "poster_path": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg",
-      "release_date": "2023-05-31",
-      "tmdb_url": "https://www.themoviedb.org/movie/569094",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1389765,
-      "title": "Batman: Knightfall Part 2: Knightquest",
-      "original_title": "Batman: Knightfall Part 2: Knightquest",
-      "original_language": "en",
-      "overview": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
-      "poster_path": "/fCzWH8gImd5oAmT5d89fPw66IsA.jpg",
-      "release_date": "2026-12-15",
-      "tmdb_url": "https://www.themoviedb.org/movie/1389765",
+      "overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
+      "poster_path": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+      "release_date": "2026-12-11",
+      "tmdb_url": "https://www.themoviedb.org/movie/1515392",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -906,25 +730,113 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1283515,
-      "title": "Verity",
-      "original_title": "Verity",
+      "id": 1581,
+      "title": "The Holiday",
+      "original_title": "The Holiday",
       "original_language": "en",
-      "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
-      "poster_path": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
-      "release_date": "2026-09-30",
-      "tmdb_url": "https://www.themoviedb.org/movie/1283515",
+      "overview": "Two women, one American and one British, swap homes at Christmastime following bad breakups. Each woman finds romance with a local man but realizes that the imminent return home may end the relationship.",
+      "poster_path": "/h1ITOpvJN3Tw4Sy60w2QTfYMvdd.jpg",
+      "release_date": "2006-12-05",
+      "tmdb_url": "https://www.themoviedb.org/movie/1581",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 5825,
-      "title": "National Lampoon's Christmas Vacation",
-      "original_title": "National Lampoon's Christmas Vacation",
+      "id": 360920,
+      "title": "The Grinch",
+      "original_title": "The Grinch",
       "original_language": "en",
-      "overview": "It's Christmastime, and the Griswolds are preparing for a family seasonal celebration. But things never run smoothly for Clark, his wife Ellen, and their two kids. Clark's continual bad luck is worsened by his obnoxious family guests, but he manages to keep going, knowing that his Christmas bonus is due soon.",
-      "poster_path": "/oat42hUw8XzKYUmfy0YLAxYd484.jpg",
-      "release_date": "1989-11-30",
-      "tmdb_url": "https://www.themoviedb.org/movie/5825",
+      "overview": "The Grinch hatches a scheme to ruin Christmas when the residents of Whoville plan their annual holiday celebration. But a certain little who might change things.",
+      "poster_path": "/Al7DMUp8bqUN4JwXVNxfJYyv5cH.jpg",
+      "release_date": "2018-11-08",
+      "tmdb_url": "https://www.themoviedb.org/movie/360920",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 936075,
+      "title": "Michael",
+      "original_title": "Michael",
+      "original_language": "en",
+      "overview": "The story of Michael Jackson, one of the most influential artists the world has ever known, and his life beyond the music. His journey from the discovery of his extraordinary talent as the lead of the Jackson Five, to the visionary artist whose creative ambition fueled a relentless pursuit to become the biggest entertainer in the world, highlighting both his life off-stage and some of the most iconic performances from his early solo career.",
+      "poster_path": "/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "release_date": "2026-04-22",
+      "tmdb_url": "https://www.themoviedb.org/movie/936075",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 122,
+      "title": "The Lord of the Rings: The Return of the King",
+      "original_title": "The Lord of the Rings: The Return of the King",
+      "original_language": "en",
+      "overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​",
+      "poster_path": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+      "release_date": "2003-12-17",
+      "tmdb_url": "https://www.themoviedb.org/movie/122",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1538497,
+      "title": "Hexed",
+      "original_title": "Hexed",
+      "original_language": "en",
+      "overview": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
+      "poster_path": "/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
+      "release_date": "2026-11-25",
+      "tmdb_url": "https://www.themoviedb.org/movie/1538497",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 986056,
+      "title": "Thunderbolts*",
+      "original_title": "Thunderbolts*",
+      "original_language": "en",
+      "overview": "After finding themselves ensnared in a death trap, seven disillusioned castoffs must embark on a dangerous mission that will force them to confront the darkest corners of their pasts.",
+      "poster_path": "/hqcexYHbiTBfDIdDWxrxPtVndBX.jpg",
+      "release_date": "2025-04-30",
+      "tmdb_url": "https://www.themoviedb.org/movie/986056",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 244786,
+      "title": "Whiplash",
+      "original_title": "Whiplash",
+      "original_language": "en",
+      "overview": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
+      "poster_path": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg",
+      "release_date": "2014-10-10",
+      "tmdb_url": "https://www.themoviedb.org/movie/244786",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 335984,
+      "title": "Blade Runner 2049",
+      "original_title": "Blade Runner 2049",
+      "original_language": "en",
+      "overview": "Thirty years after the events of the first film, a new blade runner, LAPD Officer K, unearths a long-buried secret that has the potential to plunge what's left of society into chaos. K's discovery leads him on a quest to find Rick Deckard, a former LAPD blade runner who has been missing for 30 years.",
+      "poster_path": "/gajva2L0rPYkEWjzgFlBXCAVBE5.jpg",
+      "release_date": "2017-10-04",
+      "tmdb_url": "https://www.themoviedb.org/movie/335984",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1204680,
+      "title": "Coyote vs. Acme",
+      "original_title": "Coyote vs. Acme",
+      "original_language": "en",
+      "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+      "poster_path": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+      "release_date": "2026-08-20",
+      "tmdb_url": "https://www.themoviedb.org/movie/1204680",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 99861,
+      "title": "Avengers: Age of Ultron",
+      "original_title": "Avengers: Age of Ultron",
+      "original_language": "en",
+      "overview": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth’s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
+      "poster_path": "/4ssDuvEDkSArWEdyBl2X5EHvYKU.jpg",
+      "release_date": "2015-04-22",
+      "tmdb_url": "https://www.themoviedb.org/movie/99861",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -939,6 +851,17 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
+      "id": 533535,
+      "title": "Deadpool & Wolverine",
+      "original_title": "Deadpool & Wolverine",
+      "original_language": "en",
+      "overview": "A listless Wade Wilson toils away in civilian life with his days as the morally flexible mercenary, Deadpool, behind him. But when his homeworld faces an existential threat, Wade must reluctantly suit-up again with an even more reluctant Wolverine.",
+      "poster_path": "/8cdWjvZQUExUUTzyp4t6EDMubfO.jpg",
+      "release_date": "2024-07-24",
+      "tmdb_url": "https://www.themoviedb.org/movie/533535",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
       "id": 1288445,
       "title": "Mutiny",
       "original_title": "Mutiny",
@@ -950,25 +873,14 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 5255,
-      "title": "The Polar Express",
-      "original_title": "The Polar Express",
+      "id": 324857,
+      "title": "Spider-Man: Into the Spider-Verse",
+      "original_title": "Spider-Man: Into the Spider-Verse",
       "original_language": "en",
-      "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
-      "poster_path": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
-      "release_date": "2004-11-10",
-      "tmdb_url": "https://www.themoviedb.org/movie/5255",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 980431,
-      "title": "Avatar Aang: The Last Airbender",
-      "original_title": "Avatar Aang: The Last Airbender",
-      "original_language": "en",
-      "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
-      "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
-      "release_date": "2026-07-24",
-      "tmdb_url": "https://www.themoviedb.org/movie/980431",
+      "overview": "Struggling to find his place in the world while juggling school and family, Brooklyn teenager Miles Morales is unexpectedly bitten by a radioactive spider and develops unfathomable powers just like the one and only Spider-Man. While wrestling with the implications of his new abilities, Miles discovers a super collider created by the madman Wilson \"Kingpin\" Fisk, causing others from across the Spider-Verse to be inadvertently transported to his dimension.",
+      "poster_path": "/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg",
+      "release_date": "2018-12-06",
+      "tmdb_url": "https://www.themoviedb.org/movie/324857",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -983,69 +895,36 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1083381,
-      "title": "Backrooms",
-      "original_title": "Backrooms",
+      "id": 569094,
+      "title": "Spider-Man: Across the Spider-Verse",
+      "original_title": "Spider-Man: Across the Spider-Verse",
       "original_language": "en",
-      "overview": "A strange doorway appears in the basement of a furniture showroom.",
-      "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-      "release_date": "2026-05-27",
-      "tmdb_url": "https://www.themoviedb.org/movie/1083381",
+      "overview": "After reuniting with Gwen Stacy, Brooklyn's full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse's very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+      "poster_path": "/b0h6oQPbfGIE4xohgl0Y4mAoYVk.jpg",
+      "release_date": "2023-05-31",
+      "tmdb_url": "https://www.themoviedb.org/movie/569094",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1101383,
-      "title": "The End of Oak Street",
-      "original_title": "The End of Oak Street",
+      "id": 1585,
+      "title": "It's a Wonderful Life",
+      "original_title": "It's a Wonderful Life",
       "original_language": "en",
-      "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
-      "poster_path": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
-      "release_date": "2026-08-12",
-      "tmdb_url": "https://www.themoviedb.org/movie/1101383",
+      "overview": "George Bailey has spent his entire life giving to the people of Bedford Falls.  All that prevents rich skinflint Mr. Potter from taking over the entire town is George's modest building and loan company.  But on Christmas Eve the business's $8,000 is lost and George's troubles begin.",
+      "poster_path": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+      "release_date": "1946-12-20",
+      "tmdb_url": "https://www.themoviedb.org/movie/1585",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 508965,
-      "title": "Klaus",
-      "original_title": "Klaus",
+      "id": 980431,
+      "title": "Avatar Aang: The Last Airbender",
+      "original_title": "Avatar Aang: The Last Airbender",
       "original_language": "en",
-      "overview": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
-      "poster_path": "/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
-      "release_date": "2019-11-08",
-      "tmdb_url": "https://www.themoviedb.org/movie/508965",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 557,
-      "title": "Spider-Man",
-      "original_title": "Spider-Man",
-      "original_language": "en",
-      "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
-      "poster_path": "/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "release_date": "2002-05-01",
-      "tmdb_url": "https://www.themoviedb.org/movie/557",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 1381071,
-      "title": "Godzilla Minus Zero",
-      "original_title": "ゴジラ-0.0",
-      "original_language": "ja",
-      "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
-      "poster_path": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-      "release_date": "2026-11-03",
-      "tmdb_url": "https://www.themoviedb.org/movie/1381071",
-      "tamil_audio_status": "Unverified - needs manual confirmation"
-    },
-    {
-      "id": 414906,
-      "title": "The Batman",
-      "original_title": "The Batman",
-      "original_language": "en",
-      "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
-      "poster_path": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
-      "release_date": "2022-03-01",
-      "tmdb_url": "https://www.themoviedb.org/movie/414906",
+      "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+      "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+      "release_date": "2026-07-24",
+      "tmdb_url": "https://www.themoviedb.org/movie/980431",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -1060,25 +939,36 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1560520,
-      "title": "Batman: Knightfall Part 1: Knightfall",
-      "original_title": "Batman: Knightfall Part 1: Knightfall",
+      "id": 1101383,
+      "title": "The End of Oak Street",
+      "original_title": "The End of Oak Street",
       "original_language": "en",
-      "overview": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
-      "poster_path": "/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-      "release_date": "2026-06-23",
-      "tmdb_url": "https://www.themoviedb.org/movie/1560520",
+      "overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings.",
+      "poster_path": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+      "release_date": "2026-08-12",
+      "tmdb_url": "https://www.themoviedb.org/movie/1101383",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 673,
-      "title": "Harry Potter and the Prisoner of Azkaban",
-      "original_title": "Harry Potter and the Prisoner of Azkaban",
+      "id": 11,
+      "title": "Star Wars",
+      "original_title": "Star Wars",
       "original_language": "en",
-      "overview": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all.",
-      "poster_path": "/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
-      "release_date": "2004-05-31",
-      "tmdb_url": "https://www.themoviedb.org/movie/673",
+      "overview": "Princess Leia is captured and held hostage by the evil Imperial forces in their effort to take over the galactic Empire. Venturesome Luke Skywalker and dashing captain Han Solo team together with the loveable robot duo R2-D2 and C-3PO to rescue the beautiful princess and restore peace and justice in the Empire.",
+      "poster_path": "/fai0rspsNeJCS69wHNjOdWxcI7P.jpg",
+      "release_date": "1977-05-25",
+      "tmdb_url": "https://www.themoviedb.org/movie/11",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1400336,
+      "title": "Focker In-Law",
+      "original_title": "Focker In-Law",
+      "original_language": "en",
+      "overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
+      "poster_path": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+      "release_date": "2026-11-21",
+      "tmdb_url": "https://www.themoviedb.org/movie/1400336",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
@@ -1093,14 +983,124 @@
       "tamil_audio_status": "Unverified - needs manual confirmation"
     },
     {
-      "id": 1153576,
-      "title": "Street Fighter",
-      "original_title": "Street Fighter",
+      "id": 1381273,
+      "title": "Paper Tiger",
+      "original_title": "Paper Tiger",
       "original_language": "en",
-      "overview": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
-      "poster_path": "/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
-      "release_date": "2026-10-13",
-      "tmdb_url": "https://www.themoviedb.org/movie/1153576",
+      "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "poster_path": "/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
+      "release_date": "2026-11-13",
+      "tmdb_url": "https://www.themoviedb.org/movie/1381273",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1381071,
+      "title": "Godzilla Minus Zero",
+      "original_title": "ゴジラ-0.0",
+      "original_language": "ja",
+      "overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here.",
+      "poster_path": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+      "release_date": "2026-11-03",
+      "tmdb_url": "https://www.themoviedb.org/movie/1381071",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1283515,
+      "title": "Verity",
+      "original_title": "Verity",
+      "original_language": "en",
+      "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
+      "poster_path": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
+      "release_date": "2026-09-30",
+      "tmdb_url": "https://www.themoviedb.org/movie/1283515",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 673,
+      "title": "Harry Potter and the Prisoner of Azkaban",
+      "original_title": "Harry Potter and the Prisoner of Azkaban",
+      "original_language": "en",
+      "overview": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all.",
+      "poster_path": "/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
+      "release_date": "2004-05-31",
+      "tmdb_url": "https://www.themoviedb.org/movie/673",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 1083381,
+      "title": "Backrooms",
+      "original_title": "Backrooms",
+      "original_language": "en",
+      "overview": "A strange doorway appears in the basement of a furniture showroom.",
+      "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+      "release_date": "2026-05-27",
+      "tmdb_url": "https://www.themoviedb.org/movie/1083381",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 121,
+      "title": "The Lord of the Rings: The Two Towers",
+      "original_title": "The Lord of the Rings: The Two Towers",
+      "original_language": "en",
+      "overview": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers - Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor.",
+      "poster_path": "/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+      "release_date": "2002-12-18",
+      "tmdb_url": "https://www.themoviedb.org/movie/121",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 414906,
+      "title": "The Batman",
+      "original_title": "The Batman",
+      "original_language": "en",
+      "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
+      "poster_path": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "release_date": "2022-03-01",
+      "tmdb_url": "https://www.themoviedb.org/movie/414906",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 10719,
+      "title": "Elf",
+      "original_title": "Elf",
+      "original_language": "en",
+      "overview": "When young Buddy falls into Santa's gift sack on Christmas Eve, he's transported back to the North Pole and raised as a toy-making elf by Santa's helpers. But as he grows into adulthood, he can't shake the nagging feeling that he doesn't belong. Buddy vows to visit Manhattan and find his real dad, a workaholic.",
+      "poster_path": "/oOleziEempUPu96jkGs0Pj6tKxj.jpg",
+      "release_date": "2003-11-07",
+      "tmdb_url": "https://www.themoviedb.org/movie/10719",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 557,
+      "title": "Spider-Man",
+      "original_title": "Spider-Man",
+      "original_language": "en",
+      "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+      "poster_path": "/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "release_date": "2002-05-01",
+      "tmdb_url": "https://www.themoviedb.org/movie/557",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 5255,
+      "title": "The Polar Express",
+      "original_title": "The Polar Express",
+      "original_language": "en",
+      "overview": "When a doubting young boy takes an extraordinary train ride to the North Pole, he embarks on a journey of self-discovery that shows him that the wonder of life never fades for those who believe.",
+      "poster_path": "/eOoCzH0MqeGr2taUZO4SwG416PF.jpg",
+      "release_date": "2004-11-10",
+      "tmdb_url": "https://www.themoviedb.org/movie/5255",
+      "tamil_audio_status": "Unverified - needs manual confirmation"
+    },
+    {
+      "id": 508965,
+      "title": "Klaus",
+      "original_title": "Klaus",
+      "original_language": "en",
+      "overview": "A selfish postman and a reclusive toymaker form an unlikely friendship, delivering joy to a cold, dark town that desperately needs it.",
+      "poster_path": "/q125RHUDgR4gjwh1QkfYuJLYkL.jpg",
+      "release_date": "2019-11-08",
+      "tmdb_url": "https://www.themoviedb.org/movie/508965",
       "tamil_audio_status": "Unverified - needs manual confirmation"
     }
   ]
