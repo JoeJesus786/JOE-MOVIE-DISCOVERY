@@ -1,51 +1,56 @@
 {
-  "updated_at": "2026-12-30T08:36:46.652Z",
+  "updated_at": "2026-12-31T08:34:39.672Z",
   "total": 3,
   "note": "Newly detected streaming availability, not confirmed OTT premiere dates.",
   "results": [
     {
-      "id": 1083381,
-      "title": "Backrooms",
-      "original_title": "Backrooms",
-      "overview": "A strange doorway appears in the basement of a furniture showroom.",
-      "poster_path": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-      "release_date": "2026-05-27",
-      "original_language": "en",
-      "providers": [
-        "Sony Liv",
-        "Sonyliv Amazon Channel"
-      ],
-      "first_detected_at": "2026-12-30T08:36:46.652Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1083381"
-    },
-    {
-      "id": 673,
-      "title": "Harry Potter and the Prisoner of Azkaban",
-      "original_title": "Harry Potter and the Prisoner of Azkaban",
-      "overview": "Year three at Hogwarts means new adventures and new challenges as Harry learns the delicate art of approaching a Hippogriff, transforming shape-shifting Boggarts into hilarity and even turning back time. But the term also brings danger: soul-sucking Dementors hover over the school, an ally of the accursed He-Who-Cannot-Be-Named lurks within the castle walls, and fearsome wizard Sirius Black escapes Azkaban. And Harry will confront them all.",
-      "poster_path": "/aWxwnYoe8p2d2fcxOqtvAtJ72Rw.jpg",
-      "release_date": "2004-05-31",
-      "original_language": "en",
-      "providers": [
-        "JioHotstar"
-      ],
-      "first_detected_at": "2026-12-30T08:36:46.652Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/673"
-    },
-    {
-      "id": 1283515,
-      "title": "Verity",
-      "original_title": "Verity",
-      "overview": "Lowen Ashleigh, hired to ghostwrite for best-selling author Verity Crawford, uncovers Verity's autobiographical notes, and becomes involved in what may prove to be a lethal conspiracy.",
-      "poster_path": "/rmaNMA1seHqpjtnYKzyynFAr1g8.jpg",
-      "release_date": "2026-09-30",
+      "id": 557,
+      "title": "Spider-Man",
+      "original_title": "Spider-Man",
+      "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+      "poster_path": "/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "release_date": "2002-05-01",
       "original_language": "en",
       "providers": [
         "Amazon Prime Video",
-        "Amazon Prime Video with Ads"
+        "JioHotstar",
+        "Sony Liv",
+        "Sony Pictures Amazon Channel",
+        "Amazon Prime Video with Ads",
+        "Sonyliv Amazon Channel"
       ],
-      "first_detected_at": "2026-12-30T08:36:46.652Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1283515"
+      "first_detected_at": "2026-12-31T08:34:39.672Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/557"
+    },
+    {
+      "id": 1288445,
+      "title": "Mutiny",
+      "original_title": "Mutiny",
+      "overview": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
+      "poster_path": "/pu2VxGlpGwffOx292w18b1tv96j.jpg",
+      "release_date": "2026-08-19",
+      "original_language": "en",
+      "providers": [
+        "Lionsgate Play Apple TV Channel",
+        "Lionsgate Play Amazon Channel"
+      ],
+      "first_detected_at": "2026-12-31T08:34:39.672Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1288445"
+    },
+    {
+      "id": 674,
+      "title": "Harry Potter and the Goblet of Fire",
+      "original_title": "Harry Potter and the Goblet of Fire",
+      "overview": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named.",
+      "poster_path": "/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
+      "release_date": "2005-11-16",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar",
+        "VI movies and tv"
+      ],
+      "first_detected_at": "2026-12-31T08:34:39.672Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/674"
     }
   ]
 }
