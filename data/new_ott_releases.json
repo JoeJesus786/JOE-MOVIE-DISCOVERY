@@ -1,56 +1,99 @@
 {
-  "updated_at": "2026-12-31T08:34:39.672Z",
-  "total": 3,
+  "updated_at": "2027-01-01T08:53:52.665Z",
+  "total": 6,
   "note": "Newly detected streaming availability, not confirmed OTT premiere dates.",
   "results": [
     {
-      "id": 557,
-      "title": "Spider-Man",
-      "original_title": "Spider-Man",
-      "overview": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
-      "poster_path": "/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "release_date": "2002-05-01",
+      "id": 49026,
+      "title": "The Dark Knight Rises",
+      "original_title": "The Dark Knight Rises",
+      "overview": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+      "poster_path": "/hr0L2aueqlP2BYUblTTjmtn0hw4.jpg",
+      "release_date": "2012-07-17",
+      "original_language": "en",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video",
+        "JioHotstar",
+        "Amazon Prime Video with Ads"
+      ],
+      "first_detected_at": "2027-01-01T08:53:52.665Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/49026"
+    },
+    {
+      "id": 272,
+      "title": "Batman Begins",
+      "original_title": "Batman Begins",
+      "overview": "Driven by tragedy, billionaire Bruce Wayne dedicates his life to uncovering and defeating the corruption that plagues his home, Gotham City.  Unable to work within the system, he instead creates a new identity, a symbol of fear for the criminal underworld - The Batman.",
+      "poster_path": "/sPX89Td70IDDjVr85jdSBb4rWGr.jpg",
+      "release_date": "2005-06-10",
+      "original_language": "en",
+      "providers": [
+        "Netflix",
+        "Amazon Prime Video",
+        "JioHotstar",
+        "Amazon Prime Video with Ads"
+      ],
+      "first_detected_at": "2027-01-01T08:53:52.665Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/272"
+    },
+    {
+      "id": 1883281,
+      "title": "Harry Potter and the Philosopher's Stone Yule Log",
+      "original_title": "Harry Potter and the Philosopher's Stone Yule Log",
+      "overview": "Warm up by the Gryffindor fireplace, with sound designed to make you feel like you are there.",
+      "poster_path": "/2TUD3azMHnSPj6c7rmUqEpIkwTB.jpg",
+      "release_date": "2026-12-15",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar"
+      ],
+      "first_detected_at": "2027-01-01T08:53:52.665Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/1883281"
+    },
+    {
+      "id": 414906,
+      "title": "The Batman",
+      "original_title": "The Batman",
+      "overview": "In his second year of fighting crime, Batman uncovers corruption in Gotham City that connects to his own family while facing a serial killer known as the Riddler.",
+      "poster_path": "/74xTEgt7R36Fpooo50r9T25onhq.jpg",
+      "release_date": "2022-03-01",
+      "original_language": "en",
+      "providers": [
+        "JioHotstar"
+      ],
+      "first_detected_at": "2027-01-01T08:53:52.665Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/414906"
+    },
+    {
+      "id": 980431,
+      "title": "Avatar Aang: The Last Airbender",
+      "original_title": "Avatar Aang: The Last Airbender",
+      "overview": "Avatar Aang, the world's last Airbender, learns of an ancient power that could save his culture from extinction. With the help of his friends, he embarks on a global quest to find it before it falls into the wrong hands and threatens to upend the peace they sacrificed everything to achieve.",
+      "poster_path": "/3sgnSfNT27Bx5O5ukr7B26mhEQq.jpg",
+      "release_date": "2026-07-24",
       "original_language": "en",
       "providers": [
         "Amazon Prime Video",
-        "JioHotstar",
-        "Sony Liv",
-        "Sony Pictures Amazon Channel",
-        "Amazon Prime Video with Ads",
-        "Sonyliv Amazon Channel"
+        "Amazon Prime Video with Ads"
       ],
-      "first_detected_at": "2026-12-31T08:34:39.672Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/557"
+      "first_detected_at": "2027-01-01T08:53:52.665Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/980431"
     },
     {
-      "id": 1288445,
-      "title": "Mutiny",
-      "original_title": "Mutiny",
-      "overview": "After witnessing his billionaire boss' murder and being framed for the crime, Cole Reed boards a cargo ship on a one-man crusade to avenge his boss' death only to discover an international conspiracy.",
-      "poster_path": "/pu2VxGlpGwffOx292w18b1tv96j.jpg",
-      "release_date": "2026-08-19",
-      "original_language": "en",
-      "providers": [
-        "Lionsgate Play Apple TV Channel",
-        "Lionsgate Play Amazon Channel"
-      ],
-      "first_detected_at": "2026-12-31T08:34:39.672Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/1288445"
-    },
-    {
-      "id": 674,
-      "title": "Harry Potter and the Goblet of Fire",
-      "original_title": "Harry Potter and the Goblet of Fire",
-      "overview": "After his name emerges from the Goblet of Fire, Harry Potter becomes a competitor in a grueling battle for glory among three wizarding schools in the Triwizard Tournament. But if Harry never submitted his name for the Tournament, then who did? Nevertheless, Harry must confront a deadly dragon, fierce water monsters, and an enchanted maze—only to find himself in the cruel grasp of He Who Must Not Be Named.",
-      "poster_path": "/fECBtHlr0RB3foNHDiCBXeg9Bv9.jpg",
-      "release_date": "2005-11-16",
+      "id": 354912,
+      "title": "Coco",
+      "original_title": "Coco",
+      "overview": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history.",
+      "poster_path": "/6Ryitt95xrO8KXuqRGm1fUuNwqF.jpg",
+      "release_date": "2017-10-27",
       "original_language": "en",
       "providers": [
         "JioHotstar",
         "VI movies and tv"
       ],
-      "first_detected_at": "2026-12-31T08:34:39.672Z",
-      "tmdb_url": "https://www.themoviedb.org/movie/674"
+      "first_detected_at": "2027-01-01T08:53:52.665Z",
+      "tmdb_url": "https://www.themoviedb.org/movie/354912"
     }
   ]
 }
